@@ -1,0 +1,772 @@
+[
+ {
+  "q": "After failing to make 17 and 18 human, what did Krillin wish for instead?",
+  "a": "Remove their explosive devices",
+  "w": [
+   "Revive Android 16",
+   "Erase Cell's victims' memories",
+   "Make 18 fall in love"
+  ],
+  "d": "hard",
+  "src": "https://dragonballuniverse.fandom.com/wiki/List_of_Wishes"
+ },
+ {
+  "q": "In the DBZ movie Dead Zone, what does Garlic Jr. wish for with the Dragon Balls?",
+  "a": "Immortality",
+  "w": [
+   "Command of the Dead Zone",
+   "Eternal youth",
+   "To revive his father"
+  ],
+  "d": "hard",
+  "src": "https://dragonballuniverse.fandom.com/wiki/List_of_Wishes"
+ },
+ {
+  "q": "In the DBZ movie Lord Slug, what does Slug wish for with Earth's Dragon Balls?",
+  "a": "Eternal youth",
+  "w": [
+   "To restore Namek",
+   "To regrow his arm",
+   "Immortality"
+  ],
+  "d": "hard",
+  "src": "https://dragonballuniverse.fandom.com/wiki/List_of_Wishes"
+ },
+ {
+  "q": "In the anime, King Kai's trainees must hit his flying cricket. Its name?",
+  "a": "Gregory",
+  "w": [
+   "Kinkaku",
+   "Bubbles",
+   "Leo"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Planet Plant was renamed Planet Vegeta after the Saiyans beat which race?",
+  "a": "Tuffles",
+  "w": [
+   "Namekians",
+   "Yardrats",
+   "Arcosians"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Babidi's father, the wizard who created Majin Buu, is named?",
+  "a": "Bibidi",
+  "w": [
+   "Pui Pui",
+   "Dabura",
+   "Yakon"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Besides Krillin and Gohan, whose hidden potential did Guru unlock?",
+  "a": "Dende",
+  "w": [
+   "Cargo",
+   "Vegeta",
+   "Nail"
+  ],
+  "d": "hard",
+  "src": "https://dragonballzbj.fandom.com/wiki/Guru"
+ },
+ {
+  "q": "Who succeeded Guru as Grand Elder and led the Namekians to New Namek?",
+  "a": "Moori",
+  "w": [
+   "Tsuno",
+   "Cargo",
+   "Nail"
+  ],
+  "d": "hard",
+  "src": "https://www.kanzenshuu.com/wiki/Planet_Namek"
+ },
+ {
+  "q": "In the DBZ film Wrath of the Dragon, which giant monster is the main villain?",
+  "a": "Hirudegarn",
+  "w": [
+   "Janemba",
+   "Bojack",
+   "Bio-Broly"
+  ],
+  "d": "hard",
+  "src": "https://dragonball.fandom.com/wiki/List_of_Dragon_Ball_films"
+ },
+ {
+  "q": "In the DBZ film Super Android 13!, the heroes face Androids 13, 14 and which other?",
+  "a": "15",
+  "w": [
+   "16",
+   "12",
+   "19"
+  ],
+  "d": "hard",
+  "src": "https://dragonball.fandom.com/wiki/List_of_Dragon_Ball_films"
+ },
+ {
+  "q": "Who won the Junior Division of the World Tournament in DBZ's Buu arc?",
+  "a": "Trunks",
+  "w": [
+   "Goten",
+   "Idasa",
+   "Ikose"
+  ],
+  "d": "hard",
+  "src": "https://manga.fandom.com/wiki/List_of_Dragon_Ball_Z_episodes_(season_7)"
+ },
+ {
+  "q": "Which technique did Piccolo use to kill both Raditz and Goku?",
+  "a": "Special Beam Cannon",
+  "w": [
+   "Hellzone Grenade",
+   "Light Grenade",
+   "Masenko"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "After Goku cripples Nappa, who finishes him off?",
+  "a": "Vegeta",
+  "w": [
+   "Krillin",
+   "Gohan",
+   "Piccolo"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "In the Saiyan saga, what kills Yamcha?",
+  "a": "A Saibaman",
+  "w": [
+   "Nappa's Bomber DX",
+   "Vegeta's Galick Gun",
+   "Raditz"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Dr. Gero transplants his brain into which android body?",
+  "a": "Android 20",
+  "w": [
+   "Android 13",
+   "Android 19",
+   "Android 16"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Which android kills its creator, Dr. Gero?",
+  "a": "Android 17",
+  "w": [
+   "Android 16",
+   "Android 18",
+   "Android 19"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Who cuts off Great Ape Vegeta's tail on Earth?",
+  "a": "Yajirobe",
+  "w": [
+   "Krillin",
+   "Gohan",
+   "Piccolo"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Which young Namekian becomes Earth's new guardian after Kami?",
+  "a": "Dende",
+  "w": [
+   "Tsuno",
+   "Nail",
+   "Cargo"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Before merging with Kami, Piccolo fuses with which Namekian on Namek?",
+  "a": "Nail",
+  "w": [
+   "Dende",
+   "Moori",
+   "Cargo"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "What superhero identity does Gohan adopt at Orange Star High School?",
+  "a": "Great Saiyaman",
+  "w": [
+   "Captain Orange",
+   "Hero of Satan City",
+   "Saiyan Avenger"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "What is the name of Krillin and Android 18's daughter?",
+  "a": "Marron",
+  "w": [
+   "Pan",
+   "Bra",
+   "Mai"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Who does the world credit with defeating Cell?",
+  "a": "Mr. Satan (Hercule)",
+  "w": [
+   "Goku",
+   "Gohan",
+   "Future Trunks"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "In the DBZ films, which brother of Frieza seeks revenge on Goku?",
+  "a": "Cooler",
+  "w": [
+   "King Cold",
+   "Chilled",
+   "Salza"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Who eliminates Mecha Frieza and King Cold when they arrive on Earth?",
+  "a": "Future Trunks",
+  "w": [
+   "Vegeta",
+   "Goku",
+   "Piccolo"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "On which planet does Goku learn Instant Transmission?",
+  "a": "Yardrat",
+  "w": [
+   "Namek",
+   "King Kai's planet",
+   "Planet Vegeta"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Goku.html"
+ },
+ {
+  "q": "In Future Trunks's timeline, what killed Goku?",
+  "a": "A heart virus",
+  "w": [
+   "Frieza",
+   "The androids",
+   "Cell"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Goku.html"
+ },
+ {
+  "q": "From whom did Goku learn the Kaioken and the Spirit Bomb?",
+  "a": "King Kai",
+  "w": [
+   "Master Roshi",
+   "Korin",
+   "Kami"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Goku.html"
+ },
+ {
+  "q": "With which technique does Goku finally destroy Kid Buu?",
+  "a": "Spirit Bomb",
+  "w": [
+   "Dragon Fist",
+   "Kaioken x20",
+   "Kamehameha"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Goku.html"
+ },
+ {
+  "q": "Which boy is the human reincarnation of Majin Buu?",
+  "a": "Uub",
+  "w": [
+   "Tapion",
+   "Pikkon",
+   "Goten"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Goku.html"
+ },
+ {
+  "q": "In the Hyperbolic Time Chamber, one day outside equals how long inside?",
+  "a": "One year",
+  "w": [
+   "Ten years",
+   "One month",
+   "One week"
+  ],
+  "d": "medium",
+  "src": "https://dragonball.fandom.com/wiki/Time_Chamber"
+ },
+ {
+  "q": "Who were the first pair to train in the Time Chamber before the Cell Games?",
+  "a": "Vegeta and Future Trunks",
+  "w": [
+   "Goku and Gohan",
+   "Piccolo and Gohan",
+   "Goku and Vegeta"
+  ],
+  "d": "medium",
+  "src": "https://dragonball.fandom.com/wiki/Time_Chamber"
+ },
+ {
+  "q": "In the DBZ movie The World's Strongest, Dr. Kochin uses the Dragon Balls to free whom?",
+  "a": "Dr. Wheelo",
+  "w": [
+   "Dr. Gero",
+   "Dr. Raichi",
+   "Dr. Myuu"
+  ],
+  "d": "hard",
+  "src": "https://dragonballuniverse.fandom.com/wiki/List_of_Wishes"
+ },
+ {
+  "q": "In the DBZ movie Wrath of the Dragon, Hoi's wish opens a music box holding which warrior?",
+  "a": "Tapion",
+  "w": [
+   "Hirudegarn",
+   "Minotia",
+   "Pikkon"
+  ],
+  "d": "hard",
+  "src": "https://dragonballuniverse.fandom.com/wiki/List_of_Wishes"
+ },
+ {
+  "q": "Android 16 was modeled on Dr. Gero's deceased son. What was his name?",
+  "a": "Gebo (Gevo)",
+  "w": [
+   "Magenta",
+   "Gamma",
+   "Hedo"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Per the manga, the name Porunga means what in the Namekian language?",
+  "a": "God of Dreams",
+  "w": [
+   "God of Wishes",
+   "Dragon of Hope",
+   "Great Sky Serpent"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Which Namekian sent his child, later Earth's Kami, off-world to escape a catastrophe?",
+  "a": "Katas",
+  "w": [
+   "Guru",
+   "Moori",
+   "Nail"
+  ],
+  "d": "hard",
+  "src": "https://www.kanzenshuu.com/wiki/Planet_Namek"
+ },
+ {
+  "q": "Whose Namekian village was wiped out by Vegeta during the Frieza saga?",
+  "a": "Tsuno's",
+  "w": [
+   "Moori's",
+   "Cargo's",
+   "Guru's"
+  ],
+  "d": "hard",
+  "src": "https://www.kanzenshuu.com/wiki/Planet_Namek"
+ },
+ {
+  "q": "Raditz orders Goku to kill how many Earthlings by the next day to get Gohan back?",
+  "a": "100",
+  "w": [
+   "10",
+   "1,000",
+   "50"
+  ],
+  "d": "medium",
+  "src": "https://manga.fandom.com/wiki/List_of_Dragon_Ball_Z_episodes_(season_1)"
+ },
+ {
+  "q": "What is the name of King Kai's pet monkey that Goku must catch?",
+  "a": "Bubbles",
+  "w": [
+   "Ubu",
+   "Gregory",
+   "Gin"
+  ],
+  "d": "medium",
+  "src": "https://manga.fandom.com/wiki/List_of_Dragon_Ball_Z_episodes_(season_1)"
+ },
+ {
+  "q": "How does Chiaotzu die in the Saiyan saga?",
+  "a": "Self-destructing on Nappa",
+  "w": [
+   "Killed by a Saibaman",
+   "Crushed by Great Ape Vegeta",
+   "Hit by Vegeta's Galick Gun"
+  ],
+  "d": "medium",
+  "src": "https://manga.fandom.com/wiki/List_of_Dragon_Ball_Z_episodes_(season_1)"
+ },
+ {
+  "q": "Whose old spaceship do Bulma, Gohan and Krillin use to fly to Namek?",
+  "a": "Kami's",
+  "w": [
+   "Frieza's",
+   "Dr. Brief's",
+   "Raditz's"
+  ],
+  "d": "medium",
+  "src": "https://dragonball.fandom.com/wiki/Namek_Saga"
+ },
+ {
+  "q": "What is Ginyu Force member Guldo's special ability?",
+  "a": "Freezing time",
+  "w": [
+   "Shape-shifting",
+   "Body swapping",
+   "Telekinetic explosions"
+  ],
+  "d": "medium",
+  "src": "https://dragonball.fandom.com/wiki/Namek_Saga"
+ },
+ {
+  "q": "After Goku throws it into his path, Captain Ginyu ends up in the body of what?",
+  "a": "A Namekian frog",
+  "w": [
+   "Bubbles the monkey",
+   "A Saibaman",
+   "A dinosaur"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Dragonball_Z_Kai.html"
+ },
+ {
+  "q": "Why does Vegeta's immortality wish to Porunga fail on Namek?",
+  "a": "Guru dies mid-wish",
+  "w": [
+   "Frieza kills Dende",
+   "Porunga refuses evil wishes",
+   "Krillin speaks it wrongly"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Dragonball_Z_Kai.html"
+ },
+ {
+  "q": "What is the highest Kaioken multiplier Goku uses against Frieza on Namek?",
+  "a": "x20",
+  "w": [
+   "x10",
+   "x30",
+   "x4"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Dragonball_Z_Kai.html"
+ },
+ {
+  "q": "How many Cell Juniors does Perfect Cell spawn at the Cell Games?",
+  "a": "Seven",
+  "w": [
+   "Ten",
+   "Six",
+   "Five"
+  ],
+  "d": "medium",
+  "src": "https://dragonball.fandom.com/wiki/Cell_Games_Saga"
+ },
+ {
+  "q": "Where does Goku teleport the self-destructing Cell?",
+  "a": "King Kai's planet",
+  "w": [
+   "Planet Namek",
+   "The Lookout",
+   "Grand Kai's planet"
+  ],
+  "d": "medium",
+  "src": "https://dragonball.fandom.com/wiki/Cell_Games_Saga"
+ },
+ {
+  "q": "Gohan first turns Super Saiyan 2 after Cell crushes whose head?",
+  "a": "Android 16's",
+  "w": [
+   "Future Trunks's",
+   "Android 18's",
+   "Krillin's"
+  ],
+  "d": "medium",
+  "src": "https://dragonball.fandom.com/wiki/Cell_Games_Saga"
+ },
+ {
+  "q": "Who does Goku face in the final of the Other World Tournament?",
+  "a": "Pikkon",
+  "w": [
+   "Olibu",
+   "Tolby",
+   "Maraiko"
+  ],
+  "d": "medium",
+  "src": "https://manga.fandom.com/wiki/List_of_Dragon_Ball_Z_episodes_(season_7)"
+ },
+ {
+  "q": "Majin Buu turns Dabura into what before eating him?",
+  "a": "A cookie",
+  "w": [
+   "A pudding",
+   "A candy",
+   "A chocolate bar"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "What is the name of the puppy Mr. Satan and Majin Buu adopt?",
+  "a": "Bee",
+  "w": [
+   "Scratch",
+   "Pochi",
+   "Puar"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/DragonBallZMajinBuuArc"
+ },
+ {
+  "q": "How many suns does Planet Namek have?",
+  "a": "Three",
+  "w": [
+   "One",
+   "Two",
+   "Four"
+  ],
+  "d": "medium",
+  "src": "https://www.kanzenshuu.com/wiki/Planet_Namek"
+ },
+ {
+  "q": "Which planet's people did Vegeta and Nappa exterminate on their way to Earth (anime)?",
+  "a": "Arlia",
+  "w": [
+   "Kanassa",
+   "Yardrat",
+   "Zoon"
+  ],
+  "d": "hard",
+  "src": "https://manga.fandom.com/wiki/List_of_Dragon_Ball_Z_episodes_(season_1)"
+ },
+ {
+  "q": "After falling off Snake Way, Goku is chased in Hell by which two oni?",
+  "a": "Goz and Mez",
+  "w": [
+   "Spice and Vinegar",
+   "Yamu and Spopovich",
+   "Caroni and Piroshki"
+  ],
+  "d": "hard",
+  "src": "https://manga.fandom.com/wiki/List_of_Dragon_Ball_Z_episodes_(season_1)"
+ },
+ {
+  "q": "Who actually fires Goku's Spirit Bomb at Vegeta in the Saiyan saga?",
+  "a": "Krillin",
+  "w": [
+   "Piccolo",
+   "Yajirobe",
+   "Gohan"
+  ],
+  "d": "hard",
+  "src": "https://manga.fandom.com/wiki/List_of_Dragon_Ball_Z_episodes_(season_1)"
+ },
+ {
+  "q": "Which henchman tells Vegeta that Frieza destroyed Planet Vegeta, then is killed?",
+  "a": "Dodoria",
+  "w": [
+   "Cui",
+   "Zarbon",
+   "Appule"
+  ],
+  "d": "hard",
+  "src": "https://dragonball.fandom.com/wiki/Namek_Saga"
+ },
+ {
+  "q": "In his second form, how does Frieza nearly kill Krillin?",
+  "a": "Impales him on his horn",
+  "w": [
+   "Explodes him from inside",
+   "Death Beam to the heart",
+   "Crushes him with his tail"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Dragonball_Z_Kai.html"
+ },
+ {
+  "q": "Whom does Vegeta ask to nearly kill him on Namek so Dende can heal him stronger?",
+  "a": "Krillin",
+  "w": [
+   "Piccolo",
+   "Goku",
+   "Gohan"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Dragonball_Z_Kai.html"
+ },
+ {
+  "q": "How does Goku escape Namek before it explodes?",
+  "a": "In a Ginyu Force space pod",
+  "w": [
+   "In Frieza's ship",
+   "In his Capsule Corp ship",
+   "Via Instant Transmission"
+  ],
+  "d": "hard",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Recap/DragonBallZNamekArc"
+ },
+ {
+  "q": "In the Garlic Jr. arc, what substance does he spread to turn people evil?",
+  "a": "Black Water Mist",
+  "w": [
+   "Makyo Spores",
+   "Dark Dragon Smoke",
+   "Demon Blood Rain"
+  ],
+  "d": "hard",
+  "src": "https://showsplus.app/media/13377/dragon-ball-z/season/4"
+ },
+ {
+  "q": "In what form does Cell travel back in time in Future Trunks's time machine?",
+  "a": "As an egg",
+  "w": [
+   "As a cicada larva",
+   "As pure cells in a vial",
+   "Inside Future Trunks's body"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Cell_(Dragon_Ball)"
+ },
+ {
+  "q": "Which two students accompany Mr. Satan to the Cell Games?",
+  "a": "Caroni and Piroshki",
+  "w": [
+   "Killa and Mighty Mask",
+   "Pintar and Jewel",
+   "Spopovich and Yamu"
+  ],
+  "d": "hard",
+  "src": "https://dragonball.fandom.com/wiki/Cell_Games_Saga"
+ },
+ {
+  "q": "What is Pikkon's signature attack in the Other World Tournament?",
+  "a": "Thunder Flash",
+  "w": [
+   "Galaxy Breaker",
+   "Hurricane Spin",
+   "Solar Kamehameha"
+  ],
+  "d": "hard",
+  "src": "https://manga.fandom.com/wiki/List_of_Dragon_Ball_Z_episodes_(season_7)"
+ },
+ {
+  "q": "Why are Goku and Pikkon both disqualified in the Other World Tournament final?",
+  "a": "They touched the ceiling",
+  "w": [
+   "They used forbidden weapons",
+   "Both were knocked out",
+   "They left the ring together"
+  ],
+  "d": "hard",
+  "src": "https://manga.fandom.com/wiki/List_of_Dragon_Ball_Z_episodes_(season_7)"
+ },
+ {
+  "q": "Goten and Trunks sneak into the adult World Tournament disguised as whom?",
+  "a": "Mighty Mask",
+  "w": [
+   "Great Saiyaman",
+   "Masked Majunior",
+   "Jackie Chun"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/DragonBallZMajinBuuArc"
+ },
+ {
+  "q": "Which of Babidi's henchmen feeds on light, until Goku overloads him?",
+  "a": "Yakon",
+  "w": [
+   "Spopovich",
+   "Pui Pui",
+   "Dabura"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/DragonBallZMajinBuuArc"
+ },
+ {
+  "q": "Against which ultra-dense metal does the Z Sword break?",
+  "a": "Katchin",
+  "w": [
+   "Scratch Steel",
+   "Kachi-Kaio",
+   "Orichalcum"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/DragonBallZMajinBuuArc"
+ },
+ {
+  "q": "Who destroys the Hyperbolic Time Chamber's door to trap Super Buu inside?",
+  "a": "Piccolo",
+  "w": [
+   "Gohan",
+   "Mr. Popo",
+   "Gotenks"
+  ],
+  "d": "hard",
+  "src": "https://www.kanzenshuu.com/wiki/Piccolo"
+ },
+ {
+  "q": "Super Buu turns Vegito into what kind of candy?",
+  "a": "A coffee-flavored jawbreaker",
+  "w": [
+   "A chocolate truffle",
+   "A mint gumdrop",
+   "A strawberry lollipop"
+  ],
+  "d": "hard",
+  "src": "https://dragonball.fandom.com/wiki/Vegito"
+ },
+ {
+  "q": "Before Fat Buu, Kid Buu absorbed which two Supreme Kais?",
+  "a": "South and Grand Supreme Kai",
+  "w": [
+   "East and West Supreme Kai",
+   "West and Grand Supreme Kai",
+   "North and South Supreme Kai"
+  ],
+  "d": "hard",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/DragonBallMajinBuu"
+ }
+]

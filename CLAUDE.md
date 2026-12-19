@@ -15,7 +15,7 @@ A Jackbox-style party quiz. The TV shows the game (`/host`), players join from t
 - `npm install`, then `npm start` to run on port 3000.
 - `npm test` plays every mode with 4 simulated phones (`test/simulate.js`). The server must already be running. Run it after any change to game logic.
 - `npm run lists` rebuilds the HILO/SQUARES topics in `data/quiz.json` from `tools/lists/` (index.json, titles.json, alias files) and re-checks for ambiguous aliases.
-- `node tools/build-trivia.js <folder>` rebuilds `tools/lists/trivia.json` from per-subtopic source files.
+- `node tools/build-trivia.js tools/trivia-src && node tools/add-lists.js` rebuilds `tools/lists/trivia.json` from the per-subtopic source files in `tools/trivia-src/` (one SLUG.json per subtopic, slugs mapped in MAP) and merges it into `data/quiz.json`. Add new slugs at the end of MAP so existing option orders stay the same.
 - `npm run online` runs the game through a temporary Cloudflare tunnel, for playing with friends over Discord.
 - To test with real phones on the home Wi-Fi, open `http://<PC LAN IP>:3000/host`, not localhost, and open the port with `sudo firewall-cmd --add-port=3000/tcp` (the PC runs Nobara Linux).
 

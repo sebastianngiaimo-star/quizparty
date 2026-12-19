@@ -1,0 +1,1102 @@
+[
+ {
+  "q": "Peruvian 'mosto verde' pisco is distilled from what?",
+  "a": "Must whose fermentation isn't finished",
+  "w": [
+   "A blend of musts of several varieties",
+   "Wine first rested in green glass",
+   "Must pressed from unripe green grapes"
+  ],
+  "d": "hard",
+  "src": "https://www.diffordsguide.com/encyclopedia/550/bws/peruvian-pisco"
+ },
+ {
+  "q": "What is the minimum resting period for Peruvian pisco before bottling?",
+  "a": "Three months",
+  "w": [
+   "Six months",
+   "One month",
+   "Twelve months"
+  ],
+  "d": "hard",
+  "src": "https://www.diffordsguide.com/encyclopedia/550/bws/peruvian-pisco"
+ },
+ {
+  "q": "In chifa slang, an 'aeropuerto' mixes arroz chaufa with what?",
+  "a": "Tallarín saltado",
+  "w": [
+   "Chi jau kay",
+   "Wantán frito",
+   "Kam lu wantán"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Chifa"
+ },
+ {
+  "q": "Which Peruvian chili belongs to the species Capsicum pubescens?",
+  "a": "Rocoto",
+  "w": [
+   "Ají charapita",
+   "Ají limo",
+   "Ají amarillo"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Trujillo-style ceviche is known for using which kind of fish?",
+  "a": "Shark (tollo)",
+  "w": [
+   "Bonito",
+   "Corvina",
+   "Sole (lenguado)"
+  ],
+  "d": "hard",
+  "src": "https://wiki.riteme.site/wiki/Cebiche"
+ },
+ {
+  "q": "Masato, a fermented drink typical of the Amazon, is made from what?",
+  "a": "Yuca (cassava)",
+  "w": [
+   "Plantain",
+   "Purple corn",
+   "Camu camu"
+  ],
+  "d": "hard",
+  "src": "https://www.frommers.com/destinations/peru/in-depth/food--drink/"
+ },
+ {
+  "q": "In 'chicha de jora', what does 'jora' mean?",
+  "a": "Germinated (sprouted) maize",
+  "w": [
+   "A clay brewing vat",
+   "Purple corn",
+   "Chewed maize balls"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Chicha"
+ },
+ {
+  "q": "What is the name of ceviche's citrus marinade, often served on its own as a hangover cure?",
+  "a": "Leche de tigre",
+  "w": [
+   "Salsa criolla",
+   "Agua de cebada",
+   "Uchucuta"
+  ],
+  "d": "medium",
+  "src": "https://www.peruforless.com/blog/peruvian-food"
+ },
+ {
+  "q": "Classic Peruvian ceviche is served with sweet potato and which toasted corn snack?",
+  "a": "Cancha",
+  "w": [
+   "Canchita de quinua",
+   "Mote",
+   "Chuño"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Unlike many Mexican versions, classic Peruvian ceviche leaves out which ingredient?",
+  "a": "Tomato",
+  "w": [
+   "Chili pepper",
+   "Lime juice",
+   "Red onion"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Besides white rice, what is lomo saltado traditionally served with?",
+  "a": "French fries",
+  "w": [
+   "Fried plantain",
+   "Mashed potatoes",
+   "Boiled yuca"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Besides milk and cheese, what traditionally thickens the sauce of ají de gallina?",
+  "a": "Bread",
+  "w": [
+   "Mashed yuca",
+   "Ground corn",
+   "Quinoa"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Classic Peruvian anticuchos are skewers made from which cut?",
+  "a": "Beef heart",
+  "w": [
+   "Pork belly",
+   "Beef tongue",
+   "Chicken liver"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "How is a traditional pachamanca cooked?",
+  "a": "Underground on heated stones",
+  "w": [
+   "Turning on a spit",
+   "In a clay pot over a fire",
+   "Inside a bamboo tube"
+  ],
+  "d": "medium",
+  "src": "https://www.peruforless.com/blog/peruvian-food"
+ },
+ {
+  "q": "Huacatay, key to ocopa and pachamanca, is known in English as what?",
+  "a": "Black mint",
+  "w": [
+   "Andean basil",
+   "Wild oregano",
+   "Lemon balm"
+  ],
+  "d": "medium",
+  "src": "https://www.peruforless.com/blog/peruvian-food"
+ },
+ {
+  "q": "Which potato dish is covered in a sauce of huacatay, ají, peanuts and cheese?",
+  "a": "Ocopa",
+  "w": [
+   "Papa rellena",
+   "Causa",
+   "Papa a la huancaína"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Cau cau, a stew flavoured with ají amarillo and mint, is made with what?",
+  "a": "Tripe",
+  "w": [
+   "Beef tongue",
+   "Chicken liver",
+   "Pork belly"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "In olluquito con charqui, what is the 'charqui'?",
+  "a": "Salted, dried meat",
+  "w": [
+   "Toasted corn",
+   "Fermented potato",
+   "Dried fish"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Tocosh, a traditional Andean food, is made from what?",
+  "a": "Fermented potato",
+  "w": [
+   "Dried llama meat",
+   "Toasted quinoa",
+   "Freeze-dried oca"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Tacu tacu is made by pan-frying rice together with what?",
+  "a": "Beans",
+  "w": [
+   "Mashed potato",
+   "Plantain",
+   "Quinoa"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Northern seco de cabrito is cooked with cilantro and which fermented drink?",
+  "a": "Chicha de jora",
+  "w": [
+   "Masato",
+   "Guarapo",
+   "Chapo"
+  ],
+  "d": "medium",
+  "src": "https://www.explorandes.com/blog/best-peruvian-dishes"
+ },
+ {
+  "q": "Picarones, ring-shaped fritters, are drizzled with what?",
+  "a": "Chancaca syrup",
+  "w": [
+   "Condensed milk",
+   "Algarrobina",
+   "Manjar blanco"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Mazamorra morada is a pudding made mainly from what?",
+  "a": "Purple corn",
+  "w": [
+   "Purple yam",
+   "Purple sweet potato",
+   "Blackberries"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Despite its name, Arequipa's queso helado is what?",
+  "a": "A frozen milk dessert",
+  "w": [
+   "A fresh cheese",
+   "A cheese soup",
+   "A cheese bread"
+  ],
+  "d": "medium",
+  "src": "https://www.peruforless.com/blog/peruvian-food"
+ },
+ {
+  "q": "Besides purple corn, which fruit is a classic ingredient of chicha morada?",
+  "a": "Pineapple",
+  "w": [
+   "Passion fruit",
+   "Papaya",
+   "Mango"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "What gives a Peruvian pisco sour its foamy top?",
+  "a": "Egg white",
+  "w": [
+   "Evaporated milk",
+   "Coconut cream",
+   "Whipped cream"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Which hot herbal barley drink is sold from street carts early in the morning?",
+  "a": "Emoliente",
+  "w": [
+   "Ponche",
+   "Chapo",
+   "Api"
+  ],
+  "d": "medium",
+  "src": "https://www.peruforless.com/blog/peruvian-food"
+ },
+ {
+  "q": "Chapo, a sweet drink from the Peruvian Amazon, is made from what?",
+  "a": "Ripe plantain",
+  "w": [
+   "Aguaje",
+   "Yuca",
+   "Camu camu"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Which raw-fish dish, cut thin like sashimi and served without onion, is Nikkei-influenced?",
+  "a": "Tiradito",
+  "w": [
+   "Jalea",
+   "Escabeche",
+   "Sudado"
+  ],
+  "d": "medium",
+  "src": "https://www.explorandes.com/blog/best-peruvian-dishes"
+ },
+ {
+  "q": "Pulpo al olivo is octopus served in a mayonnaise made with what?",
+  "a": "Olives",
+  "w": [
+   "Rocoto",
+   "Huacatay",
+   "Ají amarillo"
+  ],
+  "d": "medium",
+  "src": "https://www.foodnetwork.com/recipes/packages/global-flavors/nikkei-peruvian-japanese-cuisine"
+ },
+ {
+  "q": "Causa limeña layers mashed yellow potato seasoned with lime and which chili?",
+  "a": "Ají amarillo",
+  "w": [
+   "Rocoto",
+   "Ají panca",
+   "Ají charapita"
+  ],
+  "d": "medium",
+  "src": "https://www.explorandes.com/blog/best-peruvian-dishes"
+ },
+ {
+  "q": "Which dish is mashed potato stuffed with minced meat, egg and olives, then deep-fried?",
+  "a": "Papa rellena",
+  "w": [
+   "Carapulcra",
+   "Causa rellena",
+   "Rocoto relleno"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Peruvian tequeños are made by wrapping cheese in what?",
+  "a": "Wonton wrappers",
+  "w": [
+   "Yuca dough",
+   "Puff pastry",
+   "Corn husks"
+  ],
+  "d": "medium",
+  "src": "https://www.peruforless.com/blog/peruvian-food"
+ },
+ {
+  "q": "Which dish is a platter of fried fish and seafood with fried yuca and salsa criolla?",
+  "a": "Jalea",
+  "w": [
+   "Parihuela",
+   "Tiradito",
+   "Sudado"
+  ],
+  "d": "medium",
+  "src": "https://www.peruforless.com/blog/peruvian-food"
+ },
+ {
+  "q": "Aguadito, a soup often eaten as a hangover cure, is green thanks to which herb?",
+  "a": "Cilantro",
+  "w": [
+   "Huacatay",
+   "Parsley",
+   "Spinach"
+  ],
+  "d": "medium",
+  "src": "https://www.peruforless.com/blog/peruvian-food"
+ },
+ {
+  "q": "Choros a la chalaca are which shellfish topped with onion, ají and lime?",
+  "a": "Mussels",
+  "w": [
+   "Scallops",
+   "Clams",
+   "Oysters"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+ },
+ {
+  "q": "Tarwi (chocho), used in Andean soups and salads, is what kind of food?",
+  "a": "A legume",
+  "w": [
+   "A tuber",
+   "A cereal grain",
+   "A fruit"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "How many grape varieties are permitted for making Peruvian pisco?",
+  "a": "Eight",
+  "w": [
+   "Six",
+   "Ten",
+   "Twelve"
+  ],
+  "d": "hard",
+  "src": "https://www.diffordsguide.com/encyclopedia/550/bws/peruvian-pisco"
+ },
+ {
+  "q": "Which of these is one of the AROMATIC pisco grape varieties?",
+  "a": "Torontel",
+  "w": [
+   "Quebranta",
+   "Negra Criolla",
+   "Mollar"
+  ],
+  "d": "hard",
+  "src": "https://www.diffordsguide.com/encyclopedia/550/bws/peruvian-pisco"
+ },
+ {
+  "q": "A pisco made by blending musts of several grape varieties is called what?",
+  "a": "Acholado",
+  "w": [
+   "Aromático",
+   "Puro",
+   "Mosto verde"
+  ],
+  "d": "medium",
+  "src": "https://www.diffordsguide.com/encyclopedia/550/bws/peruvian-pisco"
+ },
+ {
+  "q": "How many times may Peruvian pisco be distilled?",
+  "a": "Only once",
+  "w": [
+   "Exactly twice",
+   "Three times",
+   "As often as needed"
+  ],
+  "d": "hard",
+  "src": "https://www.diffordsguide.com/encyclopedia/550/bws/peruvian-pisco"
+ },
+ {
+  "q": "In which kind of vessel is Peruvian pisco NOT allowed to rest?",
+  "a": "Oak barrels",
+  "w": [
+   "Stainless steel",
+   "Glass",
+   "Ceramic jars"
+  ],
+  "d": "hard",
+  "src": "https://www.diffordsguide.com/encyclopedia/550/bws/peruvian-pisco"
+ },
+ {
+  "q": "After distillation, what may be added to Peruvian pisco to lower its strength?",
+  "a": "Nothing at all",
+  "w": [
+   "Spring water",
+   "Distilled water",
+   "Fresh grape must"
+  ],
+  "d": "hard",
+  "src": "https://www.diffordsguide.com/encyclopedia/550/bws/peruvian-pisco"
+ },
+ {
+  "q": "Roughly how many kilos of grapes does it take to make one litre of pisco?",
+  "a": "6 to 7 kg",
+  "w": [
+   "15 to 20 kg",
+   "10 to 12 kg",
+   "2 to 3 kg"
+  ],
+  "d": "hard",
+  "src": "https://peruthai.or.th/upload/20200528115229_brochure.pdf"
+ },
+ {
+  "q": "Which yeast ferments the grape must for Peruvian pisco?",
+  "a": "Wild yeast from the grapes",
+  "w": [
+   "Baker's yeast",
+   "Cultured wine yeast",
+   "Brewer's yeast"
+  ],
+  "d": "hard",
+  "src": "https://www.diffordsguide.com/encyclopedia/550/bws/peruvian-pisco"
+ },
+ {
+  "q": "Which fraction of the distillate is kept and bottled as pisco?",
+  "a": "The heart (body)",
+  "w": [
+   "The heads",
+   "Heads and tails blended",
+   "The tails"
+  ],
+  "d": "hard",
+  "src": "https://www.diffordsguide.com/encyclopedia/550/bws/peruvian-pisco"
+ },
+ {
+  "q": "Which chili is considered indispensable for classic Peruvian ceviche?",
+  "a": "Ají limo",
+  "w": [
+   "Ají mirasol",
+   "Ají panca",
+   "Ají charapita"
+  ],
+  "d": "medium",
+  "src": "https://andina.pe/ingles/noticia-dia-los-ajies-peruanos-conoce-a-los-embajadores-las-cocinas-regionales-765773.aspx"
+ },
+ {
+  "q": "In ceviche, what is the side garnish called 'yuyo'?",
+  "a": "Seaweed",
+  "w": [
+   "Fried corn kernels",
+   "Purslane",
+   "Pickled onion"
+  ],
+  "d": "hard",
+  "src": "https://wiki.riteme.site/wiki/Cebiche"
+ },
+ {
+  "q": "A broth made from fish heads, sometimes served alongside ceviche, is called…",
+  "a": "Chilcano",
+  "w": [
+   "Aguadito",
+   "Parihuela",
+   "Sudado"
+  ],
+  "d": "hard",
+  "src": "https://wiki.riteme.site/wiki/Cebiche"
+ },
+ {
+  "q": "Which citrus was traditionally used to cure ceviche before lime took over?",
+  "a": "Bitter (sour) orange",
+  "w": [
+   "Citron",
+   "Tangerine",
+   "Grapefruit"
+  ],
+  "d": "hard",
+  "src": "https://willflyforfood.net/food-in-peru"
+ },
+ {
+  "q": "Why do ceviche cooks avoid squeezing limes all the way?",
+  "a": "It makes the juice bitter",
+  "w": [
+   "It makes it too sweet",
+   "It makes the juice cloudy",
+   "It curdles the fish"
+  ],
+  "d": "hard",
+  "src": "https://www.roughguides.com/articles/6-peruvian-recipes-you-need-to-master/"
+ },
+ {
+  "q": "Arequipa's chupe de camarones is made with what kind of shrimp?",
+  "a": "Freshwater (river) shrimp",
+  "w": [
+   "Deep-sea prawns",
+   "Brine shrimp",
+   "Mangrove shrimp"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "What is ají mirasol?",
+  "a": "Sun-dried ají amarillo",
+  "w": [
+   "Fresh ají panca",
+   "Smoked ají limo",
+   "Dried rocoto"
+  ],
+  "d": "medium",
+  "src": "https://howtoperu.com/?p=5338"
+ },
+ {
+  "q": "Which Peruvian chili is the only one with black seeds?",
+  "a": "Rocoto",
+  "w": [
+   "Ají panca",
+   "Ají amarillo",
+   "Ají limo"
+  ],
+  "d": "hard",
+  "src": "https://andina.pe/ingles/noticia-dia-los-ajies-peruanos-conoce-a-los-embajadores-las-cocinas-regionales-765773.aspx"
+ },
+ {
+  "q": "When sun-dried, ají panca turns what colour?",
+  "a": "Dark chocolate brown",
+  "w": [
+   "Pale yellow",
+   "Bright green",
+   "Bright orange"
+  ],
+  "d": "hard",
+  "src": "https://howtoperu.com/?p=5338"
+ },
+ {
+  "q": "Which small yellow jungle chili goes with juane, tacacho and patarashca?",
+  "a": "Ají charapita",
+  "w": [
+   "Ají mochero",
+   "Ají cerezo",
+   "Ají limo"
+  ],
+  "d": "hard",
+  "src": "https://andina.pe/ingles/noticia-dia-los-ajies-peruanos-conoce-a-los-embajadores-las-cocinas-regionales-765773.aspx"
+ },
+ {
+  "q": "Lambayeque's cherry-shaped chili, used in arroz con pato, is ají…",
+  "a": "Cerezo",
+  "w": [
+   "Arnaucho",
+   "Limo",
+   "Mochero"
+  ],
+  "d": "hard",
+  "src": "https://andina.pe/ingles/noticia-dia-los-ajies-peruanos-conoce-a-los-embajadores-las-cocinas-regionales-765773.aspx"
+ },
+ {
+  "q": "Which small, very hot chili is typical of the ceviches of Barranca and Huacho?",
+  "a": "Ají arnaucho",
+  "w": [
+   "Ají cerezo",
+   "Ají mochero",
+   "Ají charapita"
+  ],
+  "d": "hard",
+  "src": "https://andina.pe/ingles/noticia-dia-los-ajies-peruanos-conoce-a-los-embajadores-las-cocinas-regionales-765773.aspx"
+ },
+ {
+  "q": "Which chili gives ají de gallina its colour?",
+  "a": "Ají amarillo",
+  "w": [
+   "Ají limo",
+   "Rocoto",
+   "Ají panca"
+  ],
+  "d": "medium",
+  "src": "https://www.limaeasy.com/peruvian-food-guide/typical-aji-chilli-peppers"
+ },
+ {
+  "q": "Which dried chili is the base of the classic anticucho marinade?",
+  "a": "Ají panca",
+  "w": [
+   "Rocoto",
+   "Ají limo",
+   "Ají charapita"
+  ],
+  "d": "medium",
+  "src": "https://www.perudelights.com/easyrecipe-print/5967-0/"
+ },
+ {
+  "q": "Which ingredient is used to thicken huancaína sauce?",
+  "a": "Saltine crackers",
+  "w": [
+   "Mashed yuca",
+   "Toasted quinoa",
+   "Cornstarch"
+  ],
+  "d": "medium",
+  "src": "https://festival.si.edu/blog/2015/recipes-from-peru-papa-a-la-huancaina/"
+ },
+ {
+  "q": "Besides yellow potato, what can the dough of causa also be made from?",
+  "a": "Yellow yuca",
+  "w": [
+   "Quinoa",
+   "Plantain",
+   "Breadfruit"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Causa_lime%C3%B1a"
+ },
+ {
+  "q": "Rocoto relleno is traditionally served with which baked side?",
+  "a": "Pastel de papa",
+  "w": [
+   "Papa a la huancaína",
+   "Causa",
+   "Tacu tacu"
+  ],
+  "d": "medium",
+  "src": "https://peruvianfoodrecipes.blogspot.com/2011/04/arequipa-stuffed-rocoto-rocoto-relleno.html"
+ },
+ {
+  "q": "Which pair goes into the classic rocoto relleno filling?",
+  "a": "Peanuts and raisins",
+  "w": [
+   "Almonds and figs",
+   "Pecans and dates",
+   "Cashews and prunes"
+  ],
+  "d": "hard",
+  "src": "https://www.ecured.cu/Rocoto_relleno_(receta)"
+ },
+ {
+  "q": "What is the 'papa seca' that carapulcra is made from?",
+  "a": "Dehydrated potato",
+  "w": [
+   "Fermented potato",
+   "Potato starch",
+   "Fried potato sticks"
+  ],
+  "d": "medium",
+  "src": "https://www.eatperu.com/carapulcra-recipe/"
+ },
+ {
+  "q": "Before soaking, how is papa seca prepared for carapulcra?",
+  "a": "Toasted in a dry pan",
+  "w": [
+   "Boiled with anise",
+   "Fried in lard",
+   "Ground into flour"
+  ],
+  "d": "hard",
+  "src": "https://www.eatperu.com/carapulcra-recipe/"
+ },
+ {
+  "q": "In Chincha, carapulcra is invariably served with what?",
+  "a": "Sopa seca",
+  "w": [
+   "Pastel de papa",
+   "Tacu tacu",
+   "Arroz con pato"
+  ],
+  "d": "medium",
+  "src": "https://www.eatperu.com/carapulcra-recipe/"
+ },
+ {
+  "q": "How is chuño made?",
+  "a": "Night-frozen, trampled, sun-dried",
+  "w": [
+   "Smoked over dung fires",
+   "Buried and fermented in water",
+   "Boiled, salted and sun-dried"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Tunta.html"
+ },
+ {
+  "q": "White chuño (tunta) differs from black chuño because it is…",
+  "a": "Soaked in water before drying",
+  "w": [
+   "Dusted with lime (cal)",
+   "Smoked after drying",
+   "Peeled with a knife"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Tunta.html"
+ },
+ {
+  "q": "Which highland soup combines black chuño, chalona and sheep tripe?",
+  "a": "Chairo",
+  "w": [
+   "Caldo de cabeza",
+   "Patasca",
+   "Chupe de camarones"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Chalona is salted, sun-dried meat traditionally made from which animal?",
+  "a": "Alpaca",
+  "w": [
+   "Pork",
+   "Duck",
+   "Guinea pig"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Which spice pair is boiled with purple corn for chicha morada?",
+  "a": "Cinnamon and cloves",
+  "w": [
+   "Ginger and cardamom",
+   "Anise and nutmeg",
+   "Cumin and oregano"
+  ],
+  "d": "medium",
+  "src": "https://www.eatperu.com/chicha-morada/"
+ },
+ {
+  "q": "When is the lime juice added to chicha morada?",
+  "a": "After it has cooled",
+  "w": [
+   "Halfway through boiling",
+   "The night before",
+   "At the start of boiling"
+  ],
+  "d": "hard",
+  "src": "https://www.eatperu.com/chicha-morada/"
+ },
+ {
+  "q": "Chicha de jora ferments for several days in what kind of vessels?",
+  "a": "Earthenware jars",
+  "w": [
+   "Oak barrels",
+   "Leather bags",
+   "Copper vats"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Chicha"
+ },
+ {
+  "q": "In 'chicha de muko', how is the maize starch broken down?",
+  "a": "By chewing (saliva)",
+  "w": [
+   "By sprouting the grain",
+   "By adding cane sugar",
+   "By sun-drying"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Chicha"
+ },
+ {
+  "q": "Chicha frutillada adds which fruit to chicha de jora?",
+  "a": "Strawberry",
+  "w": [
+   "Pineapple",
+   "Passion fruit",
+   "Peach"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Chicha"
+ },
+ {
+  "q": "Inca Kola is flavoured with which herb?",
+  "a": "Lemon verbena",
+  "w": [
+   "Chamomile",
+   "Muña",
+   "Lemongrass"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "What thickens mazamorra morada?",
+  "a": "Starch (potato or corn)",
+  "w": [
+   "Rice flour",
+   "Gelatin",
+   "Egg yolks"
+  ],
+  "d": "medium",
+  "src": "https://www.eatperu.com/mazamorra-morada-purple-corn-pudding/"
+ },
+ {
+  "q": "Which dried fruits typically stud mazamorra morada?",
+  "a": "Prunes and dried apricots",
+  "w": [
+   "Dates and figs",
+   "Cranberries and coconut",
+   "Candied lemon and mango"
+  ],
+  "d": "hard",
+  "src": "https://willflyforfood.net/food-in-peru"
+ },
+ {
+  "q": "Picarones dough is made from squash and what?",
+  "a": "Sweet potato",
+  "w": [
+   "Quinoa flour",
+   "Plantain",
+   "Yuca"
+  ],
+  "d": "medium",
+  "src": "https://perudelights.com/picarones-peruvian-doughnuts-bunuelos-or-beignets-are-one-of-a-kind/"
+ },
+ {
+  "q": "Which leaf is simmered in the chancaca syrup for picarones?",
+  "a": "Fig leaf",
+  "w": [
+   "Bay leaf",
+   "Huacatay leaf",
+   "Coca leaf"
+  ],
+  "d": "hard",
+  "src": "https://perudelights.com/picarones-peruvian-doughnuts-bunuelos-or-beignets-are-one-of-a-kind/"
+ },
+ {
+  "q": "Which local squash is traditional for picarones?",
+  "a": "Zapallo macre",
+  "w": [
+   "Zapallo italiano",
+   "Spaghetti squash",
+   "Butternut squash"
+  ],
+  "d": "hard",
+  "src": "https://perudelights.com/picarones-peruvian-doughnuts-bunuelos-or-beignets-are-one-of-a-kind/"
+ },
+ {
+  "q": "How are picarones given their ring shape?",
+  "a": "By hand, with a wet hand",
+  "w": [
+   "Piped through a star nozzle",
+   "Cut with a ring cutter",
+   "Pressed in a mould"
+  ],
+  "d": "hard",
+  "src": "https://www.roughguides.com/articles/6-peruvian-recipes-you-need-to-master/"
+ },
+ {
+  "q": "What flavours the meringue of suspiro a la limeña?",
+  "a": "Port wine",
+  "w": [
+   "Sherry",
+   "Pisco",
+   "Rum"
+  ],
+  "d": "medium",
+  "src": "https://perudelights.com/suspiro-a-la-limena/"
+ },
+ {
+  "q": "The manjar blanco base of suspiro a la limeña is enriched with what?",
+  "a": "Egg yolks",
+  "w": [
+   "Cornstarch",
+   "Cream cheese",
+   "Butter"
+  ],
+  "d": "hard",
+  "src": "https://perudelights.com/suspiro-a-la-limena/"
+ },
+ {
+  "q": "Besides manjar blanco, which filling goes into Lambayeque's King Kong?",
+  "a": "Pineapple sweet (dulce de piña)",
+  "w": [
+   "Strawberry jam",
+   "Lúcuma cream",
+   "Chocolate ganache"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "What gives juane rice its yellow colour?",
+  "a": "Turmeric (palillo)",
+  "w": [
+   "Achiote",
+   "Marigold",
+   "Saffron"
+  ],
+  "d": "medium",
+  "src": "https://www.eatperu.com/juane-de-gallina/"
+ },
+ {
+  "q": "Juane is traditionally wrapped in which leaves?",
+  "a": "Bijao",
+  "w": [
+   "Grape leaves",
+   "Corn husks",
+   "Achira leaves"
+  ],
+  "d": "medium",
+  "src": "https://www.eatperu.com/juane-de-gallina/"
+ },
+ {
+  "q": "What is the earthen oven used for pachamanca called?",
+  "a": "Huatia",
+  "w": [
+   "Qocha",
+   "Callana",
+   "Tullpa"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Pachamanca"
+ },
+ {
+  "q": "In Huánuco-style pachamanca, meat is wrapped in leaves of which herb?",
+  "a": "Chincho",
+  "w": [
+   "Sacha culantro",
+   "Coca",
+   "Bijao"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Pachamanca"
+ },
+ {
+  "q": "Which Piura dish is cooked in an underground furnace with plantains and camote?",
+  "a": "Copús",
+  "w": [
+   "Majarisco",
+   "Malarrabia",
+   "Seco de chavelo"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "What is traditionally used as a brush to baste anticuchos on the grill?",
+  "a": "Corn husks",
+  "w": [
+   "Alpaca wool",
+   "A bijao leaf",
+   "Huacatay sprigs"
+  ],
+  "d": "hard",
+  "src": "https://www.perudelights.com/easyrecipe-print/5967-0/"
+ },
+ {
+  "q": "How is Peruvian cuy chactado fried?",
+  "a": "Pressed under a stone",
+  "w": [
+   "Wrapped in bijao leaves",
+   "Inside a clay pot",
+   "On a spit over embers"
+  ],
+  "d": "hard",
+  "src": "https://willflyforfood.net/food-in-peru"
+ },
+ {
+  "q": "In the Amazon, fish grilled with vegetables (often in leaves) is called…",
+  "a": "Patarashca",
+  "w": [
+   "Inchicapi",
+   "Tacacho",
+   "Timbuche"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Peruvian chicharrón de cerdo is pork boiled and then…",
+  "a": "Fried in its own fat",
+  "w": [
+   "Grilled over charcoal",
+   "Baked in a clay oven",
+   "Smoked over wood"
+  ],
+  "d": "medium",
+  "src": "https://willflyforfood.net/food-in-peru"
+ },
+ {
+  "q": "What is the meat in seco de cabrito?",
+  "a": "Young goat (kid)",
+  "w": [
+   "Lamb",
+   "Beef",
+   "Duck"
+  ],
+  "d": "medium",
+  "src": "https://www.explorandes.com/blog/best-peruvian-dishes"
+ },
+ {
+  "q": "Which dish layers papa rellena-style minced meat between rice?",
+  "a": "Arroz tapado",
+  "w": [
+   "Tacu tacu",
+   "Arroz con pato",
+   "Arroz chaufa"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "Sangrecita is a dish made from cooked what?",
+  "a": "Chicken blood",
+  "w": [
+   "Chicken liver",
+   "Beef heart",
+   "Pork tripe"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Peruvian_cuisine"
+ },
+ {
+  "q": "In chifa, kam lu wantán are fried wontons in what kind of sauce?",
+  "a": "Sweet and sour",
+  "w": [
+   "Curry",
+   "Black bean (tausi)",
+   "Oyster sauce"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Chifa"
+ },
+ {
+  "q": "What kind of soup is chifa's 'sopa fu chi fu'?",
+  "a": "Egg drop soup",
+  "w": [
+   "Wonton soup",
+   "Hot-and-sour soup",
+   "Noodle soup"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Chifa"
+ }
+]

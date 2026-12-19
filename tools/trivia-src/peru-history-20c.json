@@ -1,0 +1,57 @@
+[
+ {
+  "q": "What did Shining Path do in Chuschi on 17 May 1980, its first action of the 'People's War'?",
+  "a": "Burned ballot boxes",
+  "w": [
+   "Attacked the police post",
+   "Seized the town hall",
+   "Dynamited a bridge"
+  ],
+  "d": "hard",
+  "src": "https://military-history.fandom.com/wiki/Internal_conflict_in_Peru"
+ },
+ {
+  "q": "The TRC's 2003 Final Report estimated how many people died or disappeared in Peru from 1980 to 2000?",
+  "a": "69,280",
+  "w": [
+   "35,600",
+   "120,000",
+   "48,900"
+  ],
+  "d": "hard",
+  "src": "https://military-history.fandom.com/wiki/Internal_conflict_in_Peru"
+ },
+ {
+  "q": "The MRTA seized the Japanese ambassador's residence in Dec 1996 during a party for whose birthday?",
+  "a": "Emperor Akihito",
+  "w": [
+   "Emperor Hirohito",
+   "Crown Prince Naruhito",
+   "Empress Michiko"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Japanese_embassy_hostage_crisis"
+ },
+ {
+  "q": "Who was Ecuador's president during the 1995 Cenepa War?",
+  "a": "Sixto Durán Ballén",
+  "w": [
+   "Rodrigo Borja",
+   "Abdalá Bucaram",
+   "Jamil Mahuad"
+  ],
+  "d": "hard",
+  "src": "https://wikiwand.com/en/Cenepa_War"
+ },
+ {
+  "q": "Which country was NOT one of the four witnesses of the 1998 Brasília Presidential Act?",
+  "a": "Colombia",
+  "w": [
+   "Chile",
+   "Argentina",
+   "United States"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Brasilia_Presidential_Act.html"
+ }
+]

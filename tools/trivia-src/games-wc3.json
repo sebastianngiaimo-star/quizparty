@@ -1,0 +1,1366 @@
+[
+ {
+  "q": "In Warcraft III, what is the name of the cursed runeblade Arthas claims in Northrend?",
+  "a": "Frostmourne",
+  "w": [
+   "Gorehowl",
+   "Ashbringer",
+   "Doomhammer"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/WCIII"
+ },
+ {
+  "q": "Which city does Prince Arthas purge before its infected people can turn undead?",
+  "a": "Stratholme",
+  "w": [
+   "Silvermoon",
+   "Andorhal",
+   "Dalaran"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Scourge_of_Lordaeron"
+ },
+ {
+  "q": "Which paladin is Arthas's mentor in the Human campaign?",
+  "a": "Uther the Lightbringer",
+  "w": [
+   "Antonidas",
+   "Muradin Bronzebeard",
+   "Gavinrad the Dire"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Scourge_of_Lordaeron"
+ },
+ {
+  "q": "Which dreadlord does Arthas chase to Northrend in the Human campaign?",
+  "a": "Mal'Ganis",
+  "w": [
+   "Balnazzar",
+   "Varimathras",
+   "Tichondrius"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Scourge_of_Lordaeron"
+ },
+ {
+  "q": "Whom does Arthas kill when he returns to Lordaeron at the end of the Human campaign?",
+  "a": "His father, King Terenas",
+  "w": [
+   "Jaina Proudmoore",
+   "Uther the Lightbringer",
+   "Kel'Thuzad"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Scourge_of_Lordaeron"
+ },
+ {
+  "q": "Which dwarf helps Arthas find Frostmourne and is left for dead when the blade is freed?",
+  "a": "Muradin Bronzebeard",
+  "w": [
+   "Magni Bronzebeard",
+   "Falstad Wildhammer",
+   "Brann Bronzebeard"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "In the Undead campaign, whom does Arthas bring back as a Lich?",
+  "a": "Kel'Thuzad",
+  "w": [
+   "Medivh",
+   "Gul'dan",
+   "Ner'zhul"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/WCIII"
+ },
+ {
+  "q": "What does Arthas corrupt in Quel'Thalas to revive Kel'Thuzad?",
+  "a": "The Sunwell",
+  "w": [
+   "The World Tree",
+   "The Well of Eternity",
+   "The Dark Portal"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "Which elven ranger does Arthas kill and raise as a banshee?",
+  "a": "Sylvanas Windrunner",
+  "w": [
+   "Tyrande Whisperwind",
+   "Vereesa Windrunner",
+   "Alleria Windrunner"
+  ],
+  "d": "easy",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "Whose urn does Arthas seize from Uther to carry Kel'Thuzad's remains?",
+  "a": "King Terenas's",
+  "w": [
+   "Medivh's",
+   "Antonidas's",
+   "Anasterian Sunstrider's"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "Which demon lord enters Azeroth through a portal at the end of the Undead campaign?",
+  "a": "Archimonde",
+  "w": [
+   "Kil'jaeden",
+   "Sargeras",
+   "Mannoroth"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/WCIII"
+ },
+ {
+  "q": "Which city of mages does Archimonde destroy right after being summoned?",
+  "a": "Dalaran",
+  "w": [
+   "Stormwind",
+   "Stratholme",
+   "Silvermoon"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Path_of_the_Damned"
+ },
+ {
+  "q": "Whose spellbook is used to open the portal for the Burning Legion?",
+  "a": "Medivh's",
+  "w": [
+   "Kel'Thuzad's",
+   "Antonidas's",
+   "Gul'dan's"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Path_of_the_Damned"
+ },
+ {
+  "q": "Who is the Warchief who leads the Horde to Kalimdor?",
+  "a": "Thrall",
+  "w": [
+   "Cairne Bloodhoof",
+   "Grom Hellscream",
+   "Orgrim Doomhammer"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/WCIII"
+ },
+ {
+  "q": "Who leads the Tauren that befriend Thrall in Kalimdor?",
+  "a": "Cairne Bloodhoof",
+  "w": [
+   "Hamuul Runetotem",
+   "Magatha Grimtotem",
+   "Baine Bloodhoof"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/WCIII"
+ },
+ {
+  "q": "Which night elf demigod does Grom Hellscream kill?",
+  "a": "Cenarius",
+  "w": [
+   "Elune",
+   "Aviana",
+   "Malorne"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "Whose blood corrupts Grom Hellscream and the Warsong Clan?",
+  "a": "Mannoroth's",
+  "w": [
+   "Kil'jaeden's",
+   "Archimonde's",
+   "Tichondrius's"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "Who kills Mannoroth, dying in the process?",
+  "a": "Grom Hellscream",
+  "w": [
+   "Rexxar",
+   "Cairne Bloodhoof",
+   "Thrall"
+  ],
+  "d": "easy",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "The mysterious Prophet who warns Azeroth's leaders is revealed to be whom?",
+  "a": "Medivh",
+  "w": [
+   "Malfurion Stormrage",
+   "Antonidas",
+   "Khadgar"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Eternity%27s_End_(WC3_campaign)"
+ },
+ {
+  "q": "Which priestess leads the night elves in the campaign Eternity's End?",
+  "a": "Tyrande Whisperwind",
+  "w": [
+   "Maiev Shadowsong",
+   "Sylvanas Windrunner",
+   "Shandris Feathermoon"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Eternity%27s_End_(WC3_campaign)"
+ },
+ {
+  "q": "How long had Illidan been imprisoned when Tyrande frees him?",
+  "a": "Ten thousand years",
+  "w": [
+   "Seven thousand years",
+   "One thousand years",
+   "One hundred years"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Brothers_in_Blood"
+ },
+ {
+  "q": "Which artifact does Illidan consume to become a demon?",
+  "a": "The Skull of Gul'dan",
+  "w": [
+   "The Eye of Sargeras",
+   "The Book of Medivh",
+   "The Horn of Cenarius"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "Which dreadlord leader does the newly demonic Illidan kill?",
+  "a": "Tichondrius",
+  "w": [
+   "Detheroc",
+   "Mal'Ganis",
+   "Anetheron"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "On which mountain do the mortal races make their stand against Archimonde?",
+  "a": "Mount Hyjal",
+  "w": [
+   "Icecrown",
+   "Blackrock Mountain",
+   "Stonetalon Peak"
+  ],
+  "d": "easy",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "What is the name of the World Tree that Archimonde tries to drain?",
+  "a": "Nordrassil",
+  "w": [
+   "Teldrassil",
+   "Vordrassil",
+   "Shaladrassil"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Eternity%27s_End_(WC3_campaign)"
+ },
+ {
+  "q": "What do the night elves lose as the price of Archimonde's defeat?",
+  "a": "Their immortality",
+  "w": [
+   "Their druids",
+   "Their capital city",
+   "Their moon wells"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "In the prologue campaign, who leads the Darkspear trolls that ally with Thrall?",
+  "a": "Sen'jin",
+  "w": [
+   "Rokhan",
+   "Vol'jin",
+   "Zul'jin"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/WCIII"
+ },
+ {
+  "q": "To which continent does Jaina lead the survivors of Lordaeron?",
+  "a": "Kalimdor",
+  "w": [
+   "Outland",
+   "Pandaria",
+   "Northrend"
+  ],
+  "d": "easy",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "Which order of paladins does Arthas belong to at the start of the game?",
+  "a": "The Silver Hand",
+  "w": [
+   "The Kirin Tor",
+   "The Scarlet Crusade",
+   "The Argent Dawn"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/WCIII"
+ },
+ {
+  "q": "What do the villagers of Lordaeron eat that turns them into undead?",
+  "a": "Plagued grain",
+  "w": [
+   "Tainted water",
+   "Cursed meat",
+   "Poisoned ale"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Scourge_of_Lordaeron"
+ },
+ {
+  "q": "What is the Undead campaign of Reign of Chaos called?",
+  "a": "Path of the Damned",
+  "w": [
+   "Legacy of the Damned",
+   "The Scourge of Lordaeron",
+   "Curse of the Blood Elves"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Warcraft_III_campaigns"
+ },
+ {
+  "q": "What is the Night Elf campaign of Reign of Chaos called?",
+  "a": "Eternity's End",
+  "w": [
+   "Twilight of the Gods",
+   "Terror of the Tides",
+   "The Invasion of Kalimdor"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Warcraft_III_campaigns"
+ },
+ {
+  "q": "What is the first mission of the Human campaign called?",
+  "a": "The Defense of Strahnbrad",
+  "w": [
+   "The Culling",
+   "March of the Scourge",
+   "Blackrock and Roll"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Warcraft_III_campaigns"
+ },
+ {
+  "q": "What is the Night Elf (Sentinel) campaign of The Frozen Throne called?",
+  "a": "Terror of the Tides",
+  "w": [
+   "Eternity's End",
+   "Legacy of the Damned",
+   "Curse of the Blood Elves"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Warcraft_III_campaigns"
+ },
+ {
+  "q": "What is the bonus Orc campaign of The Frozen Throne called?",
+  "a": "The Founding of Durotar",
+  "w": [
+   "The Invasion of Kalimdor",
+   "Old Hatreds",
+   "Exodus of the Horde"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Warcraft_III_campaigns"
+ },
+ {
+  "q": "What is the secret level hidden in the Alliance campaign of The Frozen Throne?",
+  "a": "The Crossing",
+  "w": [
+   "Landfall",
+   "Dissension",
+   "The Oracle"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Warcraft_III_campaigns"
+ },
+ {
+  "q": "Which Warden hunts Illidan across the sea in The Frozen Throne?",
+  "a": "Maiev Shadowsong",
+  "w": [
+   "Lady Vashj",
+   "Tyrande Whisperwind",
+   "Shandris Feathermoon"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "Which artifact does Illidan use to attack the Lich King from afar?",
+  "a": "The Eye of Sargeras",
+  "w": [
+   "The Book of Medivh",
+   "The Sunwell",
+   "The Skull of Gul'dan"
+  ],
+  "d": "medium",
+  "src": "https://www.wikiwand.com/en/articles/The_Frozen_Throne"
+ },
+ {
+  "q": "Which prince leads the blood elves in The Frozen Throne?",
+  "a": "Kael'thas Sunstrider",
+  "w": [
+   "Arthas Menethil",
+   "Anasterian Sunstrider",
+   "Lor'themar Theron"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "Which human commander imprisons Kael'thas and his blood elves?",
+  "a": "Lord Garithos",
+  "w": [
+   "Duke Lionheart",
+   "Admiral Proudmoore",
+   "Uther the Lightbringer"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "Which naga leader frees the blood elves from their prison in Dalaran?",
+  "a": "Lady Vashj",
+  "w": [
+   "Naisha",
+   "Queen Azshara",
+   "Maiev Shadowsong"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "The naga who serve Illidan were originally members of which race?",
+  "a": "Night elves",
+  "w": [
+   "Murlocs",
+   "High elves",
+   "Trolls"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "Outland, where Illidan flees, is the shattered remains of which world?",
+  "a": "Draenor",
+  "w": [
+   "Xoroth",
+   "Azeroth",
+   "Argus"
+  ],
+  "d": "medium",
+  "src": "https://wowpedia.fandom.com/wiki/The_Frozen_Throne"
+ },
+ {
+  "q": "Which demon lord confronts Illidan at the end of the blood elf campaign?",
+  "a": "Kil'jaeden",
+  "w": [
+   "Magtheridon",
+   "Mannoroth",
+   "Archimonde"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "Three dreadlords rule Lordaeron when Arthas returns. Which one ends up serving Sylvanas?",
+  "a": "Varimathras",
+  "w": [
+   "Detheroc",
+   "Tichondrius",
+   "Balnazzar"
+  ],
+  "d": "medium",
+  "src": "https://www.wikiwand.com/en/articles/The_Frozen_Throne"
+ },
+ {
+  "q": "What does Sylvanas call her faction of free-willed undead?",
+  "a": "The Forsaken",
+  "w": [
+   "The Cult of the Damned",
+   "The Scourge",
+   "The Burning Legion"
+  ],
+  "d": "easy",
+  "src": "https://www.wikiwand.com/en/articles/The_Frozen_Throne"
+ },
+ {
+  "q": "Whom does Arthas defeat in a duel before reaching the Frozen Throne?",
+  "a": "Illidan Stormrage",
+  "w": [
+   "Kael'thas Sunstrider",
+   "Anub'arak",
+   "Maiev Shadowsong"
+  ],
+  "d": "easy",
+  "src": "https://www.wikiwand.com/en/articles/The_Frozen_Throne"
+ },
+ {
+  "q": "What does Arthas become in the final cinematic of The Frozen Throne?",
+  "a": "The Lich King",
+  "w": [
+   "King of Stormwind",
+   "A banshee",
+   "A dreadlord"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "Whose spirit, bound to the Frozen Throne, calls Arthas north?",
+  "a": "Ner'zhul's",
+  "w": [
+   "Medivh's",
+   "Kel'Thuzad's",
+   "Gul'dan's"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Scourge_of_Lordaeron"
+ },
+ {
+  "q": "Which half-ogre Beastmaster is the hero of the bonus Orc campaign?",
+  "a": "Rexxar",
+  "w": [
+   "Samuro",
+   "Chen Stormstout",
+   "Rokhan"
+  ],
+  "d": "easy",
+  "src": "https://www.wikiwand.com/en/articles/The_Frozen_Throne"
+ },
+ {
+  "q": "Which pandaren Brewmaster joins Rexxar's party?",
+  "a": "Chen Stormstout",
+  "w": [
+   "Rokhan",
+   "Samuro",
+   "Drek'Thar"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "Which troll Shadow Hunter fights alongside Rexxar?",
+  "a": "Rokhan",
+  "w": [
+   "Sen'jin",
+   "Zul'jin",
+   "Vol'jin"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "Which admiral leads the human attack on Durotar and is killed at Theramore?",
+  "a": "Daelin Proudmoore",
+  "w": [
+   "Duke Lionheart",
+   "Anduin Lothar",
+   "Lord Garithos"
+  ],
+  "d": "medium",
+  "src": "https://www.wikiwand.com/en/articles/The_Frozen_Throne"
+ },
+ {
+  "q": "Which hero class is Arthas during the Human campaign?",
+  "a": "Paladin",
+  "w": [
+   "Death Knight",
+   "Mountain King",
+   "Archmage"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Scourge_of_Lordaeron"
+ },
+ {
+  "q": "Which hero class is Jaina Proudmoore?",
+  "a": "Archmage",
+  "w": [
+   "Paladin",
+   "Priestess of the Moon",
+   "Blood Mage"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Scourge_of_Lordaeron"
+ },
+ {
+  "q": "Which hero class is Thrall?",
+  "a": "Far Seer",
+  "w": [
+   "Blademaster",
+   "Shadow Hunter",
+   "Tauren Chieftain"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Eternity%27s_End_(WC3_campaign)"
+ },
+ {
+  "q": "What is the Blademaster's ultimate ability?",
+  "a": "Bladestorm",
+  "w": [
+   "Mirror Image",
+   "Wind Walk",
+   "Critical Strike"
+  ],
+  "d": "easy",
+  "src": "https://strategywiki.org/wiki/Warcraft_III:_Reign_of_Chaos/Orc_units"
+ },
+ {
+  "q": "What is the Paladin's ultimate ability?",
+  "a": "Resurrection",
+  "w": [
+   "Holy Light",
+   "Devotion Aura",
+   "Divine Shield"
+  ],
+  "d": "easy",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/Warcraft3Heroes"
+ },
+ {
+  "q": "What is the Archmage's ultimate ability?",
+  "a": "Mass Teleport",
+  "w": [
+   "Brilliance Aura",
+   "Summon Water Elemental",
+   "Blizzard"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/Warcraft3Heroes"
+ },
+ {
+  "q": "Which Mountain King ability hurls a hammer that damages and stuns its target?",
+  "a": "Storm Bolt",
+  "w": [
+   "Avatar",
+   "Thunder Clap",
+   "Bash"
+  ],
+  "d": "easy",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/Warcraft3Heroes"
+ },
+ {
+  "q": "What is the Far Seer's ultimate ability?",
+  "a": "Earthquake",
+  "w": [
+   "Far Sight",
+   "Chain Lightning",
+   "Feral Spirit"
+  ],
+  "d": "medium",
+  "src": "https://strategywiki.org/wiki/Warcraft_III:_Reign_of_Chaos/Orc_units"
+ },
+ {
+  "q": "Which Orc hero comes back to life thanks to his ultimate, Reincarnation?",
+  "a": "Tauren Chieftain",
+  "w": [
+   "Shadow Hunter",
+   "Blademaster",
+   "Far Seer"
+  ],
+  "d": "easy",
+  "src": "https://strategywiki.org/wiki/Warcraft_III:_Reign_of_Chaos/Orc_units"
+ },
+ {
+  "q": "Which Undead hero casts Death Coil?",
+  "a": "Death Knight",
+  "w": [
+   "Lich",
+   "Crypt Lord",
+   "Dreadlord"
+  ],
+  "d": "easy",
+  "src": "https://strategywiki.org/wiki/Warcraft_III:_Reign_of_Chaos/Undead_units"
+ },
+ {
+  "q": "What is the Lich's ultimate ability?",
+  "a": "Death and Decay",
+  "w": [
+   "Dark Ritual",
+   "Frost Nova",
+   "Frost Armor"
+  ],
+  "d": "medium",
+  "src": "https://strategywiki.org/wiki/Warcraft_III:_Reign_of_Chaos/Undead_units"
+ },
+ {
+  "q": "Which Dreadlord ultimate calls down an Infernal?",
+  "a": "Inferno",
+  "w": [
+   "Carrion Swarm",
+   "Sleep",
+   "Vampiric Aura"
+  ],
+  "d": "medium",
+  "src": "https://strategywiki.org/wiki/Warcraft_III:_Reign_of_Chaos/Undead_units"
+ },
+ {
+  "q": "What is the Crypt Lord's ultimate ability?",
+  "a": "Locust Swarm",
+  "w": [
+   "Carrion Beetles",
+   "Spiked Carapace",
+   "Impale"
+  ],
+  "d": "medium",
+  "src": "https://classic.hiveworkshop.com/war3/undead/units/cryptlord.shtml"
+ },
+ {
+  "q": "Which Night Elf hero turns into a demon with Metamorphosis?",
+  "a": "Demon Hunter",
+  "w": [
+   "Keeper of the Grove",
+   "Priestess of the Moon",
+   "Warden"
+  ],
+  "d": "easy",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/Warcraft3Heroes"
+ },
+ {
+  "q": "What is the Priestess of the Moon's ultimate ability?",
+  "a": "Starfall",
+  "w": [
+   "Scout",
+   "Trueshot Aura",
+   "Searing Arrows"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/Warcraft3Heroes"
+ },
+ {
+  "q": "What is the Keeper of the Grove's ultimate ability?",
+  "a": "Tranquility",
+  "w": [
+   "Thorns Aura",
+   "Force of Nature",
+   "Entangling Roots"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/Warcraft3Heroes"
+ },
+ {
+  "q": "Which Night Elf hero uses Fan of Knives, Blink and Shadow Strike?",
+  "a": "Warden",
+  "w": [
+   "Priestess of the Moon",
+   "Demon Hunter",
+   "Keeper of the Grove"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/Warcraft3Heroes"
+ },
+ {
+  "q": "What does the Blood Mage summon with his ultimate ability?",
+  "a": "A Phoenix",
+  "w": [
+   "An Infernal",
+   "A Water Elemental",
+   "A Doom Guard"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/Warcraft3Heroes"
+ },
+ {
+  "q": "What is the Shadow Hunter's ultimate ability?",
+  "a": "Big Bad Voodoo",
+  "w": [
+   "Serpent Ward",
+   "Healing Wave",
+   "Hex"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/Warcraft3Heroes"
+ },
+ {
+  "q": "Which neutral hero splits into three warriors with Storm, Earth, and Fire?",
+  "a": "Pandaren Brewmaster",
+  "w": [
+   "Beastmaster",
+   "Firelord",
+   "Goblin Tinker"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/neutral/pandarenbrewmaster.shtml"
+ },
+ {
+  "q": "Which neutral hero's ultimate, Charm, permanently takes control of an enemy unit?",
+  "a": "Dark Ranger",
+  "w": [
+   "Naga Sea Witch",
+   "Pit Lord",
+   "Goblin Alchemist"
+  ],
+  "d": "medium",
+  "src": "https://classic.hiveworkshop.com/war3/neutral/darkranger.shtml"
+ },
+ {
+  "q": "Which neutral hero summons a bear, a quilbeast and a hawk?",
+  "a": "Beastmaster",
+  "w": [
+   "Dark Ranger",
+   "Firelord",
+   "Pandaren Brewmaster"
+  ],
+  "d": "medium",
+  "src": "https://classic.hiveworkshop.com/war3/neutral/beastmaster.shtml"
+ },
+ {
+  "q": "Where are neutral heroes hired in The Frozen Throne?",
+  "a": "The Tavern",
+  "w": [
+   "The Goblin Laboratory",
+   "The Marketplace",
+   "The Mercenary Camp"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/neutral/buildings.shtml"
+ },
+ {
+  "q": "What is the maximum hero level in a standard Warcraft III game?",
+  "a": "10",
+  "w": [
+   "6",
+   "12",
+   "20"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/basics/heroes.shtml"
+ },
+ {
+  "q": "At which level does a Warcraft III hero unlock the ultimate ability?",
+  "a": "6",
+  "w": [
+   "10",
+   "5",
+   "3"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/basics/heroes.shtml"
+ },
+ {
+  "q": "How many items can a Warcraft III hero carry?",
+  "a": "6",
+  "w": [
+   "4",
+   "8",
+   "10"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/basics/heroes.shtml"
+ },
+ {
+  "q": "How many heroes can one player field at most in a standard game?",
+  "a": "3",
+  "w": [
+   "2",
+   "1",
+   "4"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/basics/heroes.shtml"
+ },
+ {
+  "q": "What does your first hero come with for free?",
+  "a": "A Scroll of Town Portal",
+  "w": [
+   "A Potion of Healing",
+   "Boots of Speed",
+   "A Tome of Experience"
+  ],
+  "d": "medium",
+  "src": "https://classic.hiveworkshop.com/war3/basics/heroes.shtml"
+ },
+ {
+  "q": "Besides gold, which resource do Warcraft III workers gather?",
+  "a": "Lumber",
+  "w": [
+   "Mana",
+   "Stone",
+   "Oil"
+  ],
+  "d": "easy",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "What is the food limit in The Frozen Throne?",
+  "a": "100",
+  "w": [
+   "90",
+   "120",
+   "200"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "Which mechanic cuts your gold income as your army grows?",
+  "a": "Upkeep",
+  "w": [
+   "Corruption",
+   "Blight",
+   "Pillage"
+  ],
+  "d": "easy",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "What do most creeps do at night?",
+  "a": "Fall asleep",
+  "w": [
+   "Turn invisible",
+   "Attack the nearest base",
+   "Become stronger"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Warcraft_3"
+ },
+ {
+  "q": "Which ability hides Night Elf units at night while they stand still?",
+  "a": "Shadowmeld",
+  "w": [
+   "Ultravision",
+   "Wind Walk",
+   "Blink"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/nightelf/index.html"
+ },
+ {
+  "q": "Which race's worker is the Peon?",
+  "a": "Orc",
+  "w": [
+   "Undead",
+   "Human",
+   "Night Elf"
+  ],
+  "d": "easy",
+  "src": "https://strategywiki.org/wiki/Warcraft_III:_Reign_of_Chaos/Orc_units"
+ },
+ {
+  "q": "Which unit is the Human worker?",
+  "a": "Peasant",
+  "w": [
+   "Acolyte",
+   "Rifleman",
+   "Footman"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/human/units/index.html"
+ },
+ {
+  "q": "Which unit gathers lumber for the Night Elves without using up the trees?",
+  "a": "Wisp",
+  "w": [
+   "Dryad",
+   "Treant",
+   "Archer"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/nightelf/index.html"
+ },
+ {
+  "q": "What must Undead buildings, except the Necropolis, be placed on?",
+  "a": "Blight",
+  "w": [
+   "Corpses",
+   "Haunted gold",
+   "Snow"
+  ],
+  "d": "easy",
+  "src": "https://liquipedia.net/warcraft/Buildings"
+ },
+ {
+  "q": "What is the Human main building called at tier three?",
+  "a": "Castle",
+  "w": [
+   "Fortress",
+   "Stronghold",
+   "Keep"
+  ],
+  "d": "medium",
+  "src": "https://liquipedia.net/warcraft/Buildings"
+ },
+ {
+  "q": "What is the fully upgraded Night Elf main building called?",
+  "a": "Tree of Eternity",
+  "w": [
+   "Tree of Life",
+   "Tree of Ages",
+   "Ancient of Lore"
+  ],
+  "d": "medium",
+  "src": "https://liquipedia.net/warcraft/Buildings"
+ },
+ {
+  "q": "Which Orc food building can be garrisoned with Peons to shoot at attackers?",
+  "a": "Orc Burrow",
+  "w": [
+   "Great Hall",
+   "Watch Tower",
+   "War Mill"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/orc/index.html"
+ },
+ {
+  "q": "Which Night Elf building provides food and restores health and mana?",
+  "a": "Moon Well",
+  "w": [
+   "Tree of Life",
+   "Altar of Elders",
+   "Ancient of Lore"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/nightelf/index.html"
+ },
+ {
+  "q": "What is the Undead food-supply building?",
+  "a": "Ziggurat",
+  "w": [
+   "Crypt",
+   "Boneyard",
+   "Graveyard"
+  ],
+  "d": "medium",
+  "src": "https://liquipedia.net/warcraft/Buildings"
+ },
+ {
+  "q": "What is the Orc hero altar called?",
+  "a": "Altar of Storms",
+  "w": [
+   "Altar of Kings",
+   "Altar of Elders",
+   "Altar of Darkness"
+  ],
+  "d": "medium",
+  "src": "https://liquipedia.net/warcraft/Buildings"
+ },
+ {
+  "q": "What are the Night Elves' living tree buildings, which can uproot and walk, called?",
+  "a": "Ancients",
+  "w": [
+   "Wisps",
+   "Treants",
+   "Dryads"
+  ],
+  "d": "medium",
+  "src": "https://classic.hiveworkshop.com/war3/nightelf/index.html"
+ },
+ {
+  "q": "How do damaged Ancients heal themselves?",
+  "a": "By eating trees",
+  "w": [
+   "By absorbing Wisps",
+   "By drinking from Moon Wells",
+   "By sleeping at night"
+  ],
+  "d": "medium",
+  "src": "https://classic.hiveworkshop.com/war3/nightelf/index.html"
+ },
+ {
+  "q": "Which Orc unit swallows enemies with Devour and beats War Drums?",
+  "a": "Kodo Beast",
+  "w": [
+   "Raider",
+   "Tauren",
+   "Wind Rider"
+  ],
+  "d": "medium",
+  "src": "https://strategywiki.org/wiki/Warcraft_III:_Reign_of_Chaos/Orc_units"
+ },
+ {
+  "q": "Which Shaman spell speeds up an ally's attacks and makes it grow?",
+  "a": "Bloodlust",
+  "w": [
+   "Purge",
+   "Lightning Shield",
+   "Frenzy"
+  ],
+  "d": "easy",
+  "src": "https://strategywiki.org/wiki/Warcraft_III:_Reign_of_Chaos/Orc_units"
+ },
+ {
+  "q": "Which Orc unit can net enemies with Ensnare?",
+  "a": "Raider",
+  "w": [
+   "Troll Headhunter",
+   "Grunt",
+   "Kodo Beast"
+  ],
+  "d": "medium",
+  "src": "https://strategywiki.org/wiki/Warcraft_III:_Reign_of_Chaos/Orc_units"
+ },
+ {
+  "q": "Which Undead unit hauls corpses around the battlefield?",
+  "a": "Meat Wagon",
+  "w": [
+   "Abomination",
+   "Ghoul",
+   "Obsidian Statue"
+  ],
+  "d": "medium",
+  "src": "https://classic.hiveworkshop.com/war3/undead/index.html"
+ },
+ {
+  "q": "Which Undead unit both fights in melee and harvests lumber?",
+  "a": "Ghoul",
+  "w": [
+   "Acolyte",
+   "Crypt Fiend",
+   "Abomination"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Warcraft_III_units"
+ },
+ {
+  "q": "Which Undead flyer heals itself by turning to stone?",
+  "a": "Gargoyle",
+  "w": [
+   "Frost Wyrm",
+   "Destroyer",
+   "Shade"
+  ],
+  "d": "medium",
+  "src": "https://classic.hiveworkshop.com/war3/undead/index.html"
+ },
+ {
+  "q": "Which Undead caster raises skeletons from corpses?",
+  "a": "Necromancer",
+  "w": [
+   "Acolyte",
+   "Banshee",
+   "Lich"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Warcraft_III_units"
+ },
+ {
+  "q": "Which Human unit can steal magical effects with Spell Steal?",
+  "a": "Spell Breaker",
+  "w": [
+   "Sorceress",
+   "Priest",
+   "Dragonhawk Rider"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Warcraft_III_units"
+ },
+ {
+  "q": "Which Human flying unit throws Storm Hammers?",
+  "a": "Gryphon Rider",
+  "w": [
+   "Flying Machine",
+   "Knight",
+   "Dragonhawk Rider"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Warcraft_III_units"
+ },
+ {
+  "q": "Which hero did the Undead gain in The Frozen Throne?",
+  "a": "Crypt Lord",
+  "w": [
+   "Death Knight",
+   "Dreadlord",
+   "Lich"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "Which two units did the Night Elves gain in The Frozen Throne?",
+  "a": "Mountain Giant and Faerie Dragon",
+  "w": [
+   "Dryad and Huntress",
+   "Chimaera and Hippogryph",
+   "Druids of the Claw and Talon"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "In The Frozen Throne, which unit replaced the Orc Catapult?",
+  "a": "Demolisher",
+  "w": [
+   "Siege Engine",
+   "Glaive Thrower",
+   "Meat Wagon"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "What is the Orc item shop added in The Frozen Throne called?",
+  "a": "Voodoo Lounge",
+  "w": [
+   "Tomb of Relics",
+   "Arcane Vault",
+   "Ancient of Wonders"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "Which amphibious race, with Mur'gul Slave workers, is playable in Frozen Throne missions?",
+  "a": "Naga",
+  "w": [
+   "Murlocs",
+   "Nerubians",
+   "Draenei"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/W3XP"
+ },
+ {
+  "q": "Which neutral building sells Goblin Sappers, Zeppelins and Shredders?",
+  "a": "Goblin Laboratory",
+  "w": [
+   "Marketplace",
+   "Mercenary Camp",
+   "Goblin Merchant"
+  ],
+  "d": "medium",
+  "src": "https://classic.hiveworkshop.com/war3/neutral/buildings.shtml"
+ },
+ {
+  "q": "What does a Fountain of Health do for nearby units?",
+  "a": "Heals them over time",
+  "w": [
+   "Grants experience",
+   "Revives fallen heroes",
+   "Makes them invulnerable"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/neutral/buildings.shtml"
+ },
+ {
+  "q": "What does the Warcraft III cheat code WhosYourDaddy do?",
+  "a": "God mode",
+  "w": [
+   "Unlimited mana",
+   "Instant victory",
+   "Removes the fog of war"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/cheatcodes.shtml"
+ },
+ {
+  "q": "Which Warcraft III cheat code gives you gold and lumber?",
+  "a": "GreedIsGood",
+  "w": [
+   "PointBreak",
+   "WarpTen",
+   "ThereIsNoSpoon"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/cheatcodes.shtml"
+ },
+ {
+  "q": "What does the Warcraft III cheat code IseeDeadPeople do?",
+  "a": "Removes the fog of war",
+  "w": [
+   "Raises all dead units",
+   "God mode",
+   "Instant defeat"
+  ],
+  "d": "easy",
+  "src": "https://classic.hiveworkshop.com/war3/cheatcodes.shtml"
+ },
+ {
+  "q": "Which Warcraft III cheat code grants unlimited mana?",
+  "a": "ThereIsNoSpoon",
+  "w": [
+   "StrengthAndHonor",
+   "WhosYourDaddy",
+   "SharpAndShiny"
+  ],
+  "d": "medium",
+  "src": "https://classic.hiveworkshop.com/war3/cheatcodes.shtml"
+ },
+ {
+  "q": "Which Warcraft III cheat code grants instant victory?",
+  "a": "AllYourBaseAreBelongToUs",
+  "w": [
+   "StrengthAndHonor",
+   "WhoIsJohnGalt",
+   "SomebodySetUpUsTheBomb"
+  ],
+  "d": "medium",
+  "src": "https://classic.hiveworkshop.com/war3/cheatcodes.shtml"
+ },
+ {
+  "q": "What does the Frozen Throne cheat TenthLevelTaurenChieftain do?",
+  "a": "Plays a special song",
+  "w": [
+   "Maxes out your heroes",
+   "Spawns a Tauren Chieftain",
+   "Grants god mode"
+  ],
+  "d": "medium",
+  "src": "https://classic.hiveworkshop.com/war3/cheatcodes.shtml"
+ },
+ {
+  "q": "Which StarCraft unit is a secret playable unit in the mission 'Daughters of the Moon'?",
+  "a": "Hydralisk",
+  "w": [
+   "Zergling",
+   "Zealot",
+   "Marine"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Eternity%27s_End_(WC3_campaign)"
+ },
+ {
+  "q": "Beat the game on the hardest difficulty and StarCraft units are wiped out by what?",
+  "a": "An exploding sheep",
+  "w": [
+   "A Hydralisk",
+   "Archimonde",
+   "A nuclear missile"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Eternity%27s_End_(WC3_campaign)"
+ },
+ {
+  "q": "Which worker protests 'Me not that kind of orc!' when clicked too often?",
+  "a": "Peon",
+  "w": [
+   "Acolyte",
+   "Grunt",
+   "Peasant"
+  ],
+  "d": "medium",
+  "src": "https://forums.anandtech.com/threads/what-blizzard-character-says-it-is-a-good-day-to-die.1171508"
+ },
+ {
+  "q": "Which Orc unit asks 'Got milk?' when clicked repeatedly?",
+  "a": "Tauren",
+  "w": [
+   "Grunt",
+   "Shaman",
+   "Peon"
+  ],
+  "d": "easy",
+  "src": "https://forums.anandtech.com/threads/what-blizzard-character-says-it-is-a-good-day-to-die.1171508"
+ }
+]

@@ -1,0 +1,1080 @@
+[
+ {
+  "q": "Which element's name comes from Vanadís, an Old Norse name of the goddess Freyja?",
+  "a": "Vanadium",
+  "w": [
+   "Thorium",
+   "Tantalum",
+   "Niobium"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies"
+ },
+ {
+  "q": "Lutetium takes its name from the Latin name of which city?",
+  "a": "Paris",
+  "w": [
+   "Stockholm",
+   "Copenhagen",
+   "Vienna"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies"
+ },
+ {
+  "q": "Which element's name comes from the Greek for \"hard to get at\"?",
+  "a": "Dysprosium",
+  "w": [
+   "Lanthanum",
+   "Praseodymium",
+   "Astatine"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies"
+ },
+ {
+  "q": "Bunsen and Kirchhoff named which element after the \"deepest red\" of its spectral line?",
+  "a": "Rubidium",
+  "w": [
+   "Indium",
+   "Thallium",
+   "Caesium"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies"
+ },
+ {
+  "q": "Thulium is named after:",
+  "a": "Thule, a mythical far-northern land",
+  "w": [
+   "Tula, a Russian city",
+   "Thuringia, a German state",
+   "A Norse thunder god"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies"
+ },
+ {
+  "q": "Rhenium is named after which river?",
+  "a": "The Rhine",
+  "w": [
+   "The Elbe",
+   "The Rhône",
+   "The Danube"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies"
+ },
+ {
+  "q": "Molybdenum is named after the Greek word for which metal, whose ore it was confused with?",
+  "a": "Lead",
+  "w": [
+   "Silver",
+   "Iron",
+   "Tin"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies"
+ },
+ {
+  "q": "Wollaston named rhodium after the Greek word for which thing, due to its compounds' colour?",
+  "a": "Rose",
+  "w": [
+   "Ruby",
+   "Wine",
+   "Coral"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies"
+ },
+ {
+  "q": "Selenium's name comes from the Greek word for:",
+  "a": "The Moon",
+  "w": [
+   "Salt",
+   "Silver",
+   "The Sun"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies"
+ },
+ {
+  "q": "Niobium honours Niobe, daughter of the mythological figure who also names which element?",
+  "a": "Tantalum",
+  "w": [
+   "Titanium",
+   "Promethium",
+   "Thorium"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies"
+ },
+ {
+  "q": "In 1829 Berzelius discovered an element and named it after which god?",
+  "a": "Thor",
+  "w": [
+   "Loki",
+   "Freyja",
+   "Odin"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies"
+ },
+ {
+  "q": "Nihonium was discovered at which Japanese research institute?",
+  "a": "Riken",
+  "w": [
+   "KEK",
+   "University of Tokyo",
+   "JAXA"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies"
+ },
+ {
+  "q": "Technetium, the first artificially produced element, was found in 1937 by Carlo Perrier and:",
+  "a": "Emilio Segrè",
+  "w": [
+   "Enrico Fermi",
+   "Glenn Seaborg",
+   "Ernest Lawrence"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries"
+ },
+ {
+  "q": "Who discovered francium in 1939?",
+  "a": "Marguerite Perey",
+  "w": [
+   "Irène Joliot-Curie",
+   "Ida Noddack",
+   "Lise Meitner"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries"
+ },
+ {
+  "q": "Who discovered gallium in 1875, naming it after the Latin name for France?",
+  "a": "Paul-Émile Lecoq de Boisbaudran",
+  "w": [
+   "Lars Fredrik Nilson",
+   "Henri Moissan",
+   "Clemens Winkler"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries"
+ },
+ {
+  "q": "Who first isolated elemental fluorine, in 1886?",
+  "a": "Henri Moissan",
+  "w": [
+   "Joseph Gay-Lussac",
+   "Humphry Davy",
+   "André-Marie Ampère"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries"
+ },
+ {
+  "q": "Who discovered iodine in 1811?",
+  "a": "Bernard Courtois",
+  "w": [
+   "Antoine Jérôme Balard",
+   "Humphry Davy",
+   "Joseph Gay-Lussac"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries"
+ },
+ {
+  "q": "Yttria, the earth behind yttrium, was found in 1794 by:",
+  "a": "Johan Gadolin",
+  "w": [
+   "Per Teodor Cleve",
+   "Carl Gustaf Mosander",
+   "Anders Ekeberg"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries"
+ },
+ {
+  "q": "Neptunium was discovered in 1940 by Edwin McMillan and:",
+  "a": "Philip Abelson",
+  "w": [
+   "Arthur Wahl",
+   "Emilio Segrè",
+   "Glenn Seaborg"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries"
+ },
+ {
+  "q": "Which reference mineral sits at 5 on the Mohs scale?",
+  "a": "Apatite",
+  "w": [
+   "Orthoclase",
+   "Calcite",
+   "Fluorite"
+  ],
+  "d": "hard",
+  "src": "https://www.newworldencyclopedia.org/entry/Mohs_scale_of_mineral_hardness"
+ },
+ {
+  "q": "The debye is a unit of:",
+  "a": "Electric dipole moment",
+  "w": [
+   "Wavenumber",
+   "Acoustic impedance",
+   "Magnetic flux"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_scientists_whose_names_are_used_as_units"
+ },
+ {
+  "q": "Which Hungarian physicist names a unit of gravitational gradient?",
+  "a": "Loránd Eötvös",
+  "w": [
+   "Eugene Wigner",
+   "Leó Szilárd",
+   "Dennis Gabor"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_scientists_whose_names_are_used_as_units"
+ },
+ {
+  "q": "The neper, a logarithmic unit, honours:",
+  "a": "John Napier",
+  "w": [
+   "Leonhard Euler",
+   "Alexander Graham Bell",
+   "Henry Briggs"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_scientists_whose_names_are_used_as_units"
+ },
+ {
+  "q": "Which Swede is honoured by the SI unit of radiation dose equivalent?",
+  "a": "Rolf Sievert",
+  "w": [
+   "Manne Siegbahn",
+   "Anders Ångström",
+   "Svante Arrhenius"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_scientists_whose_names_are_used_as_units"
+ },
+ {
+  "q": "As of 2025, who is the only person to win the Nobel Prize in Physics twice?",
+  "a": "John Bardeen",
+  "w": [
+   "Frederick Sanger",
+   "Marie Curie",
+   "Linus Pauling"
+  ],
+  "d": "hard",
+  "src": "https://nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physics"
+ },
+ {
+  "q": "Arthur Ashkin won the 2018 Nobel Prize in Physics, aged 96, for:",
+  "a": "Optical tweezers",
+  "w": [
+   "The CCD image sensor",
+   "The scanning tunneling microscope",
+   "Attosecond light pulses"
+  ],
+  "d": "hard",
+  "src": "https://nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physics"
+ },
+ {
+  "q": "Hulse and Taylor won the 1993 physics prize for discovering a new type of:",
+  "a": "Pulsar",
+  "w": [
+   "Gamma-ray burst",
+   "Exoplanet",
+   "Quasar"
+  ],
+  "d": "hard",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Nobel_Laureate_in_Physics"
+ },
+ {
+  "q": "Which co-inventor of the integrated circuit shared the 2000 Nobel Prize in Physics?",
+  "a": "Jack Kilby",
+  "w": [
+   "Jean Hoerni",
+   "Robert Noyce",
+   "Gordon Moore"
+  ],
+  "d": "hard",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Nobel_Laureate_in_Physics"
+ },
+ {
+  "q": "Akasaki, Amano and which other Japanese scientist shared the 2014 physics prize for blue LEDs?",
+  "a": "Shuji Nakamura",
+  "w": [
+   "Shinya Yamanaka",
+   "Satoshi Ōmura",
+   "Takaaki Kajita"
+  ],
+  "d": "hard",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Nobel_Laureate_in_Physics"
+ },
+ {
+  "q": "Roger Penrose shared the 2020 physics prize with Reinhard Genzel and:",
+  "a": "Andrea Ghez",
+  "w": [
+   "Donna Strickland",
+   "Anne L'Huillier",
+   "Jocelyn Bell Burnell"
+  ],
+  "d": "hard",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Nobel_Laureate_in_Physics"
+ },
+ {
+  "q": "Who shared the 1909 Nobel Prize in Physics with Marconi?",
+  "a": "Karl Ferdinand Braun",
+  "w": [
+   "Nikola Tesla",
+   "Alexander Popov",
+   "Oliver Lodge"
+  ],
+  "d": "hard",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Nobel_Laureate_in_Physics"
+ },
+ {
+  "q": "Ivan Pavlov's 1904 Nobel Prize was awarded for work on the physiology of:",
+  "a": "Digestion",
+  "w": [
+   "Conditioned reflexes",
+   "Respiration",
+   "Sleep"
+  ],
+  "d": "hard",
+  "src": "https://webarchive.library.unt.edu/web/20201214215200/https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physiology_or_Medicine"
+ },
+ {
+  "q": "Emil Theodor Kocher's 1909 Nobel Prize concerned which gland?",
+  "a": "Thyroid",
+  "w": [
+   "Pancreas",
+   "Pituitary",
+   "Adrenal"
+  ],
+  "d": "hard",
+  "src": "https://webarchive.library.unt.edu/web/20201214215200/https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physiology_or_Medicine"
+ },
+ {
+  "q": "Max Theiler won the 1951 Nobel Prize in Medicine for discoveries about which disease?",
+  "a": "Yellow fever",
+  "w": [
+   "Typhus",
+   "Dengue",
+   "Polio"
+  ],
+  "d": "hard",
+  "src": "https://webarchive.library.unt.edu/web/20201214215200/https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physiology_or_Medicine"
+ },
+ {
+  "q": "Which Argentine-born scientist shared the 1984 Medicine prize for monoclonal antibodies?",
+  "a": "César Milstein",
+  "w": [
+   "Bernardo Houssay",
+   "Baruj Benacerraf",
+   "Luis Federico Leloir"
+  ],
+  "d": "hard",
+  "src": "https://webarchive.library.unt.edu/web/20201214215200/https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physiology_or_Medicine"
+ },
+ {
+  "q": "Stanley Prusiner won the 1997 Nobel Prize in Medicine for discovering:",
+  "a": "Prions",
+  "w": [
+   "Telomerase",
+   "Oncogenes",
+   "Retroviruses"
+  ],
+  "d": "hard",
+  "src": "https://webarchive.library.unt.edu/web/20201214215200/https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physiology_or_Medicine"
+ },
+ {
+  "q": "Which Chinese scientist shared the 2015 Medicine prize for a novel therapy against malaria?",
+  "a": "Tu Youyou",
+  "w": [
+   "Shinya Yamanaka",
+   "Yuan Longping",
+   "Satoshi Ōmura"
+  ],
+  "d": "hard",
+  "src": "https://webarchive.library.unt.edu/web/20201214215200/https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physiology_or_Medicine"
+ },
+ {
+  "q": "Which probe made the first soft landing on Venus with data returned?",
+  "a": "Venera 7",
+  "w": [
+   "Mariner 5",
+   "Venera 4",
+   "Venera 9"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_Solar_System_exploration"
+ },
+ {
+  "q": "Which spacecraft was the first to orbit Mars?",
+  "a": "Mariner 9",
+  "w": [
+   "Viking 1",
+   "Mars 2",
+   "Mariner 6"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_Solar_System_exploration"
+ },
+ {
+  "q": "Which spacecraft first orbited Mercury, arriving in March 2011?",
+  "a": "MESSENGER",
+  "w": [
+   "Mariner 10",
+   "BepiColombo",
+   "Akatsuki"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_Solar_System_exploration"
+ },
+ {
+  "q": "Which probe returned the first images of the Moon's far side, in 1959?",
+  "a": "Luna 3",
+  "w": [
+   "Luna 9",
+   "Ranger 7",
+   "Luna 2"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_Solar_System_exploration"
+ },
+ {
+  "q": "Who discovered Uranus's moons Titania and Oberon in 1787?",
+  "a": "William Herschel",
+  "w": [
+   "Gerard Kuiper",
+   "Giovanni Cassini",
+   "William Lassell"
+  ],
+  "d": "hard",
+  "src": "https://www.wikiwand.com/en/Timeline_of_discovery_of_Solar_System_planets_and_their_moons"
+ },
+ {
+  "q": "Who discovered Neptune's moon Triton in 1846?",
+  "a": "William Lassell",
+  "w": [
+   "John Herschel",
+   "Johann Galle",
+   "Urbain Le Verrier"
+  ],
+  "d": "hard",
+  "src": "https://www.wikiwand.com/en/Timeline_of_discovery_of_Solar_System_planets_and_their_moons"
+ },
+ {
+  "q": "Who discovered Mars's moons Phobos and Deimos in 1877?",
+  "a": "Asaph Hall",
+  "w": [
+   "Percival Lowell",
+   "Giovanni Schiaparelli",
+   "E. E. Barnard"
+  ],
+  "d": "hard",
+  "src": "https://www.wikiwand.com/en/Timeline_of_discovery_of_Solar_System_planets_and_their_moons"
+ },
+ {
+  "q": "Who proved the weak Goldbach conjecture in 2013?",
+  "a": "Harald Helfgott",
+  "w": [
+   "James Maynard",
+   "Terence Tao",
+   "Yitang Zhang"
+  ],
+  "d": "hard",
+  "src": "https://cavac.at/cavacopedia/List_of_unsolved_problems_in_mathematics"
+ },
+ {
+  "q": "Who showed in 2020 that the Conway knot is not slice?",
+  "a": "Lisa Piccirillo",
+  "w": [
+   "June Huh",
+   "Maryam Mirzakhani",
+   "Maria Chudnovsky"
+  ],
+  "d": "hard",
+  "src": "https://cavac.at/cavacopedia/List_of_unsolved_problems_in_mathematics"
+ },
+ {
+  "q": "Which two geologic periods are named after ancient Welsh tribes?",
+  "a": "Ordovician and Silurian",
+  "w": [
+   "Cambrian and Silurian",
+   "Cambrian and Ordovician",
+   "Silurian and Devonian"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Geologic_time_scale"
+ },
+ {
+  "q": "Who is credited with inventing the piano, around 1709?",
+  "a": "Bartolomeo Cristofori",
+  "w": [
+   "Antonio Stradivari",
+   "Johann Andreas Stein",
+   "Gottfried Silbermann"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Timeline_of_historic_inventions"
+ },
+ {
+  "q": "Who first synthesised nitroglycerin, in 1847?",
+  "a": "Ascanio Sobrero",
+  "w": [
+   "Alfred Nobel",
+   "Christian Schönbein",
+   "Théophile-Jules Pelouze"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Timeline_of_historic_inventions"
+ },
+ {
+  "q": "Who invented holography, in 1947?",
+  "a": "Dennis Gabor",
+  "w": [
+   "Charles Townes",
+   "Theodore Maiman",
+   "Gabriel Lippmann"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Timeline_of_historic_inventions"
+ },
+ {
+  "q": "Who invented Kevlar, in 1965?",
+  "a": "Stephanie Kwolek",
+  "w": [
+   "Ruth Benerito",
+   "Roy Plunkett",
+   "Wallace Carothers"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Timeline_of_historic_inventions"
+ },
+ {
+  "q": "Who discovered the electron, in 1897?",
+  "a": "J. J. Thomson",
+  "w": [
+   "Ernest Rutherford",
+   "James Chadwick",
+   "Niels Bohr"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Timeline_of_fundamental_physics_discoveries"
+ },
+ {
+  "q": "Ernest Rutherford's 1911 model of the atom came from his discovery of what?",
+  "a": "The atomic nucleus",
+  "w": [
+   "The electron",
+   "The photon",
+   "The neutron"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Timeline_of_fundamental_physics_discoveries"
+ },
+ {
+  "q": "Who discovered the neutron, in 1932?",
+  "a": "James Chadwick",
+  "w": [
+   "Niels Bohr",
+   "Enrico Fermi",
+   "Ernest Rutherford"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Timeline_of_fundamental_physics_discoveries"
+ },
+ {
+  "q": "Who formulated the uncertainty principle, in 1927?",
+  "a": "Werner Heisenberg",
+  "w": [
+   "Paul Dirac",
+   "Erwin Schrödinger",
+   "Max Born"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Timeline_of_fundamental_physics_discoveries"
+ },
+ {
+  "q": "Who discovered X-rays, in 1895?",
+  "a": "Wilhelm Röntgen",
+  "w": [
+   "Heinrich Hertz",
+   "Nikola Tesla",
+   "Henri Becquerel"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Timeline_of_fundamental_physics_discoveries"
+ },
+ {
+  "q": "Who discovered radioactivity in 1896, while studying uranium salts?",
+  "a": "Henri Becquerel",
+  "w": [
+   "Wilhelm Röntgen",
+   "J. J. Thomson",
+   "Ernest Rutherford"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Timeline_of_fundamental_physics_discoveries"
+ },
+ {
+  "q": "In 1905 Einstein proposed light quanta (photons) to explain which phenomenon?",
+  "a": "The photoelectric effect",
+  "w": [
+   "The Zeeman effect",
+   "Blackbody radiation",
+   "Superconductivity"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Timeline_of_fundamental_physics_discoveries"
+ },
+ {
+  "q": "In which year were gravitational waves first directly observed?",
+  "a": "2015",
+  "w": [
+   "2019",
+   "2012",
+   "2017"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Timeline_of_fundamental_physics_discoveries"
+ },
+ {
+  "q": "Who formulated the three laws of planetary motion?",
+  "a": "Johannes Kepler",
+  "w": [
+   "Tycho Brahe",
+   "Nicolaus Copernicus",
+   "Galileo Galilei"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "Who is often called the 'father of modern chemistry'?",
+  "a": "Antoine Lavoisier",
+  "w": [
+   "Robert Boyle",
+   "Humphry Davy",
+   "John Dalton"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "Which element has the chemical symbol K?",
+  "a": "Potassium",
+  "w": [
+   "Phosphorus",
+   "Krypton",
+   "Calcium"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "Which gas is commonly known as 'laughing gas'?",
+  "a": "Nitrous oxide",
+  "w": [
+   "Nitrogen dioxide",
+   "Ammonia",
+   "Carbon monoxide"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "What is the most abundant element in the universe?",
+  "a": "Hydrogen",
+  "w": [
+   "Carbon",
+   "Oxygen",
+   "Helium"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "What is the most abundant element in Earth's crust?",
+  "a": "Oxygen",
+  "w": [
+   "Silicon",
+   "Aluminium",
+   "Iron"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "Which Hawaiian volcano is the largest active volcano on Earth?",
+  "a": "Mauna Loa",
+  "w": [
+   "Kīlauea",
+   "Haleakalā",
+   "Mauna Kea"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "Who proposed the theory of continental drift?",
+  "a": "Alfred Wegener",
+  "w": [
+   "Charles Lyell",
+   "James Hutton",
+   "Harry Hess"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "What was the supercontinent that existed about 300 million years ago?",
+  "a": "Pangaea",
+  "w": [
+   "Rodinia",
+   "Laurasia",
+   "Gondwana"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "What is Saturn's largest moon?",
+  "a": "Titan",
+  "w": [
+   "Iapetus",
+   "Rhea",
+   "Enceladus"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "What was the first rover to operate on Mars, in 1997?",
+  "a": "Sojourner",
+  "w": [
+   "Opportunity",
+   "Spirit",
+   "Curiosity"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "After Sirius, what is the second-brightest star in the night sky?",
+  "a": "Canopus",
+  "w": [
+   "Rigel",
+   "Arcturus",
+   "Vega"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "What is the name of the supermassive black hole at the centre of the Milky Way?",
+  "a": "Sagittarius A*",
+  "w": [
+   "Centaurus A",
+   "Cygnus X-1",
+   "Messier 87*"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "Who first described the circulation of blood pumped by the heart?",
+  "a": "William Harvey",
+  "w": [
+   "Galen",
+   "Edward Jenner",
+   "Andreas Vesalius"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "Who developed the first successful polio vaccine?",
+  "a": "Jonas Salk",
+  "w": [
+   "Albert Sabin",
+   "Louis Pasteur",
+   "Edward Jenner"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "Who invented the first electric battery?",
+  "a": "Alessandro Volta",
+  "w": [
+   "Luigi Galvani",
+   "Benjamin Franklin",
+   "Michael Faraday"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "Who published the periodic table in 1869 that predicted undiscovered elements?",
+  "a": "Dmitri Mendeleev",
+  "w": [
+   "Lothar Meyer",
+   "John Newlands",
+   "Henry Moseley"
+  ],
+  "d": "medium",
+  "src": "https://sciencenotes.org/science-trivia-questions-and-answers/"
+ },
+ {
+  "q": "Which planet orbits the Sun 'on its side', with an axial tilt of about 98°?",
+  "a": "Uranus",
+  "w": [
+   "Neptune",
+   "Saturn",
+   "Mars"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Uranus"
+ },
+ {
+  "q": "Which is the only spacecraft to have visited Uranus?",
+  "a": "Voyager 2",
+  "w": [
+   "Voyager 1",
+   "Cassini",
+   "Pioneer 11"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Uranus"
+ },
+ {
+  "q": "Which is the hottest planet in the Solar System?",
+  "a": "Venus",
+  "w": [
+   "Jupiter",
+   "Mars",
+   "Mercury"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Venus"
+ },
+ {
+  "q": "Venus's thick, planet-wide clouds are made mainly of what?",
+  "a": "Sulfuric acid",
+  "w": [
+   "Methane",
+   "Ammonia",
+   "Water ice"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Venus"
+ },
+ {
+  "q": "What is the largest moon in the Solar System, bigger than Mercury?",
+  "a": "Ganymede",
+  "w": [
+   "Titan",
+   "Io",
+   "Callisto"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Solar_System"
+ },
+ {
+  "q": "Which is the only dwarf planet in the asteroid belt?",
+  "a": "Ceres",
+  "w": [
+   "Hygiea",
+   "Pallas",
+   "Vesta"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Solar_System"
+ },
+ {
+  "q": "What is the closest star to the Solar System?",
+  "a": "Proxima Centauri",
+  "w": [
+   "Sirius",
+   "Barnard's Star",
+   "Alpha Centauri A"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Solar_System"
+ },
+ {
+  "q": "The discovery of which object led the IAU to define 'planet' in 2006 and demote Pluto?",
+  "a": "Eris",
+  "w": [
+   "Sedna",
+   "Haumea",
+   "Makemake"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/136199_Eris"
+ },
+ {
+  "q": "What is the smallest bone in the human body?",
+  "a": "Stapes",
+  "w": [
+   "Hyoid",
+   "Malleus",
+   "Incus"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Stapes"
+ },
+ {
+  "q": "What is the largest internal organ of the human body?",
+  "a": "Liver",
+  "w": [
+   "Small intestine",
+   "Lungs",
+   "Brain"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Largest_body_parts"
+ },
+ {
+  "q": "Insulin is produced by beta cells in which organ?",
+  "a": "Pancreas",
+  "w": [
+   "Liver",
+   "Kidneys",
+   "Thyroid"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Pancreas"
+ },
+ {
+  "q": "In 1665, Robert Hooke coined the term 'cell' while looking at thin slices of what?",
+  "a": "Cork",
+  "w": [
+   "Pond water",
+   "Onion skin",
+   "Leaves"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Cell_(biology)"
+ },
+ {
+  "q": "How many chromosomes does a typical human body cell contain?",
+  "a": "46",
+  "w": [
+   "44",
+   "23",
+   "48"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Cell_(biology)"
+ },
+ {
+  "q": "Which element was first detected in the Sun's spectrum, in 1868, before being found on Earth?",
+  "a": "Helium",
+  "w": [
+   "Hydrogen",
+   "Neon",
+   "Argon"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries"
+ },
+ {
+  "q": "In 1898 the Curies discovered polonium and which other element?",
+  "a": "Radium",
+  "w": [
+   "Thorium",
+   "Radon",
+   "Uranium"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries"
+ },
+ {
+  "q": "Hennig Brand discovered which element in 1669 by processing urine?",
+  "a": "Phosphorus",
+  "w": [
+   "Sulfur",
+   "Nitrogen",
+   "Arsenic"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_chemical_element_discoveries"
+ },
+ {
+  "q": "Which dog, aboard Sputnik 2, became the first animal to orbit Earth?",
+  "a": "Laika",
+  "w": [
+   "Strelka",
+   "Zvezdochka",
+   "Belka"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_the_Space_Race"
+ },
+ {
+  "q": "Who was the first woman in space, in 1963?",
+  "a": "Valentina Tereshkova",
+  "w": [
+   "Sally Ride",
+   "Yelena Kondakova",
+   "Svetlana Savitskaya"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_the_Space_Race"
+ },
+ {
+  "q": "Who performed the first spacewalk, in 1965?",
+  "a": "Alexei Leonov",
+  "w": [
+   "Yuri Gagarin",
+   "Ed White",
+   "Gherman Titov"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_the_Space_Race"
+ },
+ {
+  "q": "Which mission was the first crewed flight to orbit the Moon?",
+  "a": "Apollo 8",
+  "w": [
+   "Apollo 10",
+   "Apollo 11",
+   "Apollo 7"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Timeline_of_the_Space_Race"
+ },
+ {
+  "q": "Which two kinds of mammal lay eggs?",
+  "a": "Platypus and echidna",
+  "w": [
+   "Aardvark and echidna",
+   "Platypus and pangolin",
+   "Pangolin and armadillo"
+  ],
+  "d": "medium",
+  "src": "https://www.collegetransitions.com/blog/science-trivia-questions/"
+ },
+ {
+  "q": "Who was the first woman to win a Nobel Prize?",
+  "a": "Marie Curie",
+  "w": [
+   "Lise Meitner",
+   "Dorothy Hodgkin",
+   "Irène Joliot-Curie"
+  ],
+  "d": "medium",
+  "src": "https://www.collegetransitions.com/blog/science-trivia-questions/"
+ }
+]

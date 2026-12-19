@@ -13,6 +13,7 @@ const MAP = {
   'games-oot': ['videojuegos', 'Zelda: Ocarina of Time'], 'games-wc3': ['videojuegos', 'Warcraft III'], 'games-wow-forever': ['videojuegos', 'WoW: Forever'],
   'games-nintendo': ['videojuegos', 'Nintendo'], 'games-starcraft': ['videojuegos', 'StarCraft'], 'games-dota': ['videojuegos', 'Dota 2'], 'games-general': ['videojuegos', 'General gaming'],
   'general-science': ['general', 'Science'], 'general-geography': ['general', 'World geography'], 'general-history': ['general', 'World history'],
+  'anime-hxh': ['anime', 'Hunter x Hunter'],
 };
 const dir = process.argv[2];
 if (!dir) { console.error('usage: node tools/build-trivia.js <folder>'); process.exit(1); }

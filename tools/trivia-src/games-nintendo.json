@@ -1,0 +1,1102 @@
+[
+ {
+  "q": "In Super Mario World, which Koopaling guards Castle #1?",
+  "a": "Iggy",
+  "w": [
+   "Morton",
+   "Lemmy",
+   "Larry"
+  ],
+  "d": "hard",
+  "src": "https://www.mariowiki.com/Super_Mario_World"
+ },
+ {
+  "q": "How many exits does the Super Mario World file counter track?",
+  "a": "96",
+  "w": [
+   "120",
+   "88",
+   "72"
+  ],
+  "d": "hard",
+  "src": "https://www.mariowiki.com/Super_Mario_World"
+ },
+ {
+  "q": "Which badge does Kanto's Fuchsia City Gym award?",
+  "a": "Soul Badge",
+  "w": [
+   "Rainbow Badge",
+   "Marsh Badge",
+   "Volcano Badge"
+  ],
+  "d": "hard",
+  "src": "https://bulbapedia.bulbagarden.net/wiki/Gym"
+ },
+ {
+  "q": "Who is Sootopolis City's Gym Leader in Pokémon Emerald?",
+  "a": "Juan",
+  "w": [
+   "Wallace",
+   "Steven",
+   "Norman"
+  ],
+  "d": "hard",
+  "src": "https://bulbapedia.bulbagarden.net/wiki/Gym"
+ },
+ {
+  "q": "Which Sinnoh Gym Leader awards the Fen Badge?",
+  "a": "Crasher Wake",
+  "w": [
+   "Volkner",
+   "Byron",
+   "Maylene"
+  ],
+  "d": "hard",
+  "src": "https://bulbapedia.bulbagarden.net/wiki/Gym"
+ },
+ {
+  "q": "Who succeeds Opal as Ballonlea's Gym Leader in Pokémon Sword and Shield?",
+  "a": "Bede",
+  "w": [
+   "Avery",
+   "Klara",
+   "Hop"
+  ],
+  "d": "hard",
+  "src": "https://bulbapedia.bulbagarden.net/wiki/Gym"
+ },
+ {
+  "q": "Which Hoenn badge do Tate and Liza award at the Mossdeep Gym?",
+  "a": "Mind Badge",
+  "w": [
+   "Balance Badge",
+   "Rain Badge",
+   "Feather Badge"
+  ],
+  "d": "hard",
+  "src": "https://bulbapedia.bulbagarden.net/wiki/Gym"
+ },
+ {
+  "q": "How many different endings does the original NES/FDS Metroid have?",
+  "a": "Five",
+  "w": [
+   "Four",
+   "Three",
+   "Two"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Metroid_(video_game)"
+ },
+ {
+  "q": "In Super Mario Land, Princess Daisy is the princess of which kingdom?",
+  "a": "Sarasaland",
+  "w": [
+   "Dinosaur Land",
+   "Subcon",
+   "Isle Delfino"
+  ],
+  "d": "medium",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Mario_series_characters"
+ },
+ {
+  "q": "In Pokémon Red and Green, who is the boss of Team Rocket?",
+  "a": "Giovanni",
+  "w": [
+   "Maxie",
+   "Archer",
+   "Cyrus"
+  ],
+  "d": "medium",
+  "src": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Red_and_Green_Versions"
+ },
+ {
+  "q": "In Pokémon Red and Green, the player's rival is the grandson of whom?",
+  "a": "Professor Oak",
+  "w": [
+   "Bill",
+   "Mr. Fuji",
+   "Professor Elm"
+  ],
+  "d": "medium",
+  "src": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Red_and_Green_Versions"
+ },
+ {
+  "q": "Fairy-type moves are super effective against which type?",
+  "a": "Dragon",
+  "w": [
+   "Fire",
+   "Poison",
+   "Steel"
+  ],
+  "d": "medium",
+  "src": "https://bulbapedia.bulbagarden.net/wiki/Fairy_(type)"
+ },
+ {
+  "q": "On which planet is the original 1986 Metroid set?",
+  "a": "Zebes",
+  "w": [
+   "Aether",
+   "Tallon IV",
+   "SR388"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Metroid_(video_game)"
+ },
+ {
+  "q": "In the original Metroid, who is the commander of the Space Pirates?",
+  "a": "Ridley",
+  "w": [
+   "Mother Brain",
+   "Draygon",
+   "Kraid"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Metroid_(video_game)"
+ },
+ {
+  "q": "What do the best endings of the original Metroid reveal about Samus?",
+  "a": "She is a woman",
+  "w": [
+   "She is a Space Pirate",
+   "She is an android",
+   "She is a Chozo"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Metroid_(video_game)"
+ },
+ {
+  "q": "What is the name of Kirby's home planet?",
+  "a": "Popstar",
+  "w": [
+   "Ripple Star",
+   "Shiver Star",
+   "Halcandra"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Kirby_(series).html"
+ },
+ {
+  "q": "Who is EarthBound's final foe, the 'universal cosmic destroyer'?",
+  "a": "Giygas",
+  "w": [
+   "Mani Mani",
+   "Master Belch",
+   "Starman Deluxe"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/EarthBound"
+ },
+ {
+  "q": "What is the name of the idol duo in the first Splatoon?",
+  "a": "Callie and Marie",
+  "w": [
+   "Shiver and Frye",
+   "Off the Hook",
+   "Pearl and Marina"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Splatoon_(video_game)"
+ },
+ {
+  "q": "In the original Animal Crossing, Tom Nook is what animal in the Japanese version?",
+  "a": "A tanuki",
+  "w": [
+   "A badger",
+   "A red panda",
+   "A fox"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Animal_Crossing_(video_game)"
+ },
+ {
+  "q": "In Animal Crossing, what animal is Mr. Resetti?",
+  "a": "A mole",
+  "w": [
+   "A gopher",
+   "A badger",
+   "A hedgehog"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Animal_Crossing_(video_game)"
+ },
+ {
+  "q": "Which member of Fox McCloud's team in Star Fox is a hare?",
+  "a": "Peppy",
+  "w": [
+   "Falco",
+   "Slippy",
+   "Krystal"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)"
+ },
+ {
+  "q": "In the original Star Fox, the villain Andross is depicted as what animal?",
+  "a": "A monkey",
+  "w": [
+   "A crow",
+   "A wolf",
+   "A lizard"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)"
+ },
+ {
+  "q": "What is the name of Captain Falcon's F-Zero machine?",
+  "a": "Blue Falcon",
+  "w": [
+   "Golden Fox",
+   "Fire Stingray",
+   "Wild Goose"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/F-Zero"
+ },
+ {
+  "q": "In Super Mario World, which Koopaling guards Castle #6 on Chocolate Island?",
+  "a": "Wendy",
+  "w": [
+   "Roy",
+   "Lemmy",
+   "Ludwig"
+  ],
+  "d": "hard",
+  "src": "https://www.mariowiki.com/Super_Mario_World"
+ },
+ {
+  "q": "In Super Mario World, which color of Yoshi can fly no matter which shell it holds in its mouth?",
+  "a": "Blue",
+  "w": [
+   "Yellow",
+   "Green",
+   "Red"
+  ],
+  "d": "medium",
+  "src": "https://www.mariowiki.com/Super_Mario_World"
+ },
+ {
+  "q": "Which of these is the name of a Special Zone level in Super Mario World?",
+  "a": "Tubular",
+  "w": [
+   "Radical",
+   "Righteous",
+   "Bodacious"
+  ],
+  "d": "hard",
+  "src": "https://www.mariowiki.com/Super_Mario_World"
+ },
+ {
+  "q": "What is the name of Rosalina's base that travels through space in Super Mario Galaxy?",
+  "a": "Comet Observatory",
+  "w": [
+   "Gateway Station",
+   "Star Haven",
+   "Starship Mario"
+  ],
+  "d": "medium",
+  "src": "https://www.mariowiki.com/Super_Mario_Galaxy"
+ },
+ {
+  "q": "In Super Mario Galaxy, who is the elderly Luma who serves as Rosalina's butler?",
+  "a": "Polari",
+  "w": [
+   "Luma Elder",
+   "Lubba",
+   "Gearmo"
+  ],
+  "d": "hard",
+  "src": "https://www.mariowiki.com/Super_Mario_Galaxy"
+ },
+ {
+  "q": "In Super Mario Galaxy, which boss do you face in the Ghostly Galaxy?",
+  "a": "Bouldergeist",
+  "w": [
+   "Major Burrows",
+   "Kingfin",
+   "Tarantox"
+  ],
+  "d": "hard",
+  "src": "https://www.mariowiki.com/Super_Mario_Galaxy"
+ },
+ {
+  "q": "In Super Mario Galaxy, Major Burrows is fought in which galaxy?",
+  "a": "Gusty Garden Galaxy",
+  "w": [
+   "Honeyhive Galaxy",
+   "Dusty Dune Galaxy",
+   "Good Egg Galaxy"
+  ],
+  "d": "hard",
+  "src": "https://www.mariowiki.com/Super_Mario_Galaxy"
+ },
+ {
+  "q": "In Super Mario Galaxy, what do Hungry Lumas on the Comet Observatory become after eating Star Bits?",
+  "a": "New galaxies",
+  "w": [
+   "Launch Stars",
+   "1-Up Mushrooms",
+   "Power Stars"
+  ],
+  "d": "medium",
+  "src": "https://www.mariowiki.com/Super_Mario_Galaxy"
+ },
+ {
+  "q": "In Super Mario Galaxy, a Red Star turns Mario into which form?",
+  "a": "Flying Mario",
+  "w": [
+   "Spring Mario",
+   "Boo Mario",
+   "Bee Mario"
+  ],
+  "d": "medium",
+  "src": "https://www.mariowiki.com/Super_Mario_Galaxy"
+ },
+ {
+  "q": "Onix evolves into Steelix when traded while holding which item?",
+  "a": "Metal Coat",
+  "w": [
+   "Dragon Scale",
+   "Hard Stone",
+   "Everstone"
+  ],
+  "d": "medium",
+  "src": "https://bulbapedia.bulbagarden.net/wiki/Trade_evolution"
+ },
+ {
+  "q": "Which item must Dusclops hold when traded to evolve into Dusknoir?",
+  "a": "Reaper Cloth",
+  "w": [
+   "Dubious Disc",
+   "Spell Tag",
+   "Dusk Stone"
+  ],
+  "d": "hard",
+  "src": "https://bulbapedia.bulbagarden.net/wiki/Trade_evolution"
+ },
+ {
+  "q": "Which Pokémon evolves into Gorebyss when traded holding a Deep Sea Scale?",
+  "a": "Clamperl",
+  "w": [
+   "Relicanth",
+   "Shellder",
+   "Luvdisc"
+  ],
+  "d": "hard",
+  "src": "https://bulbapedia.bulbagarden.net/wiki/Trade_evolution"
+ },
+ {
+  "q": "Karrablast evolves into Escavalier when traded for which Pokémon?",
+  "a": "Shelmet",
+  "w": [
+   "Venipede",
+   "Joltik",
+   "Durant"
+  ],
+  "d": "hard",
+  "src": "https://bulbapedia.bulbagarden.net/wiki/Trade_evolution"
+ },
+ {
+  "q": "What must Galarian Farfetch'd do in a single battle to evolve into Sirfetch'd?",
+  "a": "Land three critical hits",
+  "w": [
+   "Win three battles in a row",
+   "Use Leek Slash five times",
+   "Knock out a Fighting type"
+  ],
+  "d": "hard",
+  "src": "https://bulbapedia.bulbagarden.net:443/wiki/Methods_of_evolution"
+ },
+ {
+  "q": "Which Ability is exclusive to Regigigas?",
+  "a": "Slow Start",
+  "w": [
+   "Pressure",
+   "Truant",
+   "Clear Body"
+  ],
+  "d": "hard",
+  "src": "https://m.bulbapedia.bulbagarden.net/wiki/Signature_Ability"
+ },
+ {
+  "q": "Which Pokémon has the signature Ability Disguise?",
+  "a": "Mimikyu",
+  "w": [
+   "Ditto",
+   "Kecleon",
+   "Zoroark"
+  ],
+  "d": "medium",
+  "src": "https://m.bulbapedia.bulbagarden.net/wiki/Signature_Ability"
+ },
+ {
+  "q": "Which Pokémon is the only one with the signature Ability Wonder Guard?",
+  "a": "Shedinja",
+  "w": [
+   "Ninjask",
+   "Spiritomb",
+   "Dusknoir"
+  ],
+  "d": "medium",
+  "src": "https://m.bulbapedia.bulbagarden.net/wiki/Signature_Ability"
+ },
+ {
+  "q": "Which Pokémon has the signature Ability Stance Change?",
+  "a": "Aegislash",
+  "w": [
+   "Cofagrigus",
+   "Bisharp",
+   "Doublade"
+  ],
+  "d": "medium",
+  "src": "https://m.bulbapedia.bulbagarden.net/wiki/Signature_Ability"
+ },
+ {
+  "q": "In Super Metroid, which upgrade is guarded by the Golden Torizo?",
+  "a": "Screw Attack",
+  "w": [
+   "Space Jump",
+   "Speed Booster",
+   "Spazer"
+  ],
+  "d": "hard",
+  "src": "https://metroid.fandom.com/wiki/Torizo"
+ },
+ {
+  "q": "In Super Metroid, which creatures demonstrate the Wall Jump to Samus?",
+  "a": "Etecoons",
+  "w": [
+   "Zebesians",
+   "Chozo statues",
+   "Dachora"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/SuperMetroid"
+ },
+ {
+  "q": "In Super Metroid, what weapon does Samus receive after the baby Metroid's sacrifice?",
+  "a": "Hyper Beam",
+  "w": [
+   "Wave Beam",
+   "Spazer",
+   "Plasma Beam"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/SuperMetroid"
+ },
+ {
+  "q": "In Super Metroid, which item lets Samus electrocute Draygon using the exposed turret wiring?",
+  "a": "Grapple Beam",
+  "w": [
+   "X-Ray Scope",
+   "Spring Ball",
+   "Ice Beam"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/SuperMetroid"
+ },
+ {
+  "q": "In Metroid Prime, which boss does Samus defeat aboard the Frigate Orpheon?",
+  "a": "Parasite Queen",
+  "w": [
+   "Hive Mecha",
+   "Thardus",
+   "Omega Pirate"
+  ],
+  "d": "hard",
+  "src": "https://metroid.fandom.com/wiki/Metroid_Prime_(game)"
+ },
+ {
+  "q": "In Metroid Prime, how many Chozo Artifacts must Samus collect to open the Impact Crater?",
+  "a": "12",
+  "w": [
+   "10",
+   "9",
+   "7"
+  ],
+  "d": "medium",
+  "src": "https://metroid.fandom.com/wiki/Metroid_Prime_(game)"
+ },
+ {
+  "q": "In Metroid Prime, Samus gets the Phazon Suit after defeating which boss?",
+  "a": "Omega Pirate",
+  "w": [
+   "Flaahgra",
+   "Thardus",
+   "Meta Ridley"
+  ],
+  "d": "hard",
+  "src": "https://metroid.fandom.com/wiki/Metroid_Prime_(game)"
+ },
+ {
+  "q": "In Metroid Prime, what does the dying Metroid Prime absorb from Samus, foreshadowing Dark Samus?",
+  "a": "Her Phazon Suit",
+  "w": [
+   "Her Charge Beam",
+   "Her Morph Ball",
+   "Her Varia Suit"
+  ],
+  "d": "hard",
+  "src": "https://metroid.fandom.com/wiki/Metroid_Prime_(game)"
+ },
+ {
+  "q": "In Kirby Super Star's Milky Way Wishes, what does Marx wish for from the comet Nova?",
+  "a": "Control of Popstar",
+  "w": [
+   "Eternal life",
+   "Revival of Dark Matter",
+   "To stop the Sun and Moon"
+  ],
+  "d": "medium",
+  "src": "https://wikirby.com/wiki/Marx"
+ },
+ {
+  "q": "What is the name of Meta Knight's battleship in the Kirby series?",
+  "a": "Halberd",
+  "w": [
+   "Lor Starcutter",
+   "Starship Popstar",
+   "Access Ark"
+  ],
+  "d": "medium",
+  "src": "https://www.wikirby.com/wiki/Halberd"
+ },
+ {
+  "q": "In Revenge of Meta Knight, which giant robot does Kirby fight aboard the Halberd?",
+  "a": "Heavy Lobster",
+  "w": [
+   "Kabula",
+   "Computer Virus",
+   "HR-H"
+  ],
+  "d": "hard",
+  "src": "https://www.wikirby.com/wiki/Halberd"
+ },
+ {
+  "q": "Which creatures fuel the Halberd's Reactor in Revenge of Meta Knight?",
+  "a": "Wheelies",
+  "w": [
+   "Scarfies",
+   "Waddle Dees",
+   "Bronto Burts"
+  ],
+  "d": "hard",
+  "src": "https://www.wikirby.com/wiki/Halberd"
+ },
+ {
+  "q": "In Milky Way Wishes, since Kirby can't inhale abilities, how does he gain them?",
+  "a": "Deluxe Copy Essences",
+  "w": [
+   "Ability Scrolls",
+   "Dream Rods",
+   "Copy Palettes"
+  ],
+  "d": "hard",
+  "src": "https://tropedia.fandom.com/wiki/Kirby_Super_Star"
+ },
+ {
+  "q": "In Fire Emblem Awakening, who is Lucina's father?",
+  "a": "Chrom",
+  "w": [
+   "Robin",
+   "Lon'qu",
+   "Frederick"
+  ],
+  "d": "medium",
+  "src": "https://fireemblemwiki.org/wiki/Lucina"
+ },
+ {
+  "q": "In Fire Emblem Awakening, where is Lucina's Brand of Naga (the Exalt's mark)?",
+  "a": "In her left eye",
+  "w": [
+   "On the back of her hand",
+   "On her right shoulder",
+   "In her right eye"
+  ],
+  "d": "hard",
+  "src": "https://fireemblemwiki.org/wiki/Lucina"
+ },
+ {
+  "q": "In Fire Emblem Awakening, which fell dragon destroyed Lucina's future?",
+  "a": "Grima",
+  "w": [
+   "Medeus",
+   "Loptous",
+   "Duma"
+  ],
+  "d": "medium",
+  "src": "https://fireemblemwiki.org/wiki/Lucina"
+ },
+ {
+  "q": "In Fire Emblem: Three Houses, what masked alter ego does Edelgard use?",
+  "a": "Flame Emperor",
+  "w": [
+   "Masked Knight",
+   "Death Knight",
+   "Black Knight"
+  ],
+  "d": "medium",
+  "src": "https://fireemblemwiki.org/wiki/Edelgard"
+ },
+ {
+  "q": "In Fire Emblem: Three Houses, who is Edelgard's loyal vassal and retainer?",
+  "a": "Hubert",
+  "w": [
+   "Ferdinand",
+   "Caspar",
+   "Dedue"
+  ],
+  "d": "medium",
+  "src": "https://fireemblemwiki.org/wiki/Edelgard"
+ },
+ {
+  "q": "Besides the Crest of Flames, which minor Crest does Edelgard bear in Three Houses?",
+  "a": "Crest of Seiros",
+  "w": [
+   "Crest of Cichol",
+   "Crest of Indech",
+   "Crest of Charon"
+  ],
+  "d": "hard",
+  "src": "https://fireemblemwiki.org/wiki/Edelgard"
+ },
+ {
+  "q": "In Three Houses' Crimson Flower route, what ultimate form does Rhea take in the final battle?",
+  "a": "The Immaculate One",
+  "w": [
+   "The Silver Maiden",
+   "The Fell Star",
+   "The Hegemon Husk"
+  ],
+  "d": "hard",
+  "src": "https://fireemblemwiki.org/wiki/Edelgard"
+ },
+ {
+  "q": "In Xenoblade Chronicles, who wielded the Monado before Shulk, losing the use of his arm?",
+  "a": "Dunban",
+  "w": [
+   "Reyn",
+   "Mumkhar",
+   "Dickson"
+  ],
+  "d": "medium",
+  "src": "https://www.xenoserieswiki.org/wiki/Monado"
+ },
+ {
+  "q": "In Xenoblade Chronicles, who is the Faced Mechon Metal Face revealed to be?",
+  "a": "Mumkhar",
+  "w": [
+   "Egil",
+   "Alvis",
+   "Dickson"
+  ],
+  "d": "hard",
+  "src": "https://www.xenoserieswiki.org/wiki/Monado"
+ },
+ {
+  "q": "In Xenoblade Chronicles, which goddess of Mechonis shares Fiora's body?",
+  "a": "Meyneth",
+  "w": [
+   "Pneuma",
+   "Lorithia",
+   "Galea"
+  ],
+  "d": "hard",
+  "src": "https://www.xenoserieswiki.org/wiki/Monado"
+ },
+ {
+  "q": "In Xenoblade Chronicles, what does Shulk create with his friends' will to destroy Zanza?",
+  "a": "Monado III",
+  "w": [
+   "Monado Replica",
+   "Monado II",
+   "Monado REX"
+  ],
+  "d": "hard",
+  "src": "https://www.xenoserieswiki.org/wiki/Monado"
+ },
+ {
+  "q": "In Xenoblade Chronicles, the original Monado's blade cannot harm which race?",
+  "a": "Homs",
+  "w": [
+   "Telethia",
+   "Bionis monsters",
+   "Mechon"
+  ],
+  "d": "medium",
+  "src": "https://www.xenoserieswiki.org/wiki/Monado"
+ },
+ {
+  "q": "In Pikmin, what is the name of Captain Olimar's home planet?",
+  "a": "Hocotate",
+  "w": [
+   "Hocotatia",
+   "Koppai",
+   "PNF-404"
+  ],
+  "d": "medium",
+  "src": "https://www.pikminwiki.com/Omar"
+ },
+ {
+  "q": "What is the name of Olimar's ship that crashes at the start of the first Pikmin?",
+  "a": "S.S. Dolphin",
+  "w": [
+   "S.S. Orion",
+   "S.S. Drake",
+   "S.S. Shepherd"
+  ],
+  "d": "medium",
+  "src": "https://www.pikminwiki.com/Dolphin"
+ },
+ {
+  "q": "In the first Pikmin, how many required ship parts must Olimar recover to escape?",
+  "a": "25",
+  "w": [
+   "20",
+   "30",
+   "29"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Pikmin_(video_game)"
+ },
+ {
+  "q": "In Pikmin, which element of PNF-404's air is poisonous to Olimar?",
+  "a": "Oxygen",
+  "w": [
+   "Hydrogen",
+   "Nitrogen",
+   "Carbon dioxide"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Pikmin_(video_game)"
+ },
+ {
+  "q": "In the first Pikmin, which Pikmin type can carry bomb rocks?",
+  "a": "Yellow Pikmin",
+  "w": [
+   "Red Pikmin",
+   "Blue Pikmin",
+   "Purple Pikmin"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Pikmin_(video_game)"
+ },
+ {
+  "q": "In the first Pikmin's best ending, the final ship part is taken from which creature?",
+  "a": "Emperor Bulblax",
+  "w": [
+   "Goolix",
+   "Smoky Progg",
+   "Beady Long Legs"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Pikmin_(video_game)"
+ },
+ {
+  "q": "Olimar named the Pikmin after which food from his home planet they resemble?",
+  "a": "Pikpik carrots",
+  "w": [
+   "Hocotate radishes",
+   "Pikpik peppers",
+   "Pellet posies"
+  ],
+  "d": "hard",
+  "src": "https://www.pikminwiki.com/Omar"
+ },
+ {
+  "q": "In Donkey Kong Country (1994), who was guarding DK's banana hoard when it was stolen?",
+  "a": "Diddy Kong",
+  "w": [
+   "Cranky Kong",
+   "Candy Kong",
+   "Funky Kong"
+  ],
+  "d": "medium",
+  "src": "https://mariowiki.com/Donkey_Kong_Country"
+ },
+ {
+  "q": "Which Donkey Kong Country Animal Buddy is an ostrich?",
+  "a": "Expresso",
+  "w": [
+   "Squawks",
+   "Winky",
+   "Rattly"
+  ],
+  "d": "hard",
+  "src": "https://mariowiki.com/Donkey_Kong_Country"
+ },
+ {
+  "q": "In Donkey Kong Country (1994), which boss rules Vine Valley?",
+  "a": "Queen B.",
+  "w": [
+   "Dumb Drum",
+   "Very Gnawty",
+   "Master Necky"
+  ],
+  "d": "hard",
+  "src": "https://mariowiki.com/Donkey_Kong_Country"
+ },
+ {
+  "q": "In Donkey Kong Country (1994), what service does Candy Kong offer?",
+  "a": "Saving the game",
+  "w": [
+   "Hints and advice",
+   "Flights across the island",
+   "Selling items"
+  ],
+  "d": "medium",
+  "src": "https://mariowiki.com/Donkey_Kong_Country"
+ },
+ {
+  "q": "In Star Fox 64, which pilot betrayed James McCloud on Venom?",
+  "a": "Pigma Dengar",
+  "w": [
+   "Wolf O'Donnell",
+   "Leon Powalski",
+   "Andrew Oikonny"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/StarFox64"
+ },
+ {
+  "q": "In Star Fox 64, which vehicle is used in the underwater level Aquas?",
+  "a": "Blue Marine",
+  "w": [
+   "Arwing",
+   "Great Fox",
+   "Landmaster"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/StarFox64"
+ },
+ {
+  "q": "In Star Fox 64, what giant mothership threatens the Cornerian base on Katina?",
+  "a": "Saucerer",
+  "w": [
+   "Gorgon",
+   "Mechbeth",
+   "Spyborg"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/StarFox64"
+ },
+ {
+  "q": "In Star Fox 64, which Sector X boss can knock Slippy toward Titania?",
+  "a": "Spyborg",
+  "w": [
+   "Granga",
+   "Golemech",
+   "Zoness Sarumarine"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/StarFox64"
+ },
+ {
+  "q": "In Star Fox 64, what does Andross become after his outer face is destroyed?",
+  "a": "A giant brain with eyes",
+  "w": [
+   "A swarm of drones",
+   "A robotic monkey",
+   "A wolf-shaped ship"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/StarFox64"
+ },
+ {
+  "q": "In Star Fox 64, on which planet can Fox reroute an enemy supply train into a fuel bunker?",
+  "a": "Macbeth",
+  "w": [
+   "Zoness",
+   "Titania",
+   "Fichina"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/StarFox64"
+ },
+ {
+  "q": "In Splatoon, what giant creature powering Inkopolis disappears at the start of the story?",
+  "a": "The Great Zapfish",
+  "w": [
+   "The Great Octoweapon",
+   "The Mega Zapfish",
+   "The Golden Squid"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Splatoon_(video_game)"
+ },
+ {
+  "q": "Who leads the Octarians in the first Splatoon's Octo Valley campaign?",
+  "a": "DJ Octavio",
+  "w": [
+   "Commander Tartar",
+   "Mr. Grizz",
+   "Octo Samurai"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Splatoon_(video_game)"
+ },
+ {
+  "q": "In Splatoon, who recruits Agent 3 as the former captain of the Squidbeak Splatoon?",
+  "a": "Cap'n Cuttlefish",
+  "w": [
+   "Marie",
+   "Sheldon",
+   "Crusty Sean"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Splatoon_(video_game)"
+ },
+ {
+  "q": "In Splatoon, which cat announces the results of Turf War matches?",
+  "a": "Judd",
+  "w": [
+   "Jelonzo",
+   "Sheldon",
+   "Spyke"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Splatoon_(video_game)"
+ },
+ {
+  "q": "In the original Animal Crossing, who meets the player on the train and sets their look?",
+  "a": "Rover",
+  "w": [
+   "K.K. Slider",
+   "Porter",
+   "Kapp'n"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Animal_Crossing_(video_game)"
+ },
+ {
+  "q": "In the original Animal Crossing, what is the mortgage on the player's first house?",
+  "a": "19,800 Bells",
+  "w": [
+   "5,000 Bells",
+   "39,800 Bells",
+   "98,000 Bells"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Animal_Crossing_(video_game)"
+ },
+ {
+  "q": "In Animal Crossing, which calmer brother of Mr. Resetti sometimes appears instead of him?",
+  "a": "Don Resetti",
+  "w": [
+   "Moley Resetti",
+   "Ron Resetti",
+   "Rusty Resetti"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Animal_Crossing_(video_game)"
+ },
+ {
+  "q": "In EarthBound, which tiny creature from the future warns Ness about Giygas?",
+  "a": "Buzz Buzz",
+  "w": [
+   "Starman Jr.",
+   "Tenda",
+   "Mr. Saturn"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/EarthBound"
+ },
+ {
+  "q": "In EarthBound, what item does Ness use to record the melodies of the eight sanctuaries?",
+  "a": "Sound Stone",
+  "w": [
+   "Franklin Badge",
+   "Mr. Saturn coin",
+   "Hand-Aid"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/EarthBound"
+ },
+ {
+  "q": "In EarthBound, which statue influences the cultists of Happy Happy Village?",
+  "a": "Mani Mani Statue",
+  "w": [
+   "Moonside Totem",
+   "Statue of Giygas",
+   "Belch Idol"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/EarthBound"
+ },
+ {
+  "q": "In EarthBound, what device sends the party back in time with their souls in robot bodies?",
+  "a": "Phase Distorter",
+  "w": [
+   "Time Machine Mk II",
+   "Mu Gate",
+   "Sky Runner"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/EarthBound"
+ },
+ {
+  "q": "In EarthBound, which party member is the prince of Dalaam?",
+  "a": "Poo",
+  "w": [
+   "Jeff",
+   "Paula",
+   "Pokey"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/EarthBound"
+ },
+ {
+  "q": "In EarthBound, from which snowy town does Jeff come?",
+  "a": "Winters",
+  "w": [
+   "Twoson",
+   "Threed",
+   "Summers"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/EarthBound"
+ },
+ {
+  "q": "In EarthBound, in which dreamlike realm does Ness confront his own dark side?",
+  "a": "Magicant",
+  "w": [
+   "Lumine Hall",
+   "Saturn Valley",
+   "Moonside"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/EarthBound"
+ },
+ {
+  "q": "In F-Zero, what is Captain Falcon's profession besides racing?",
+  "a": "Bounty hunter",
+  "w": [
+   "Mechanic",
+   "Police officer",
+   "Starship pilot"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/F-Zero"
+ },
+ {
+  "q": "In F-Zero X, which cup generates random tracks?",
+  "a": "X Cup",
+  "w": [
+   "Queen Cup",
+   "Ace Cup",
+   "Joker Cup"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/F-Zero"
+ },
+ {
+  "q": "In Super Mario Galaxy, which Prankster Comet makes Mario race against a shadowy copy of himself?",
+  "a": "Cosmic Comet",
+  "w": [
+   "Speedy Comet",
+   "Daredevil Comet",
+   "Fast-Foe Comet"
+  ],
+  "d": "hard",
+  "src": "https://www.mariowiki.com/Super_Mario_Galaxy"
+ }
+]

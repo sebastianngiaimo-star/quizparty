@@ -1,0 +1,1102 @@
+[
+ {
+  "q": "Punta Pariñas, the westernmost point of mainland South America, lies in which province of Piura?",
+  "a": "Talara",
+  "w": [
+   "Sechura",
+   "Sullana",
+   "Paita"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Punta_Pari%C3%B1as"
+ },
+ {
+  "q": "At −34 m, what is the lowest point in Peru?",
+  "a": "Bayóvar Depression",
+  "w": [
+   "Pampa de Villacurí",
+   "Pampa de Majes",
+   "Salinas de Huacho"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Peru"
+ },
+ {
+  "q": "With which neighbouring country does Peru share its shortest land border?",
+  "a": "Chile",
+  "w": [
+   "Ecuador",
+   "Bolivia",
+   "Colombia"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Peru"
+ },
+ {
+  "q": "Peru's northernmost point, in Loreto, lies on which river?",
+  "a": "Putumayo River",
+  "w": [
+   "Morona River",
+   "Napo River",
+   "Yavarí River"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Peru"
+ },
+ {
+  "q": "Which Pulgar Vidal region spans roughly 3,500 to 4,100 m and is also called Jalca?",
+  "a": "Suni",
+  "w": [
+   "Quechua",
+   "Puna",
+   "Janca"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Life_zones_of_Peru"
+ },
+ {
+  "q": "In Pulgar Vidal's scheme, the high jungle between about 400 and 1,000 m is called…",
+  "a": "Rupa Rupa",
+  "w": [
+   "Yunga",
+   "Chala",
+   "Omagua"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Life_zones_of_Peru"
+ },
+ {
+  "q": "Which river drains the western side of the Cordillera Blanca to the Pacific?",
+  "a": "Santa River",
+  "w": [
+   "Fortaleza River",
+   "Pativilca River",
+   "Casma River"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Cordillera_Blanca"
+ },
+ {
+  "q": "Siula Grande, the peak of Joe Simpson's 'Touching the Void', is in which Peruvian range?",
+  "a": "Cordillera Huayhuash",
+  "w": [
+   "Cordillera Vilcanota",
+   "Cordillera Raura",
+   "Cordillera Blanca"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Cordillera_Huayhuash"
+ },
+ {
+  "q": "The Apurímac joins which river to form the Ene?",
+  "a": "Mantaro",
+  "w": [
+   "Pampas",
+   "Perené",
+   "Urubamba"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Mantaro_River"
+ },
+ {
+  "q": "Near which Loreto town do the Marañón and Ucayali meet to form the Amazon?",
+  "a": "Nauta",
+  "w": [
+   "Requena",
+   "Yurimaguas",
+   "Pebas"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Ucayali_River"
+ },
+ {
+  "q": "The Pongo de Manseriche, the last gorge before the flat Amazon basin, is on which river?",
+  "a": "Marañón",
+  "w": [
+   "Urubamba",
+   "Huallaga",
+   "Santiago"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Mara%C3%B1%C3%B3n_River"
+ },
+ {
+  "q": "In March 2024 a Peruvian court ruled that which river has its own fundamental rights?",
+  "a": "Marañón",
+  "w": [
+   "Huallaga",
+   "Rímac",
+   "Ucayali"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Mara%C3%B1%C3%B3n_River"
+ },
+ {
+  "q": "What is the largest lake lying entirely within Peruvian territory?",
+  "a": "Lake Junín",
+  "w": [
+   "Lake Parinacochas",
+   "Lake Lagunillas",
+   "Lake Arapa"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Lake_Junin"
+ },
+ {
+  "q": "Per INEI, which department capital stands at the highest altitude, about 4,373 m?",
+  "a": "Cerro de Pasco",
+  "w": [
+   "Puno",
+   "Huancavelica",
+   "Cusco"
+  ],
+  "d": "hard",
+  "src": "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1872/cap01/cap01.pdf"
+ },
+ {
+  "q": "Per INEI, which is Peru's deepest canyon, at about 3,354 m?",
+  "a": "Cotahuasi",
+  "w": [
+   "Colca",
+   "Apurímac",
+   "Marañón"
+  ],
+  "d": "hard",
+  "src": "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1872/cap01/cap01.pdf"
+ },
+ {
+  "q": "Which volcano holds the largest ice cap in the tropics?",
+  "a": "Coropuna",
+  "w": [
+   "Ampato",
+   "Solimana",
+   "Chachani"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Coropuna"
+ },
+ {
+  "q": "Mummy Juanita, the 'Ice Maiden', was found in 1995 on which volcano?",
+  "a": "Ampato",
+  "w": [
+   "Coropuna",
+   "Misti",
+   "Sabancaya"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Mummy_Juanita"
+ },
+ {
+  "q": "In which year did the ICJ issue its ruling on the Peru–Chile maritime dispute?",
+  "a": "2014",
+  "w": [
+   "2016",
+   "2012",
+   "2008"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Chilean%E2%80%93Peruvian_territorial_dispute"
+ },
+ {
+  "q": "Santa Rosa de Yavarí, facing Leticia and Tabatinga, belongs to which province of Loreto?",
+  "a": "Mariscal Ramón Castilla",
+  "w": [
+   "Requena",
+   "Maynas",
+   "Putumayo"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Santa_Rosa_de_Yavar%C3%AD"
+ },
+ {
+  "q": "Callao's Mi Perú district, created in 2014, was split off from which district?",
+  "a": "Ventanilla",
+  "w": [
+   "Bellavista",
+   "Carmen de La Legua-Reynoso",
+   "Callao"
+  ],
+  "d": "hard",
+  "src": "https://kaweah.freedombox.rocks/kiwix/wikipedia_en_all_maxi_2023-10/Mi_Peru_District"
+ },
+ {
+  "q": "Which was the least populous district of Callao in the 2017 census?",
+  "a": "La Punta",
+  "w": [
+   "La Perla",
+   "Bellavista",
+   "Mi Perú"
+  ],
+  "d": "hard",
+  "src": "https://www.citypopulation.de/en/peru/callao/admin"
+ },
+ {
+  "q": "The Ballestas Islands belong to which province of Ica?",
+  "a": "Pisco",
+  "w": [
+   "Ica",
+   "Nazca",
+   "Chincha"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Ballestas_Islands"
+ },
+ {
+  "q": "Which Paracas Reserve rock formation was destroyed by the 2007 earthquake?",
+  "a": "La Catedral",
+  "w": [
+   "La Mina",
+   "Playa Roja",
+   "El Candelabro"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Paracas_National_Reserve"
+ },
+ {
+  "q": "Which is Peru's largest national park by area?",
+  "a": "Alto Purús",
+  "w": [
+   "Cordillera Azul",
+   "Manu",
+   "Sierra del Divisor"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Peru"
+ },
+ {
+  "q": "Yaguas National Park, created in 2018, is in which department?",
+  "a": "Loreto",
+  "w": [
+   "Ucayali",
+   "Amazonas",
+   "Madre de Dios"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Peru"
+ },
+ {
+  "q": "Cerros de Amotape National Park spans Tumbes and which other department?",
+  "a": "Piura",
+  "w": [
+   "Amazonas",
+   "Lambayeque",
+   "Cajamarca"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Peru"
+ },
+ {
+  "q": "The Pampa Galeras – Barbara D'Achille National Reserve is in which department?",
+  "a": "Ayacucho",
+  "w": [
+   "Apurímac",
+   "Arequipa",
+   "Huancavelica"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Peru"
+ },
+ {
+  "q": "The Lagunas de Mejía National Sanctuary is on the coast of which department?",
+  "a": "Arequipa",
+  "w": [
+   "Tacna",
+   "Moquegua",
+   "Ica"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Peru"
+ },
+ {
+  "q": "The Bosque de Pómac Historic Sanctuary is in which department?",
+  "a": "Lambayeque",
+  "w": [
+   "La Libertad",
+   "Tumbes",
+   "Piura"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Peru"
+ },
+ {
+  "q": "Which Peruvian World Heritage Site has been on the 'in Danger' list since its inscription?",
+  "a": "Chan Chan",
+  "w": [
+   "Chavín",
+   "Nazca Lines",
+   "Caral-Supe"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Peru"
+ },
+ {
+  "q": "The Chankillo complex, inscribed by UNESCO in 2021, is in which department?",
+  "a": "Áncash",
+  "w": [
+   "La Libertad",
+   "Lima",
+   "Lambayeque"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Peru"
+ },
+ {
+  "q": "In which year was the Sacred City of Caral-Supe inscribed as a World Heritage Site?",
+  "a": "2009",
+  "w": [
+   "1997",
+   "2014",
+   "2001"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Peru"
+ },
+ {
+  "q": "Qhapaq Ñan is a World Heritage Site shared by Peru, Argentina, Bolivia, Chile, Colombia and…",
+  "a": "Ecuador",
+  "w": [
+   "Brazil",
+   "Venezuela",
+   "Paraguay"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Peru"
+ },
+ {
+  "q": "Which department was split off from Loreto in 1980?",
+  "a": "Ucayali",
+  "w": [
+   "Amazonas",
+   "San Martín",
+   "Madre de Dios"
+  ],
+  "d": "hard",
+  "src": "https://statoids.com/upe.html"
+ },
+ {
+  "q": "Which city became the capital of the Lima Region when Lima Province split off in 2002?",
+  "a": "Huacho",
+  "w": [
+   "Huaral",
+   "Barranca",
+   "Cañete"
+  ],
+  "d": "hard",
+  "src": "https://statoids.com/upe.html"
+ },
+ {
+  "q": "Excluding Callao, which is Peru's smallest department by area?",
+  "a": "Tumbes",
+  "w": [
+   "Lambayeque",
+   "Moquegua",
+   "Tacna"
+  ],
+  "d": "hard",
+  "src": "https://statoids.com/upe.html"
+ },
+ {
+  "q": "After Loreto, which is Peru's second-largest department by area?",
+  "a": "Ucayali",
+  "w": [
+   "Puno",
+   "Madre de Dios",
+   "Cusco"
+  ],
+  "d": "hard",
+  "src": "https://statoids.com/upe.html"
+ },
+ {
+  "q": "Which department has the most provinces (20)?",
+  "a": "Áncash",
+  "w": [
+   "Puno",
+   "Cajamarca",
+   "Cusco"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Provinces_of_Peru"
+ },
+ {
+  "q": "Zorritos is the capital of which province of Tumbes?",
+  "a": "Contralmirante Villar",
+  "w": [
+   "Zarumilla",
+   "Talara",
+   "Tumbes"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Provinces_of_Peru"
+ },
+ {
+  "q": "Bambamarca is the capital of which province of Cajamarca?",
+  "a": "Hualgayoc",
+  "w": [
+   "Santa Cruz",
+   "Cutervo",
+   "Chota"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Provinces_of_Peru"
+ },
+ {
+  "q": "Iñapari, on the Brazilian border, is the capital of which province of Madre de Dios?",
+  "a": "Tahuamanu",
+  "w": [
+   "Manu",
+   "Tambopata",
+   "Purús"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Provinces_of_Peru"
+ },
+ {
+  "q": "Juliaca is the capital of which province of Puno?",
+  "a": "San Román",
+  "w": [
+   "El Collao",
+   "Azángaro",
+   "Lampa"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Provinces_of_Peru"
+ },
+ {
+  "q": "Which river drains Lake Titicaca southward toward Lake Poopó?",
+  "a": "Desaguadero",
+  "w": [
+   "Coata",
+   "Ilave",
+   "Ramis"
+  ],
+  "d": "hard",
+  "src": "https://www.newworldencyclopedia.org/entry/Lake_Titicaca"
+ },
+ {
+  "q": "The Mantaro Hydroelectric Complex is located in which department?",
+  "a": "Huancavelica",
+  "w": [
+   "Junín",
+   "Pasco",
+   "Ayacucho"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Mantaro_River"
+ },
+ {
+  "q": "Which national park was created in 1983 in San Martín?",
+  "a": "Río Abiseo",
+  "w": [
+   "Yanachaga–Chemillén",
+   "Cordillera Azul",
+   "Tingo María"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Peru"
+ },
+ {
+  "q": "Yanachaga–Chemillén National Park, created in 1986, is in which department?",
+  "a": "Pasco",
+  "w": [
+   "Junín",
+   "Huánuco",
+   "Ucayali"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Peru"
+ },
+ {
+  "q": "Which national park, created in 2012, was the first established under President Humala?",
+  "a": "Güeppí-Sekime",
+  "w": [
+   "Sierra del Divisor",
+   "Ichigkat Muja",
+   "Yaguas"
+  ],
+  "d": "hard",
+  "src": "https://gestion.pe/economia/presidente-humala-promulgo-creacion-parque-nacional-sierra-divisor-104453-noticia/"
+ },
+ {
+  "q": "Sierra del Divisor National Park (2015) spans Loreto and which other department?",
+  "a": "Ucayali",
+  "w": [
+   "Huánuco",
+   "Madre de Dios",
+   "San Martín"
+  ],
+  "d": "hard",
+  "src": "https://gestion.pe/economia/presidente-humala-promulgo-creacion-parque-nacional-sierra-divisor-104453-noticia/"
+ },
+ {
+  "q": "San Fernando National Reserve, created in 2011, is in which department?",
+  "a": "Ica",
+  "w": [
+   "Arequipa",
+   "Moquegua",
+   "Lima"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Peru"
+ },
+ {
+  "q": "Illescas National Reserve, created in 2021, is in which department?",
+  "a": "Piura",
+  "w": [
+   "Tumbes",
+   "Lambayeque",
+   "La Libertad"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Peru"
+ },
+ {
+  "q": "Megantoni National Sanctuary, created in 2004, is in which department?",
+  "a": "Cusco",
+  "w": [
+   "Ucayali",
+   "Junín",
+   "Madre de Dios"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Peru"
+ },
+ {
+  "q": "Ampay National Sanctuary, created in 1987, is in which department?",
+  "a": "Apurímac",
+  "w": [
+   "Ayacucho",
+   "Cusco",
+   "Huancavelica"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Peru"
+ },
+ {
+  "q": "The Amarakaeri Communal Reserve, created in 2002, is in which department?",
+  "a": "Madre de Dios",
+  "w": [
+   "Puno",
+   "Ucayali",
+   "Cusco"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Peru"
+ },
+ {
+  "q": "Per the 2017 census, roughly what share of Peruvians lived in the Costa region?",
+  "a": "58%",
+  "w": [
+   "65%",
+   "49%",
+   "71%"
+  ],
+  "d": "hard",
+  "src": "https://andina.pe/agencia/noticia-inei-somos-31-millones-237-385-peruanos-714547.aspx"
+ },
+ {
+  "q": "In the 2017 census, which was Peru's second most populous district after San Juan de Lurigancho?",
+  "a": "San Martín de Porres",
+  "w": [
+   "Ate",
+   "Villa El Salvador",
+   "Comas"
+  ],
+  "d": "hard",
+  "src": "https://andina.pe/agencia/noticia-inei-somos-31-millones-237-385-peruanos-714547.aspx"
+ },
+ {
+  "q": "Puerto Maldonado's Continental (Billinghurst) Bridge, opened in 2011, is what type of bridge?",
+  "a": "Suspension",
+  "w": [
+   "Tied arch",
+   "Extradosed",
+   "Cable-stayed"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_bridges_in_Peru"
+ },
+ {
+  "q": "The Nanay Bridge in Iquitos, opened in 2021, is roughly how long?",
+  "a": "About 1.9 km",
+  "w": [
+   "About 3.2 km",
+   "About 4.5 km",
+   "About 0.9 km"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_bridges_in_Peru"
+ },
+ {
+  "q": "Huancayo's cable-stayed Comuneros Bridge (2019) crosses which river?",
+  "a": "Mantaro",
+  "w": [
+   "Perené",
+   "Huallaga",
+   "Shullcas"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_bridges_in_Peru"
+ },
+ {
+  "q": "With which country does Peru share its longest land border?",
+  "a": "Brazil",
+  "w": [
+   "Colombia",
+   "Ecuador",
+   "Bolivia"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Peru"
+ },
+ {
+  "q": "How many countries share a land border with Peru?",
+  "a": "Five",
+  "w": [
+   "Four",
+   "Six",
+   "Three"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Peru"
+ },
+ {
+  "q": "Which is the highest mountain in Peru?",
+  "a": "Huascarán",
+  "w": [
+   "Coropuna",
+   "Yerupajá",
+   "Ausangate"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Peru"
+ },
+ {
+  "q": "The Sechura Desert lies between Piura and which other region?",
+  "a": "Lambayeque",
+  "w": [
+   "Cajamarca",
+   "La Libertad",
+   "Tumbes"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Peru"
+ },
+ {
+  "q": "Which cold ocean current flows along Peru's coast?",
+  "a": "Humboldt Current",
+  "w": [
+   "Brazil Current",
+   "California Current",
+   "Benguela Current"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Peru"
+ },
+ {
+  "q": "Which river flows through Lima and is the city's main water source?",
+  "a": "Rímac",
+  "w": [
+   "Chili",
+   "Majes",
+   "Santa"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Peru"
+ },
+ {
+  "q": "Lake Titicaca, shared with Bolivia, is often called the world's highest what?",
+  "a": "Navigable lake",
+  "w": [
+   "Crater lake",
+   "Glacial lagoon",
+   "Saltwater lake"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Peru"
+ },
+ {
+  "q": "Which of these rivers belongs to the Amazon basin rather than draining to the Pacific?",
+  "a": "Huallaga",
+  "w": [
+   "Tumbes",
+   "Rímac",
+   "Chira"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Peru"
+ },
+ {
+  "q": "Roughly what share of Peru's population lives in Lima?",
+  "a": "About a third",
+  "w": [
+   "About half",
+   "About two-thirds",
+   "About a tenth"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Peru"
+ },
+ {
+  "q": "Roughly what share of Peru's territory is covered by forest?",
+  "a": "About two-thirds",
+  "w": [
+   "About 90%",
+   "About a tenth",
+   "About a third"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Geography_of_Peru"
+ },
+ {
+  "q": "What is the capital of the San Martín department?",
+  "a": "Moyobamba",
+  "w": [
+   "Tocache",
+   "Tarapoto",
+   "Juanjuí"
+  ],
+  "d": "medium",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Regions_of_Peru"
+ },
+ {
+  "q": "What is the capital of the Ucayali department?",
+  "a": "Pucallpa",
+  "w": [
+   "Atalaya",
+   "Aguaytía",
+   "Contamana"
+  ],
+  "d": "medium",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Regions_of_Peru"
+ },
+ {
+  "q": "What is the capital of the Madre de Dios department?",
+  "a": "Puerto Maldonado",
+  "w": [
+   "Iberia",
+   "Salvación",
+   "Mazuko"
+  ],
+  "d": "medium",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Regions_of_Peru"
+ },
+ {
+  "q": "What is the capital of the Amazonas department?",
+  "a": "Chachapoyas",
+  "w": [
+   "Bagua",
+   "Jaén",
+   "Moyobamba"
+  ],
+  "d": "medium",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Regions_of_Peru"
+ },
+ {
+  "q": "What is the capital of the Áncash department?",
+  "a": "Huaraz",
+  "w": [
+   "Caraz",
+   "Huari",
+   "Chimbote"
+  ],
+  "d": "medium",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Regions_of_Peru"
+ },
+ {
+  "q": "What is the capital of the Junín department?",
+  "a": "Huancayo",
+  "w": [
+   "Tarma",
+   "La Oroya",
+   "Jauja"
+  ],
+  "d": "medium",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Regions_of_Peru"
+ },
+ {
+  "q": "What is the capital of the Lambayeque department?",
+  "a": "Chiclayo",
+  "w": [
+   "Pimentel",
+   "Ferreñafe",
+   "Lambayeque"
+  ],
+  "d": "medium",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Regions_of_Peru"
+ },
+ {
+  "q": "What is the capital of the Apurímac department?",
+  "a": "Abancay",
+  "w": [
+   "Chalhuanca",
+   "Andahuaylas",
+   "Chincheros"
+  ],
+  "d": "medium",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Regions_of_Peru"
+ },
+ {
+  "q": "Excluding the Constitutional Province of Callao, how many departments does Peru have?",
+  "a": "24",
+  "w": [
+   "25",
+   "27",
+   "22"
+  ],
+  "d": "medium",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Regions_of_Peru"
+ },
+ {
+  "q": "What special administrative status does Callao have?",
+  "a": "Constitutional Province",
+  "w": [
+   "Special Department",
+   "Autonomous City",
+   "Federal District"
+  ],
+  "d": "medium",
+  "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Regions_of_Peru"
+ },
+ {
+  "q": "The Cruz del Cóndor viewpoint overlooks which canyon?",
+  "a": "Colca",
+  "w": [
+   "Apurímac",
+   "Cotahuasi",
+   "Sonche"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Colca_Canyon"
+ },
+ {
+  "q": "Which town sits at the midpoint of the Colca Valley and serves as its main hub?",
+  "a": "Chivay",
+  "w": [
+   "Urubamba",
+   "Ollantaytambo",
+   "Pisac"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Colca_Canyon"
+ },
+ {
+  "q": "The Uros floating islands near Puno are built from which reed?",
+  "a": "Totora",
+  "w": [
+   "Caña brava",
+   "Papyrus",
+   "Ichu"
+  ],
+  "d": "medium",
+  "src": "https://www.frommers.com/destinations/puno-and-lake-titicaca/regions-in-brief"
+ },
+ {
+  "q": "Which Lake Titicaca island is famed for its men's knitting and fine woven textiles?",
+  "a": "Taquile",
+  "w": [
+   "Amantaní",
+   "Isla del Sol",
+   "Suasi"
+  ],
+  "d": "medium",
+  "src": "https://www.frommers.com/destinations/puno-and-lake-titicaca/regions-in-brief"
+ },
+ {
+  "q": "Which Lake Titicaca island has twin peaks called Pachatata and Pachamama?",
+  "a": "Amantaní",
+  "w": [
+   "Suasi",
+   "Taquile",
+   "Isla de la Luna"
+  ],
+  "d": "medium",
+  "src": "https://www.frommers.com/destinations/puno-and-lake-titicaca/regions-in-brief"
+ },
+ {
+  "q": "The people of Taquile Island mainly speak which language?",
+  "a": "Quechua",
+  "w": [
+   "Aymara",
+   "Puquina",
+   "Uru"
+  ],
+  "d": "medium",
+  "src": "https://www.frommers.com/destinations/puno-and-lake-titicaca/regions-in-brief"
+ },
+ {
+  "q": "Which Peruvian city is said to be the largest in the world unreachable by road?",
+  "a": "Iquitos",
+  "w": [
+   "Pucallpa",
+   "Puerto Maldonado",
+   "Yurimaguas"
+  ],
+  "d": "medium",
+  "src": "https://www.amusingplanet.com/2014/08/iquitos-worlds-largest-city-that-cannot.html"
+ },
+ {
+  "q": "Iquitos stands at the confluence of the Itaya and which other river?",
+  "a": "Nanay",
+  "w": [
+   "Tigre",
+   "Napo",
+   "Ucayali"
+  ],
+  "d": "medium",
+  "src": "https://www.amusingplanet.com/2014/08/iquitos-worlds-largest-city-that-cannot.html"
+ },
+ {
+  "q": "Which Iquitos district is known for its floating and stilt houses on the river?",
+  "a": "Belén",
+  "w": [
+   "Moronacocha",
+   "Punchana",
+   "San Juan Bautista"
+  ],
+  "d": "medium",
+  "src": "https://www.amusingplanet.com/2014/08/iquitos-worlds-largest-city-that-cannot.html"
+ },
+ {
+  "q": "Huascarán National Park protects most of which mountain range?",
+  "a": "Cordillera Blanca",
+  "w": [
+   "Cordillera Negra",
+   "Cordillera Huayhuash",
+   "Cordillera Vilcanota"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Huascar%C3%A1n_National_Park"
+ },
+ {
+  "q": "Which giant plant, the 'Queen of the Andes', is a flagship of Huascarán National Park?",
+  "a": "Puya raimondii",
+  "w": [
+   "Yareta",
+   "Polylepis",
+   "Ichu grass"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Huascar%C3%A1n_National_Park"
+ },
+ {
+  "q": "In which year was Huascarán National Park declared a World Heritage Site?",
+  "a": "1985",
+  "w": [
+   "1975",
+   "2005",
+   "1995"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Huascar%C3%A1n_National_Park"
+ },
+ {
+  "q": "Which national park, a 1987 World Heritage Site famed for 800+ bird species, is toured from Cusco?",
+  "a": "Manú",
+  "w": [
+   "Bahuaja-Sonene",
+   "Yanachaga-Chemillén",
+   "Tingo María"
+  ],
+  "d": "medium",
+  "src": "https://www.worldheritagesite.org/list/id/402"
+ },
+ {
+  "q": "Arequipa is nicknamed the 'White City' for buildings made of which volcanic stone?",
+  "a": "Sillar",
+  "w": [
+   "Tuff marble",
+   "Travertine",
+   "Andesite"
+  ],
+  "d": "medium",
+  "src": "https://en.wikivoyage.org/wiki/Arequipa"
+ },
+ {
+  "q": "Which volcano towers over Arequipa alongside Chachani and Pichu Pichu?",
+  "a": "El Misti",
+  "w": [
+   "Ubinas",
+   "Coropuna",
+   "Sabancaya"
+  ],
+  "d": "medium",
+  "src": "https://en.wikivoyage.org/wiki/Arequipa"
+ },
+ {
+  "q": "Which river runs through the city of Arequipa?",
+  "a": "Chili",
+  "w": [
+   "Tambo",
+   "Colca",
+   "Majes"
+  ],
+  "d": "medium",
+  "src": "https://en.wikivoyage.org/wiki/Arequipa"
+ },
+ {
+  "q": "The desert oasis of Huacachina lies just west of which city?",
+  "a": "Ica",
+  "w": [
+   "Paracas",
+   "Nazca",
+   "Pisco"
+  ],
+  "d": "medium",
+  "src": "https://www.chimuadventures.com/en/blog/discover-huacachina-perus-mesmerizing-desert-oasis"
+ },
+ {
+  "q": "Legend says Huacachina's lagoon formed when an Inca princess dropped what?",
+  "a": "A mirror",
+  "w": [
+   "Her crown",
+   "A clay jar",
+   "A golden cup"
+  ],
+  "d": "medium",
+  "src": "https://www.chimuadventures.com/en/blog/discover-huacachina-perus-mesmerizing-desert-oasis"
+ },
+ {
+  "q": "What is the name of the town that serves as the base for visiting Machu Picchu?",
+  "a": "Aguas Calientes",
+  "w": [
+   "Ollantaytambo",
+   "Santa Teresa",
+   "Urubamba"
+  ],
+  "d": "medium",
+  "src": "https://www.peruforless.com/blog/where-is-machu-picchu"
+ },
+ {
+  "q": "Which river flows through the valley below Machu Picchu?",
+  "a": "Urubamba",
+  "w": [
+   "Apurímac",
+   "Madre de Dios",
+   "Vilcabamba"
+  ],
+  "d": "medium",
+  "src": "https://www.peruforless.com/blog/where-is-machu-picchu"
+ },
+ {
+  "q": "Machu Picchu sits on a ridge between Machu Picchu mountain and which peak?",
+  "a": "Huayna Picchu",
+  "w": [
+   "Ausangate",
+   "Putucusi",
+   "Salkantay"
+  ],
+  "d": "medium",
+  "src": "https://www.peruforless.com/blog/where-is-machu-picchu"
+ },
+ {
+  "q": "Which Loreto reserve, where the Marañón and Ucayali meet, is called the 'Amazon of Mirrors'?",
+  "a": "Pacaya-Samiria",
+  "w": [
+   "Matsés",
+   "Allpahuayo-Mishana",
+   "Tambopata"
+  ],
+  "d": "medium",
+  "src": "https://peru.info/en-us/tourism/news/3/16/pacaya-samiria-discover-what-this-national-reserve-has-to-offer"
+ }
+]

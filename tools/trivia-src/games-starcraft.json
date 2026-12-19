@@ -1,0 +1,1102 @@
+[
+ {
+  "q": "Which UED vice admiral was shot by Samir Duran on Braxis in Brood War's Episode V?",
+  "a": "Alexei Stukov",
+  "w": [
+   "Horace Warfield",
+   "Gerard DuGalle",
+   "Edmund Duke"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_Episode_V"
+ },
+ {
+  "q": "In Brood War's 'First Strike', the UED attacks the city of Boralis on which planet?",
+  "a": "Braxis",
+  "w": [
+   "Tarsonis",
+   "Dylar IV",
+   "Korhal"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_Episode_V"
+ },
+ {
+  "q": "In Brood War Episode IV, on which planet do the protoss recover the Uraj crystal?",
+  "a": "Braxis",
+  "w": [
+   "Char",
+   "Aiur",
+   "Shakuras"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_Episode_IV"
+ },
+ {
+  "q": "Which judicator revolts against Matriarch Raszagal on Shakuras and is killed by Kerrigan?",
+  "a": "Aldaris",
+  "w": [
+   "Selendis",
+   "Artanis",
+   "Mohandar"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_Episode_IV"
+ },
+ {
+  "q": "When Zeratul killed Zasz, what did the Overmind learn through their brief mind link?",
+  "a": "The location of Aiur",
+  "w": [
+   "The location of Shakuras",
+   "Where the Khalis was hidden",
+   "Tassadar's battle plans"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/The_Warp"
+ },
+ {
+  "q": "On which ash world did the zerg originate at the first spawning pool?",
+  "a": "Zerus",
+  "w": [
+   "Kaldir",
+   "Ulnar",
+   "Char"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/Zerg_history"
+ },
+ {
+  "q": "Who killed Matriarch Raszagal to free her from Kerrigan's control?",
+  "a": "Zeratul",
+  "w": [
+   "Artanis",
+   "Fenix",
+   "Aldaris"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/Zerg_history"
+ },
+ {
+  "q": "Which ancient primal zerg pack leader did Kerrigan defeat on Zerus in Heart of the Swarm?",
+  "a": "Zurvan",
+  "w": [
+   "Dehaka",
+   "Izsha",
+   "Abathur"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Heart_of_the_Swarm"
+ },
+ {
+  "q": "Under what name is Fenix's revived Purifier form known?",
+  "a": "Talandar",
+  "w": [
+   "Urun",
+   "Mohandar",
+   "Kaldalis"
+  ],
+  "d": "hard",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Zeratul.html"
+ },
+ {
+  "q": "In Wings of Liberty, siding with Gabriel Tosh rather than Nova unlocks which unit?",
+  "a": "Spectre",
+  "w": [
+   "Viking",
+   "Reaper",
+   "Ghost"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Wings_of_Liberty%23Collector.27s_Edition"
+ },
+ {
+  "q": "In Wings of Liberty, the mission 'Breakout' is the alternative to which mission?",
+  "a": "Ghost of a Chance",
+  "w": [
+   "The Devil's Playground",
+   "Shatter the Sky",
+   "Welcome to the Jungle"
+  ],
+  "d": "hard",
+  "src": "https://liquipedia.net/starcraft2/Campaign"
+ },
+ {
+  "q": "What is the title of Wings of Liberty's final mission on Char?",
+  "a": "All-In",
+  "w": [
+   "Gates of Hell",
+   "Belly of the Beast",
+   "Into the Void"
+  ],
+  "d": "hard",
+  "src": "https://liquipedia.net/starcraft2/Campaign"
+ },
+ {
+  "q": "Which mission opens the Heart of the Swarm campaign?",
+  "a": "Lab Rat",
+  "w": [
+   "Rendezvous",
+   "Back in the Saddle",
+   "Harvest of Screams"
+  ],
+  "d": "hard",
+  "src": "https://liquipedia.net/starcraft2/Campaign"
+ },
+ {
+  "q": "Which mission concludes Heart of the Swarm's main campaign?",
+  "a": "The Reckoning",
+  "w": [
+   "Planetfall",
+   "Conviction",
+   "Death From Above"
+  ],
+  "d": "hard",
+  "src": "https://liquipedia.net/starcraft2/Campaign"
+ },
+ {
+  "q": "What is the final mission of Legacy of the Void's Into the Void epilogue?",
+  "a": "Amon's Fall",
+  "w": [
+   "Harbinger of Oblivion",
+   "The Essence of Eternity",
+   "Salvation"
+  ],
+  "d": "hard",
+  "src": "https://liquipedia.net/starcraft2/Campaign"
+ },
+ {
+  "q": "Legacy of the Void's three-mission prologue starring Zeratul is titled what?",
+  "a": "Whispers of Oblivion",
+  "w": [
+   "Whispers of Doom",
+   "Into the Void",
+   "Echoes of the Future"
+  ],
+  "d": "hard",
+  "src": "https://liquipedia.net/starcraft2/Campaign"
+ },
+ {
+  "q": "Who dies while severing Artanis's nerve cords to free him from Amon's control?",
+  "a": "Zeratul",
+  "w": [
+   "Fenix",
+   "Rohana",
+   "Karax"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Legacy_of_the_Void"
+ },
+ {
+  "q": "Which xel'naga guided Zeratul and Artanis while appearing in Tassadar's form?",
+  "a": "Ouros",
+  "w": [
+   "Narud",
+   "Ulrezaj",
+   "Amon"
+  ],
+  "d": "hard",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Zeratul.html"
+ },
+ {
+  "q": "In StarCraft Episode I, which crashed battlecruiser does Raynor's force rescue Edmund Duke from?",
+  "a": "Norad II",
+  "w": [
+   "Bucephalus",
+   "Gorgon",
+   "Hyperion"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/The_Downing_of_Norad_II"
+ },
+ {
+  "q": "Which Confederate unit did Colonel Edmund Duke command?",
+  "a": "Alpha Squadron",
+  "w": [
+   "Epsilon Squadron",
+   "Delta Squadron",
+   "Omega Squadron"
+  ],
+  "d": "hard",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Zeratul.html"
+ },
+ {
+  "q": "Who declares: 'I will rule this sector or see it burnt to ashes around me'?",
+  "a": "Arcturus Mengsk",
+  "w": [
+   "Gerard DuGalle",
+   "Valerian Mengsk",
+   "Edmund Duke"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/The_Downing_of_Norad_II"
+ },
+ {
+  "q": "Which Terran unit's voice lines include 'Need a light?'",
+  "a": "Firebat",
+  "w": [
+   "Marine",
+   "Ghost",
+   "SCV"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/Firebat"
+ },
+ {
+  "q": "Which Machine Shop upgrade extends the goliath's anti-air range in Brood War?",
+  "a": "Charon Boosters",
+  "w": [
+   "Caduceus Reactor",
+   "Apollo Reactor",
+   "Ion Thrusters"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/Goliath_(StarCraft)"
+ },
+ {
+  "q": "Which Academy upgrade increases marine attack range in the original StarCraft?",
+  "a": "U-238 Shells",
+  "w": [
+   "Ocular Implants",
+   "Optical Flare",
+   "Caduceus Reactor"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/Marine_(StarCraft)"
+ },
+ {
+  "q": "What did the UED use to block the Overmind's psionic control over the zerg?",
+  "a": "Psi disrupter",
+  "w": [
+   "Ion cannon",
+   "Khaydarin amplifier",
+   "Psi emitter"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/Zerg_history"
+ },
+ {
+  "q": "Which zerg advisor aboard the Leviathan stores Kerrigan's thoughts and plans?",
+  "a": "Izsha",
+  "w": [
+   "Zagara",
+   "Abathur",
+   "Niadra"
+  ],
+  "d": "hard",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Zeratul.html"
+ },
+ {
+  "q": "Which resource, earned from bonus objectives, upgrades the Spear of Adun in Legacy of the Void?",
+  "a": "Solarite",
+  "w": [
+   "Terrazine",
+   "Vespene",
+   "Jorium"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Legacy_of_the_Void"
+ },
+ {
+  "q": "Who secretly agreed to kill Kerrigan for Arcturus Mengsk in exchange for his own freedom?",
+  "a": "Tychus Findlay",
+  "w": [
+   "Gabriel Tosh",
+   "Rory Swann",
+   "Matt Horner"
+  ],
+  "d": "hard",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/StarCraft_2.html"
+ },
+ {
+  "q": "Who secretly owned the Moebius Foundation in Wings of Liberty?",
+  "a": "Valerian Mengsk",
+  "w": [
+   "Gabriel Tosh",
+   "Arcturus Mengsk",
+   "Mira Han"
+  ],
+  "d": "hard",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Zeratul.html"
+ },
+ {
+  "q": "In Legacy of the Void, which Nerazim matriarch proposes overloading Shakuras's core?",
+  "a": "Vorazun",
+  "w": [
+   "Rohana",
+   "Raszagal",
+   "Selendis"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Legacy_of_the_Void"
+ },
+ {
+  "q": "In which region of the galaxy is the StarCraft series set?",
+  "a": "Koprulu Sector",
+  "w": [
+   "Tarsonis Belt",
+   "Galactic Rim",
+   "Korhal Expanse"
+  ],
+  "d": "medium",
+  "src": "https://www.wikiwand.com/en/articles/StarCraft_(video_game)"
+ },
+ {
+  "q": "Before joining the rebels in StarCraft, what was Jim Raynor's job on Mar Sara?",
+  "a": "Colonial marshal",
+  "w": [
+   "Mining foreman",
+   "Dropship pilot",
+   "Ghost operative"
+  ],
+  "d": "medium",
+  "src": "https://www.wikiwand.com/en/articles/StarCraft_(video_game)"
+ },
+ {
+  "q": "What is the name of Arcturus Mengsk's rebel movement in the original StarCraft?",
+  "a": "Sons of Korhal",
+  "w": [
+   "Raynor's Raiders",
+   "Umojan Protectorate",
+   "Kel-Morian Combine"
+  ],
+  "d": "medium",
+  "src": "https://www.wikiwand.com/en/articles/StarCraft_(video_game)"
+ },
+ {
+  "q": "On which planet does Arcturus Mengsk abandon Sarah Kerrigan to the zerg?",
+  "a": "Tarsonis",
+  "w": [
+   "Mar Sara",
+   "Chau Sara",
+   "Char"
+  ],
+  "d": "medium",
+  "src": "https://www.wikiwand.com/en/articles/StarCraft_(video_game)"
+ },
+ {
+  "q": "What title does Sarah Kerrigan take after being infested by the zerg?",
+  "a": "Queen of Blades",
+  "w": [
+   "Broodmother Supreme",
+   "Queen of the Swarm",
+   "Mistress of Char"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Sarah_Kerrigan.html"
+ },
+ {
+  "q": "After the fall of the Confederacy, Mengsk crowns himself emperor of what?",
+  "a": "Terran Dominion",
+  "w": [
+   "Terran Confederacy",
+   "Umojan Protectorate",
+   "United Earth Directorate"
+  ],
+  "d": "medium",
+  "src": "https://www.wikiwand.com/en/articles/StarCraft_(video_game)"
+ },
+ {
+  "q": "Before her infestation, Kerrigan was trained as what kind of Terran operative?",
+  "a": "Ghost",
+  "w": [
+   "Reaper",
+   "Marine",
+   "Spectre"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Sarah_Kerrigan.html"
+ },
+ {
+  "q": "Which ancient race created both the protoss and the zerg?",
+  "a": "Xel'naga",
+  "w": [
+   "Tal'darim",
+   "Hybrids",
+   "Nerazim"
+  ],
+  "d": "medium",
+  "src": "https://www.wikiwand.com/en/articles/StarCraft_(video_game)"
+ },
+ {
+  "q": "After falling in battle, the protoss praetor Fenix is rebuilt as which unit?",
+  "a": "Dragoon",
+  "w": [
+   "Reaver",
+   "Archon",
+   "Immortal"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Zeratul.html"
+ },
+ {
+  "q": "In StarCraft II, who is Jim Raynor's second-in-command and captain of his flagship?",
+  "a": "Matt Horner",
+  "w": [
+   "Gabriel Tosh",
+   "Tychus Findlay",
+   "Rory Swann"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Zeratul.html"
+ },
+ {
+  "q": "What is the name of Raynor's battlecruiser, the hub between missions in Wings of Liberty?",
+  "a": "Hyperion",
+  "w": [
+   "Gorgon",
+   "Norad II",
+   "Bucephalus"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/StarCraft_2.html"
+ },
+ {
+  "q": "In Brood War, what does the acronym UED stand for?",
+  "a": "United Earth Directorate",
+  "w": [
+   "United Expeditionary Division",
+   "United Earth Dominion",
+   "Unified Earth Defense"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Starcraft%3A_Brood_War.html"
+ },
+ {
+  "q": "In Brood War, Lurkers are morphed from which zerg unit?",
+  "a": "Hydralisk",
+  "w": [
+   "Ultralisk",
+   "Mutalisk",
+   "Zergling"
+  ],
+  "d": "medium",
+  "src": "https://liquipedia.net/starcraft/Hydralisk"
+ },
+ {
+  "q": "Merging two High Templar creates which protoss unit?",
+  "a": "Archon",
+  "w": [
+   "Immortal",
+   "Dark Archon",
+   "Arbiter"
+  ],
+  "d": "medium",
+  "src": "https://liquipedia.net/starcraft/Archon"
+ },
+ {
+  "q": "Which Brood War protoss spellcaster can permanently take over enemy units with Mind Control?",
+  "a": "Dark Archon",
+  "w": [
+   "Corsair",
+   "High Templar",
+   "Arbiter"
+  ],
+  "d": "medium",
+  "src": "https://liquipedia.net/starcraft/Protoss"
+ },
+ {
+  "q": "Which protoss capital ship launches Interceptors?",
+  "a": "Carrier",
+  "w": [
+   "Arbiter",
+   "Mothership",
+   "Scout"
+  ],
+  "d": "medium",
+  "src": "https://liquipedia.net/starcraft/Protoss"
+ },
+ {
+  "q": "Which slow protoss robotic unit fires Scarabs in Brood War?",
+  "a": "Reaver",
+  "w": [
+   "Observer",
+   "Dragoon",
+   "Shuttle"
+  ],
+  "d": "medium",
+  "src": "https://liquipedia.net/starcraft/Protoss"
+ },
+ {
+  "q": "Which Brood War protoss unit can Recall armies across the map and cast Stasis Field?",
+  "a": "Arbiter",
+  "w": [
+   "Dark Archon",
+   "Corsair",
+   "High Templar"
+  ],
+  "d": "medium",
+  "src": "https://liquipedia.net/starcraft/Protoss"
+ },
+ {
+  "q": "In StarCraft II, which Terran dropship took over the Medic's healing role?",
+  "a": "Medivac",
+  "w": [
+   "Raven",
+   "Banshee",
+   "Dropship"
+  ],
+  "d": "medium",
+  "src": "https://allthetropes.fandom.com/wiki/Starcraft_II/Characters/Units"
+ },
+ {
+  "q": "Banelings, the zerg suicide bombers, evolve from which unit?",
+  "a": "Zergling",
+  "w": [
+   "Drone",
+   "Roach",
+   "Infestor"
+  ],
+  "d": "medium",
+  "src": "https://allthetropes.fandom.com/wiki/Starcraft_II/Characters/Units"
+ },
+ {
+  "q": "In StarCraft II, Brood Lords evolve from which zerg unit?",
+  "a": "Corruptor",
+  "w": [
+   "Overlord",
+   "Mutalisk",
+   "Hydralisk"
+  ],
+  "d": "medium",
+  "src": "https://allthetropes.fandom.com/wiki/Starcraft_II/Characters/Units"
+ },
+ {
+  "q": "Which StarCraft II zerg unit evolves from the Overlord and can spawn Changelings?",
+  "a": "Overseer",
+  "w": [
+   "Viper",
+   "Queen",
+   "Infestor"
+  ],
+  "d": "medium",
+  "src": "https://allthetropes.fandom.com/wiki/Starcraft_II/Characters/Units"
+ },
+ {
+  "q": "Which giant StarCraft II protoss walker can stride up and down cliffs?",
+  "a": "Colossus",
+  "w": [
+   "Disruptor",
+   "Stalker",
+   "Immortal"
+  ],
+  "d": "medium",
+  "src": "https://allthetropes.fandom.com/wiki/Starcraft_II/Characters/Units"
+ },
+ {
+  "q": "Which StarCraft II protoss support unit projects Force Fields?",
+  "a": "Sentry",
+  "w": [
+   "Observer",
+   "Oracle",
+   "Adept"
+  ],
+  "d": "medium",
+  "src": "https://allthetropes.fandom.com/wiki/Starcraft_II/Characters/Units"
+ },
+ {
+  "q": "Whom does Kerrigan kill at the climax of Heart of the Swarm?",
+  "a": "Arcturus Mengsk",
+  "w": [
+   "Valerian Mengsk",
+   "Emil Narud",
+   "Horace Warfield"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Heart_of_the_Swarm"
+ },
+ {
+  "q": "Which fallen xel'naga is the main villain of the StarCraft II trilogy?",
+  "a": "Amon",
+  "w": [
+   "Narud",
+   "Ouros",
+   "Duran"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Legacy_of_the_Void"
+ },
+ {
+  "q": "Who is the Hierarch and main protagonist of Legacy of the Void?",
+  "a": "Artanis",
+  "w": [
+   "Zeratul",
+   "Vorazun",
+   "Selendis"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Legacy_of_the_Void"
+ },
+ {
+  "q": "In Legacy of the Void's epilogue, Kerrigan ascends to become what?",
+  "a": "A xel'naga",
+  "w": [
+   "A hybrid",
+   "A primal zerg",
+   "A dark templar"
+  ],
+  "d": "medium",
+  "src": "https://cavac.at/cavacopedia/Sarah%20Kerrigan"
+ },
+ {
+  "q": "Which primal zerg pack leader pledges himself to Kerrigan on Zerus?",
+  "a": "Dehaka",
+  "w": [
+   "Abathur",
+   "Niadra",
+   "Zurvan"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Heart_of_the_Swarm"
+ },
+ {
+  "q": "In Wings of Liberty, what does Raynor use to restore Kerrigan's human form?",
+  "a": "A xel'naga artifact",
+  "w": [
+   "The Uraj crystal",
+   "A psi disrupter",
+   "A psi emitter"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/StarCraft_2.html"
+ },
+ {
+  "q": "Who destroys Edmund Duke's flagship, killing him, in Brood War?",
+  "a": "Kerrigan",
+  "w": [
+   "Zeratul",
+   "Samir Duran",
+   "Arcturus Mengsk"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Zeratul.html"
+ },
+ {
+  "q": "At the start of Heart of the Swarm, Kerrigan is held in a lab run by which faction?",
+  "a": "Umojan Protectorate",
+  "w": [
+   "Terran Dominion",
+   "Kel-Morian Combine",
+   "Moebius Foundation"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Heart_of_the_Swarm"
+ },
+ {
+  "q": "Which StarCraft II zerg ranged unit spits acid and can move while burrowed?",
+  "a": "Roach",
+  "w": [
+   "Lurker",
+   "Hydralisk",
+   "Baneling"
+  ],
+  "d": "medium",
+  "src": "https://allthetropes.fandom.com/wiki/Starcraft_II/Characters/Units"
+ },
+ {
+  "q": "Which cerebrate's brood was the Garm Brood?",
+  "a": "Zasz",
+  "w": [
+   "Daggoth",
+   "Auza",
+   "Nargil"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/Overmind"
+ },
+ {
+  "q": "In 'Shadow Hunters', the Dark Templar slew the cerebrates of which two broods?",
+  "a": "Baelrog and Grendel",
+  "w": [
+   "Tiamat and Surtur",
+   "Jormungand and Incubus",
+   "Garm and Fenris"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_Episode_III"
+ },
+ {
+  "q": "Who killed the Second Overmind on Char before it could mature?",
+  "a": "Zeratul",
+  "w": [
+   "Kerrigan",
+   "Raynor",
+   "Artanis"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/Overmind"
+ },
+ {
+  "q": "Which cerebrate ordered the cerebrates on Char to merge into a new Overmind?",
+  "a": "Daggoth",
+  "w": [
+   "Auza",
+   "Zasz",
+   "Nargil"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/Overmind"
+ },
+ {
+  "q": "Which Korhal senator, Arcturus's father, was assassinated by Kerrigan?",
+  "a": "Angus Mengsk",
+  "w": [
+   "Valerian Mengsk",
+   "Michael Liberty",
+   "Edmund Duke"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/Mengsk%27s_Uprising"
+ },
+ {
+  "q": "In Brood War, Zeratul finds a lab where Samir Duran was creating what?",
+  "a": "Protoss-zerg hybrids",
+  "w": [
+   "Primal zerg",
+   "Infested terrans",
+   "Dark archons"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/Starcraft"
+ },
+ {
+  "q": "From which Shakuras location did Kerrigan kidnap Matriarch Raszagal?",
+  "a": "Talematros",
+  "w": [
+   "Boralis",
+   "Antioch",
+   "Ulnar"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/Starcraft"
+ },
+ {
+  "q": "Which Dominion general did Kerrigan kill while retaking Char in Heart of the Swarm?",
+  "a": "Horace Warfield",
+  "w": [
+   "Alexei Stukov",
+   "Edmund Duke",
+   "Orlan"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Heart_of_the_Swarm"
+ },
+ {
+  "q": "On which icy world did Kerrigan learn that protoss colonists had killed Nafash?",
+  "a": "Kaldir",
+  "w": [
+   "Glacius",
+   "Skygeirr",
+   "Braxis"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Heart_of_the_Swarm"
+ },
+ {
+  "q": "Aboard which Dominion prison ship was Jim Raynor held in Heart of the Swarm?",
+  "a": "Moros",
+  "w": [
+   "Bucephalus",
+   "Norad III",
+   "Gorgon"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Heart_of_the_Swarm"
+ },
+ {
+  "q": "Which xel'naga posed as a Moebius Foundation scientist until Kerrigan killed him?",
+  "a": "Narud",
+  "w": [
+   "Ulrezaj",
+   "Amon",
+   "Ouros"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Heart_of_the_Swarm"
+ },
+ {
+  "q": "Which Grand Preserver kept her nerve cords, claiming she could resist Amon?",
+  "a": "Rohana",
+  "w": [
+   "Selendis",
+   "Raszagal",
+   "Vorazun"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Legacy_of_the_Void"
+ },
+ {
+  "q": "Which protoss leader was possessed by Amon until Artanis freed her?",
+  "a": "Selendis",
+  "w": [
+   "Rohana",
+   "Vorazun",
+   "Raszagal"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Legacy_of_the_Void"
+ },
+ {
+  "q": "In Legacy of the Void, where did Artanis team up with Kerrigan while seeking the xel'naga?",
+  "a": "Ulnar",
+  "w": [
+   "Char",
+   "Shakuras",
+   "Zerus"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Legacy_of_the_Void"
+ },
+ {
+  "q": "Which Brood War Medic spell cuts a unit's sight range unless it is Restored?",
+  "a": "Optic Flare",
+  "w": [
+   "Ensnare",
+   "Lockdown",
+   "Restoration"
+  ],
+  "d": "hard",
+  "src": "https://classic.battle.net/scc/terran/tspecial.shtml"
+ },
+ {
+  "q": "Which Brood War Queen spell instantly destroys a non-robotic ground unit?",
+  "a": "Spawn Broodling",
+  "w": [
+   "Plague",
+   "Parasite",
+   "Ensnare"
+  ],
+  "d": "hard",
+  "src": "https://classic.battle.net/scc/zerg/special.shtml"
+ },
+ {
+  "q": "Which of these spells belongs to the Brood War Dark Archon?",
+  "a": "Maelstrom",
+  "w": [
+   "Psionic Storm",
+   "Disruption Web",
+   "Stasis Field"
+  ],
+  "d": "hard",
+  "src": "https://liquipedia.net/starcraft/Protoss"
+ },
+ {
+  "q": "In Brood War, what is the Zealot's speed upgrade called?",
+  "a": "Leg Enhancements",
+  "w": [
+   "Charge",
+   "Gravitic Thrusters",
+   "Singularity Charge"
+  ],
+  "d": "hard",
+  "src": "https://liquipedia.net/starcraft/Protoss"
+ },
+ {
+  "q": "Which hated Ghost Academy instructor did Kerrigan later kill?",
+  "a": "Rumm",
+  "w": [
+   "Edmund Duke",
+   "Michael Liberty",
+   "Horace Warfield"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/Sarah_Kerrigan"
+ },
+ {
+  "q": "From which Confederate prison ship did the Sons of Korhal free Jim Raynor?",
+  "a": "Merrimack",
+  "w": [
+   "Gorgon",
+   "Bucephalus",
+   "Norad II"
+  ],
+  "d": "hard",
+  "src": "https://starcraft.fandom.com/wiki/Mengsk%27s_Uprising"
+ },
+ {
+  "q": "What was Tassadar's flagship carrier, which he drove into the Overmind?",
+  "a": "Gantrithor",
+  "w": [
+   "Norad III",
+   "Spear of Adun",
+   "Hyperion"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_Episode_III"
+ },
+ {
+  "q": "How did the Confederacy punish Korhal IV for rebelling?",
+  "a": "A massive nuclear bombardment",
+  "w": [
+   "A zerg lure via psi-emitter",
+   "Protoss purification",
+   "A ghost assassination squad"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/Mengsk%27s_Uprising"
+ },
+ {
+  "q": "Which device did Mengsk use on Tarsonis to lure the zerg to the Confederate capital?",
+  "a": "Psi-emitter",
+  "w": [
+   "Khaydarin amplifier",
+   "Ion cannon",
+   "Psi disrupter"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/Mengsk%27s_Uprising"
+ },
+ {
+  "q": "Which Tarsonis defense did Raynor's Raiders destroy to escape the planet?",
+  "a": "The Ion Cannon",
+  "w": [
+   "An orbital platform",
+   "A planetary fortress",
+   "The psi disrupter"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/Mengsk%27s_Uprising"
+ },
+ {
+  "q": "Which admiral commanded the UED Expeditionary Fleet in Brood War?",
+  "a": "Gerard DuGalle",
+  "w": [
+   "Horace Warfield",
+   "Edmund Duke",
+   "Alexei Stukov"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/Starcraft"
+ },
+ {
+  "q": "In which Korhal city did Kerrigan kill Arcturus Mengsk?",
+  "a": "Augustgrad",
+  "w": [
+   "Tarsonis City",
+   "Boralis",
+   "New Gettysburg"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/Sarah_Kerrigan"
+ },
+ {
+  "q": "Which rogue broodmother defied Kerrigan before joining her Swarm?",
+  "a": "Zagara",
+  "w": [
+   "Abathur",
+   "Niadra",
+   "Izsha"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Heart_of_the_Swarm"
+ },
+ {
+  "q": "Which artifact did Raynor give Artanis at Korhal to help defeat Amon?",
+  "a": "The Keystone",
+  "w": [
+   "The Khalis crystal",
+   "The psi disrupter",
+   "The Uraj crystal"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Legacy_of_the_Void"
+ },
+ {
+  "q": "Who killed Highlord Ma'lash to take control of the Tal'darim?",
+  "a": "Alarak",
+  "w": [
+   "Artanis",
+   "Karax",
+   "Zeratul"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Legacy_of_the_Void"
+ },
+ {
+  "q": "Which phasesmith serves as Artanis's engineer aboard the Spear of Adun?",
+  "a": "Karax",
+  "w": [
+   "Rohana",
+   "Kaldalis",
+   "Clolarion"
+  ],
+  "d": "medium",
+  "src": "https://starcraft.fandom.com/wiki/StarCraft_II:_Legacy_of_the_Void"
+ },
+ {
+  "q": "Which Science Vessel spell damages biological units around its target?",
+  "a": "Irradiate",
+  "w": [
+   "Defensive Matrix",
+   "Lockdown",
+   "EMP Shockwave"
+  ],
+  "d": "medium",
+  "src": "https://classic.battle.net/scc/terran/tspecial.shtml"
+ },
+ {
+  "q": "Which Ghost ability disables a mechanical unit for a while?",
+  "a": "Lockdown",
+  "w": [
+   "EMP Shockwave",
+   "Optic Flare",
+   "Irradiate"
+  ],
+  "d": "medium",
+  "src": "https://classic.battle.net/scc/terran/tspecial.shtml"
+ },
+ {
+  "q": "Which Defiler spell creates a cloud that blocks ranged attacks on units inside?",
+  "a": "Dark Swarm",
+  "w": [
+   "Ensnare",
+   "Disruption Web",
+   "Plague"
+  ],
+  "d": "medium",
+  "src": "https://classic.battle.net/scc/zerg/units/defiler.shtml"
+ },
+ {
+  "q": "What does the Defiler's Consume use up to restore its energy?",
+  "a": "A friendly zerg unit",
+  "w": [
+   "An enemy biological unit",
+   "Vespene gas",
+   "Its own hit points"
+  ],
+  "d": "medium",
+  "src": "https://classic.battle.net/scc/zerg/units/defiler.shtml"
+ },
+ {
+  "q": "Disruption Web is cast by which Brood War protoss unit?",
+  "a": "Corsair",
+  "w": [
+   "Arbiter",
+   "Dark Archon",
+   "Scout"
+  ],
+  "d": "medium",
+  "src": "https://liquipedia.net/starcraft/Protoss"
+ },
+ {
+  "q": "The Singularity Charge upgrade extends the range of which protoss unit?",
+  "a": "Dragoon",
+  "w": [
+   "Reaver",
+   "Photon Cannon",
+   "Scout"
+  ],
+  "d": "medium",
+  "src": "https://liquipedia.net/starcraft/Protoss"
+ },
+ {
+  "q": "Which StarCraft II Phoenix ability lifts ground units into the air?",
+  "a": "Graviton Beam",
+  "w": [
+   "Abduct",
+   "Time Warp",
+   "Force Field"
+  ],
+  "d": "medium",
+  "src": "https://allthetropes.fandom.com/wiki/Starcraft_II/Characters/Units"
+ }
+]

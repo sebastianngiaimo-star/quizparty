@@ -1,0 +1,1102 @@
+[
+ {
+  "q": "Shadow Moses Island, setting of Metal Gear Solid (1998), is located in:",
+  "a": "Alaska",
+  "w": [
+   "Siberia",
+   "Northern Canada",
+   "Greenland"
+  ],
+  "d": "hard",
+  "src": "https://www.ssbwiki.com/Metal_Gear_universe"
+ },
+ {
+  "q": "Metal Gear 2: Solid Snake (1990) takes place in which fictional Central Asian nation?",
+  "a": "Zanzibar Land",
+  "w": [
+   "Outer Heaven",
+   "Groznyj Grad",
+   "Tselinoyarsk"
+  ],
+  "d": "hard",
+  "src": "https://www.ssbwiki.com/Metal_Gear_universe"
+ },
+ {
+  "q": "In Bloodborne, what is the name of the decaying Gothic city the Hunter explores?",
+  "a": "Yharnam",
+  "w": [
+   "Leyndell",
+   "Irithyll",
+   "Anor Londo"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Bloodborne"
+ },
+ {
+  "q": "In Sekiro: Shadows Die Twice, what name is the shinobi protagonist known by?",
+  "a": "Wolf",
+  "w": [
+   "Hawk",
+   "Crow",
+   "Owl"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Sekiro:_Shadows_Die_Twice"
+ },
+ {
+  "q": "In the Dark Souls series, what serves as the checkpoints where you rest and heal?",
+  "a": "Bonfires",
+  "w": [
+   "Lanterns",
+   "Sculptor's Idols",
+   "Sites of Grace"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Dark_Souls"
+ },
+ {
+  "q": "Who is the mad-scientist archenemy of Crash Bandicoot?",
+  "a": "Doctor Neo Cortex",
+  "w": [
+   "Dr. Nefarious",
+   "Ripto",
+   "Dr. Robotnik"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Crash_Bandicoot"
+ },
+ {
+  "q": "What is the name of the floating wooden mask that protects Crash Bandicoot?",
+  "a": "Aku Aku",
+  "w": [
+   "Uka Uka",
+   "Tawna",
+   "Crunch"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Crash_Bandicoot"
+ },
+ {
+  "q": "What is the name of the fallen bug kingdom explored in Hollow Knight?",
+  "a": "Hallownest",
+  "w": [
+   "Dirtmouth",
+   "Pharloom",
+   "Lordran"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Hollow_Knight"
+ },
+ {
+  "q": "Who is the playable protagonist of Hollow Knight: Silksong?",
+  "a": "Hornet",
+  "w": [
+   "Quirrel",
+   "The Knight",
+   "Zote"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Hollow_Knight"
+ },
+ {
+  "q": "At which research facility does Gordon Freeman work in the original Half-Life?",
+  "a": "Black Mesa",
+  "w": [
+   "Aperture Science",
+   "City 17",
+   "Area 51"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Half-Life_(video_game)"
+ },
+ {
+  "q": "What is the name of the alien dimension Gordon Freeman travels to at the end of Half-Life?",
+  "a": "Xen",
+  "w": [
+   "The Void",
+   "Outworld",
+   "The Upside Down"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Half-Life_(video_game)"
+ },
+ {
+  "q": "Which Half-Life security guard is known for a running gag about owing Gordon a beer?",
+  "a": "Barney Calhoun",
+  "w": [
+   "Isaac Kleiner",
+   "Adrian Shephard",
+   "Eli Vance"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Characters_of_the_Half-Life_series"
+ },
+ {
+  "q": "In Final Fantasy VII, which eco-terrorist group hires Cloud to help bomb a Mako reactor in Midgar?",
+  "a": "AVALANCHE",
+  "w": [
+   "Deepground",
+   "The Turks",
+   "SOLDIER"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Final_Fantasy_VII"
+ },
+ {
+  "q": "In Final Fantasy VII, the SOLDIER memories Cloud believes are his own actually belong to which friend?",
+  "a": "Zack",
+  "w": [
+   "Biggs",
+   "Angeal",
+   "Genesis"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Final_Fantasy_VII"
+ },
+ {
+  "q": "In Final Fantasy VII, Aerith is the last of which near-extinct people closely tied to the Planet?",
+  "a": "The Cetra",
+  "w": [
+   "The Espers",
+   "The Al Bhed",
+   "The Lucii"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Final_Fantasy_VII"
+ },
+ {
+  "q": "In Final Fantasy VII, what are the colossal monsters the Planet unleashes as its own defense force called?",
+  "a": "Weapons",
+  "w": [
+   "Eidolons",
+   "Aeons",
+   "Espers"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Final_Fantasy_VII"
+ },
+ {
+  "q": "In Final Fantasy VII, which spell does the Planet try to summon to stop Meteor?",
+  "a": "Holy",
+  "w": [
+   "Reraise",
+   "Flare",
+   "Ultima"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Final_Fantasy_VII"
+ },
+ {
+  "q": "In Final Fantasy VII, Sephiroth was created at Nibelheim using the cells of which alien life-form?",
+  "a": "Jenova",
+  "w": [
+   "Chaos",
+   "Omega",
+   "Minerva"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Final_Fantasy_VII"
+ },
+ {
+  "q": "In Metal Gear Solid 3, which unit led by The Boss includes The End, The Fear, The Fury, The Pain and The Sorrow?",
+  "a": "Cobra Unit",
+  "w": [
+   "FOXHOUND",
+   "Ocelot Unit",
+   "Dead Cell"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Metal_Gear_Solid_3%3A_Snake_Eater"
+ },
+ {
+  "q": "In Metal Gear Solid 3, what can the GRU colonel Volgin control with his body?",
+  "a": "Electricity",
+  "w": [
+   "Fire",
+   "Hornets",
+   "Ice"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Metal_Gear_Solid_3%3A_Snake_Eater"
+ },
+ {
+  "q": "In Metal Gear Solid 3, what is the nuclear-armed tank that the scientist Sokolov is forced to build?",
+  "a": "Shagohod",
+  "w": [
+   "Metal Gear RAY",
+   "Peace Walker",
+   "Metal Gear REX"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Metal_Gear_Solid_3%3A_Snake_Eater"
+ },
+ {
+  "q": "In Metal Gear Solid 3, which member of Snake's radio support team gives him medical information?",
+  "a": "Para-Medic",
+  "w": [
+   "Sigint",
+   "EVA",
+   "Major Zero"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Metal_Gear_Solid_3%3A_Snake_Eater"
+ },
+ {
+  "q": "In Metal Gear Solid 3, what is the $100 billion fund that drives much of the plot called?",
+  "a": "The Philosophers' Legacy",
+  "w": [
+   "The Outer Heaven Fund",
+   "The Patriots' Fund",
+   "The Boss's Inheritance"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Metal_Gear_Solid_3%3A_Snake_Eater"
+ },
+ {
+  "q": "In Metal Gear Solid 3, what is the name of Volgin's military fortress?",
+  "a": "Groznyj Grad",
+  "w": [
+   "Zanzibar Land",
+   "Big Shell",
+   "Outer Heaven"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Metal_Gear_Solid_3%3A_Snake_Eater"
+ },
+ {
+  "q": "In Metal Gear Solid 2, which terrorist group seizes the Big Shell?",
+  "a": "Sons of Liberty",
+  "w": [
+   "FOXHOUND",
+   "Diamond Dogs",
+   "Militaires Sans Frontieres"
+  ],
+  "d": "medium",
+  "src": "https://gamesradar.com/metal-gear-solid-story"
+ },
+ {
+  "q": "In Metal Gear Solid 2, what colossal weapon is secretly being built under the cover of the Big Shell facility?",
+  "a": "Arsenal Gear",
+  "w": [
+   "Metal Gear REX",
+   "Shagohod",
+   "Sahelanthropus"
+  ],
+  "d": "hard",
+  "src": "https://gamesradar.com/metal-gear-solid-story"
+ },
+ {
+  "q": "In the Metal Gear series, Solidus Snake is also known by which name?",
+  "a": "George Sears",
+  "w": [
+   "James Johnson",
+   "David Oh",
+   "Iroquois Pliskin"
+  ],
+  "d": "hard",
+  "src": "https://gamesradar.com/metal-gear-solid-story"
+ },
+ {
+  "q": "In Metal Gear, what was the secret project that cloned Big Boss to create Solid, Liquid and Solidus?",
+  "a": "Les Enfants Terribles",
+  "w": [
+   "Sons of the Patriots",
+   "Operation Intrude N313",
+   "Virtuous Mission"
+  ],
+  "d": "hard",
+  "src": "https://gamesradar.com/metal-gear-solid-story"
+ },
+ {
+  "q": "In Metal Gear Solid, what engineered virus was injected into Solid Snake before the Shadow Moses mission?",
+  "a": "FOXDIE",
+  "w": [
+   "Vocal cord parasite",
+   "Pentazemin",
+   "Wolbachia"
+  ],
+  "d": "medium",
+  "src": "https://gamesradar.com/metal-gear-solid-story"
+ },
+ {
+  "q": "In the Metal Gear series, what is Gray Fox's real name?",
+  "a": "Frank Jaeger",
+  "w": [
+   "Kazuhira Miller",
+   "Roy Campbell",
+   "Hal Emmerich"
+  ],
+  "d": "hard",
+  "src": "https://gamesradar.com/metal-gear-solid-story"
+ },
+ {
+  "q": "Which mercenary group did Naked Snake and Kazuhira Miller form, with a Mother Base off Costa Rica?",
+  "a": "Militaires Sans Frontieres",
+  "w": [
+   "Outer Heaven",
+   "Diamond Dogs",
+   "FOXHOUND"
+  ],
+  "d": "hard",
+  "src": "https://gamesradar.com/metal-gear-solid-story"
+ },
+ {
+  "q": "In Metal Gear Solid, Otacon (Hal Emmerich) was the lead designer of which Metal Gear?",
+  "a": "Metal Gear REX",
+  "w": [
+   "Metal Gear D",
+   "Metal Gear ZEKE",
+   "Metal Gear RAY"
+  ],
+  "d": "medium",
+  "src": "https://gamesradar.com/metal-gear-solid-story"
+ },
+ {
+  "q": "In Resident Evil 4, what is the name of the cult that kidnaps the President's daughter?",
+  "a": "Los Iluminados",
+  "w": [
+   "The Connections",
+   "Neo-Umbrella",
+   "Tricell"
+  ],
+  "d": "medium",
+  "src": "https://cavac.at/cavacopedia/Resident_Evil_4"
+ },
+ {
+  "q": "In Resident Evil 4, what is the mind-controlling parasite used by the cult?",
+  "a": "Las Plagas",
+  "w": [
+   "Megamycete",
+   "T-Virus",
+   "Uroboros"
+  ],
+  "d": "medium",
+  "src": "https://cavac.at/cavacopedia/Resident_Evil_4"
+ },
+ {
+  "q": "In Resident Evil 4, who is the chief of the Spanish village who captures Leon?",
+  "a": "Bitores Mendez",
+  "w": [
+   "Ramon Salazar",
+   "Osmund Saddler",
+   "Luis Sera"
+  ],
+  "d": "hard",
+  "src": "https://cavac.at/cavacopedia/Resident_Evil_4"
+ },
+ {
+  "q": "In Resident Evil 4, which of Leon's former training comrades turns out to be working against him?",
+  "a": "Jack Krauser",
+  "w": [
+   "Carlos Oliveira",
+   "Steve Burnside",
+   "Billy Coen"
+  ],
+  "d": "hard",
+  "src": "https://cavac.at/cavacopedia/Resident_Evil_4"
+ },
+ {
+  "q": "In Resident Evil 4, who leads the cult and controls the Plagas?",
+  "a": "Osmund Saddler",
+  "w": [
+   "Albert Wesker",
+   "Ramon Salazar",
+   "Bitores Mendez"
+  ],
+  "d": "medium",
+  "src": "https://cavac.at/cavacopedia/Resident_Evil_4"
+ },
+ {
+  "q": "In Halo, what is the name of the AI monitor that serves as caretaker of the ring Installation 04?",
+  "a": "343 Guilty Spark",
+  "w": [
+   "Offensive Bias",
+   "Mendicant Bias",
+   "Roland"
+  ],
+  "d": "medium",
+  "src": "https://ultimatepopculture.fandom.com/wiki/Halo_(franchise)"
+ },
+ {
+  "q": "In the Halo universe, the planet Reach orbits which star?",
+  "a": "Epsilon Eridani",
+  "w": [
+   "Sigma Octanus",
+   "Tau Ceti",
+   "Alpha Centauri"
+  ],
+  "d": "hard",
+  "src": "https://ultimatepopculture.fandom.com/wiki/Halo_(franchise)"
+ },
+ {
+  "q": "In Halo, what title does the disgraced Elite commander who becomes a playable character bear?",
+  "a": "The Arbiter",
+  "w": [
+   "The Didact",
+   "The Prophet",
+   "The Monitor"
+  ],
+  "d": "medium",
+  "src": "https://ultimatepopculture.fandom.com/wiki/Halo_(franchise)"
+ },
+ {
+  "q": "In Halo, which ancient race built the Halo Array to starve the Flood of hosts?",
+  "a": "The Forerunners",
+  "w": [
+   "The Sangheili",
+   "The San'Shyuum",
+   "The Precursors"
+  ],
+  "d": "medium",
+  "src": "https://ultimatepopculture.fandom.com/wiki/Halo_(franchise)"
+ },
+ {
+  "q": "Which hostile Forerunner is the main antagonist Master Chief faces in Halo 4?",
+  "a": "The Didact",
+  "w": [
+   "The Librarian",
+   "Mendicant Bias",
+   "The Gravemind"
+  ],
+  "d": "hard",
+  "src": "https://ultimatepopculture.fandom.com/wiki/Halo_(franchise)"
+ },
+ {
+  "q": "In Halo, what is the first name of the veteran UNSC marine Sergeant Johnson?",
+  "a": "Avery",
+  "w": [
+   "Thomas",
+   "Franklin",
+   "Jacob"
+  ],
+  "d": "hard",
+  "src": "https://ultimatepopculture.fandom.com/wiki/Halo_(franchise)"
+ },
+ {
+  "q": "In Halo, who is the leader of the Covenant during the Great War against humanity?",
+  "a": "The High Prophet of Truth",
+  "w": [
+   "Tartarus",
+   "Atriox",
+   "The Arbiter"
+  ],
+  "d": "medium",
+  "src": "https://ultimatepopculture.fandom.com/wiki/Halo_(franchise)"
+ },
+ {
+  "q": "In The Witcher 3, who is the King of the Wild Hunt?",
+  "a": "Eredin",
+  "w": [
+   "Caranthir",
+   "Imlerith",
+   "Avallac'h"
+  ],
+  "d": "medium",
+  "src": "https://ultimatepopculture.fandom.com/wiki/The_Witcher_3:_Wild_Hunt"
+ },
+ {
+  "q": "In The Witcher 3, what cataclysm is destroying the Wild Hunt's homeworld?",
+  "a": "The White Frost",
+  "w": [
+   "The Red Plague",
+   "The Conjunction of the Spheres",
+   "The Black Sun"
+  ],
+  "d": "hard",
+  "src": "https://ultimatepopculture.fandom.com/wiki/The_Witcher_3:_Wild_Hunt"
+ },
+ {
+  "q": "In The Witcher 3, which deformed cursed creature at Crow's Perch is really the elf Avallac'h?",
+  "a": "Uma",
+  "w": [
+   "Dettlaff",
+   "Ermion",
+   "Jacques"
+  ],
+  "d": "hard",
+  "src": "https://ultimatepopculture.fandom.com/wiki/The_Witcher_3:_Wild_Hunt"
+ },
+ {
+  "q": "In The Witcher 3, which old witcher dies protecting Ciri during the battle at Kaer Morhen?",
+  "a": "Vesemir",
+  "w": [
+   "Eskel",
+   "Letho",
+   "Lambert"
+  ],
+  "d": "medium",
+  "src": "https://ultimatepopculture.fandom.com/wiki/The_Witcher_3:_Wild_Hunt"
+ },
+ {
+  "q": "In The Witcher 3: Blood and Wine, the duchy of Toussaint belongs to which empire?",
+  "a": "Nilfgaard",
+  "w": [
+   "Redania",
+   "Temeria",
+   "Kaedwen"
+  ],
+  "d": "hard",
+  "src": "https://ultimatepopculture.fandom.com/wiki/The_Witcher_3:_Wild_Hunt"
+ },
+ {
+  "q": "In The Witcher 3: Hearts of Stone, which immortal nobleman is bound to the Man of Glass?",
+  "a": "Olgierd von Everec",
+  "w": [
+   "Ewald Borsodi",
+   "Dettlaff van der Eretein",
+   "Philip Strenger"
+  ],
+  "d": "hard",
+  "src": "https://ultimatepopculture.fandom.com/wiki/The_Witcher_3:_Wild_Hunt"
+ },
+ {
+  "q": "In the Portal series, what does the name GLaDOS stand for?",
+  "a": "Genetic Lifeform and Disk Operating System",
+  "w": [
+   "Guided Laboratory and Diagnostic OS",
+   "Global Learning and Defense OS",
+   "Generic Logic and Data Operating System"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Portal_(series)"
+ },
+ {
+  "q": "In the Portal series, who founded Aperture Science?",
+  "a": "Cave Johnson",
+  "w": [
+   "Doug Rattmann",
+   "Wallace Breen",
+   "Isaac Kleiner"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Portal_(series)"
+ },
+ {
+  "q": "In Portal 2, whose personality turns out to form the core of GLaDOS?",
+  "a": "Caroline",
+  "w": [
+   "Chell",
+   "Cave Johnson",
+   "Doug Rattmann"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Portal_(series)"
+ },
+ {
+  "q": "In the Portal series, Aperture Science is built inside a disused salt mine in which U.S. state?",
+  "a": "Michigan",
+  "w": [
+   "Ohio",
+   "New Mexico",
+   "Wisconsin"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Portal_(series)"
+ },
+ {
+  "q": "In Portal 2, which gel lets an ordinary surface accept portals?",
+  "a": "Conversion Gel",
+  "w": [
+   "Repulsion Gel",
+   "Propulsion Gel",
+   "Adhesion Gel"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Portal_(series)"
+ },
+ {
+  "q": "In Portal 2, Wheatley was originally one of GLaDOS's what?",
+  "a": "Personality cores",
+  "w": [
+   "Test subjects",
+   "Sentry turrets",
+   "Security cameras"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Portal_(series)"
+ },
+ {
+  "q": "In the Portal series, Aperture Science competed for government funding with which rival facility?",
+  "a": "Black Mesa",
+  "w": [
+   "Abstergo",
+   "Vault-Tec",
+   "Umbrella Corporation"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Portal_(series)"
+ },
+ {
+  "q": "In Undertale, Flowey is revealed to be the reincarnation of which character?",
+  "a": "Asriel Dreemurr",
+  "w": [
+   "Monster Kid",
+   "W. D. Gaster",
+   "Chara"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Undertale_and_Deltarune_characters"
+ },
+ {
+  "q": "In Undertale, who was the first human to fall into the Underground?",
+  "a": "Chara",
+  "w": [
+   "Frisk",
+   "Kris",
+   "Asriel"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Undertale_and_Deltarune_characters"
+ },
+ {
+  "q": "In Undertale, the human child falls into the Underground near which mountain?",
+  "a": "Mount Ebott",
+  "w": [
+   "Mount Silver",
+   "Mount Hollow",
+   "Mount Gagazet"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Undertale_and_Deltarune_characters"
+ },
+ {
+  "q": "In Undertale, Undyne is the leader of which group?",
+  "a": "The Royal Guard",
+  "w": [
+   "The Canine Unit",
+   "The Royal Scientists",
+   "The Mettaton Fan Club"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Undertale_and_Deltarune_characters"
+ },
+ {
+  "q": "In Undertale, who is said to have been the Royal Scientist before Alphys?",
+  "a": "W. D. Gaster",
+  "w": [
+   "Sans",
+   "Asgore",
+   "Mettaton"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Undertale_and_Deltarune_characters"
+ },
+ {
+  "q": "In Undertale, Mettaton's diaries refer to which ghost as his cousin?",
+  "a": "Napstablook",
+  "w": [
+   "Grillby",
+   "Shyren",
+   "Muffet"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Undertale_and_Deltarune_characters"
+ },
+ {
+  "q": "In Undertale, who is Toriel's ex-husband and king of the Underground?",
+  "a": "Asgore",
+  "w": [
+   "Grillby",
+   "Gerson",
+   "Sans"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Undertale_and_Deltarune_characters"
+ },
+ {
+  "q": "In The Last of Us Part II, Abby hunts Joel because he killed her father, who was the Fireflies' what?",
+  "a": "Surgeon",
+  "w": [
+   "Quartermaster",
+   "Radio operator",
+   "Leader"
+  ],
+  "d": "medium",
+  "src": "https://ultimatepopculture.fandom.com/wiki/The_Last_of_Us_Part_II"
+ },
+ {
+  "q": "In The Last of Us Part II, in which Wyoming town have Joel and Ellie built a life?",
+  "a": "Jackson",
+  "w": [
+   "Cheyenne",
+   "Laramie",
+   "Casper"
+  ],
+  "d": "medium",
+  "src": "https://ultimatepopculture.fandom.com/wiki/The_Last_of_Us_Part_II"
+ },
+ {
+  "q": "In The Last of Us Part II, which Seattle-based militia does Abby belong to?",
+  "a": "Washington Liberation Front",
+  "w": [
+   "The Rattlers",
+   "The Seraphites",
+   "The Fireflies"
+  ],
+  "d": "hard",
+  "src": "https://ultimatepopculture.fandom.com/wiki/The_Last_of_Us_Part_II"
+ },
+ {
+  "q": "In The Last of Us Part II, which Seraphite siblings does Abby protect?",
+  "a": "Lev and Yara",
+  "w": [
+   "Owen and Mel",
+   "Henry and Sam",
+   "Manny and Nora"
+  ],
+  "d": "hard",
+  "src": "https://ultimatepopculture.fandom.com/wiki/The_Last_of_Us_Part_II"
+ },
+ {
+  "q": "In The Last of Us Part II, which slave-keeping group captures Abby in Santa Barbara?",
+  "a": "The Rattlers",
+  "w": [
+   "The Scars",
+   "The Fireflies",
+   "The Hunters"
+  ],
+  "d": "hard",
+  "src": "https://ultimatepopculture.fandom.com/wiki/The_Last_of_Us_Part_II"
+ },
+ {
+  "q": "In Castlevania, what is Alucard's real name?",
+  "a": "Adrian Fahrenheit Tepes",
+  "w": [
+   "Vlad Fahrenheit Tepes",
+   "Radu Fahrenheit Tepes",
+   "Mathias Fahrenheit Tepes"
+  ],
+  "d": "medium",
+  "src": "https://castlevania.fandom.com/wiki/Alucard"
+ },
+ {
+  "q": "In Castlevania: Aria of Sorrow, Alucard guides Soma under which assumed name?",
+  "a": "Genya Arikado",
+  "w": [
+   "Graham Jones",
+   "Julius",
+   "Hammer"
+  ],
+  "d": "medium",
+  "src": "https://castlevania.fandom.com/wiki/Alucard"
+ },
+ {
+  "q": "In Symphony of the Night, which dark priest secretly controls Richter Belmont?",
+  "a": "Shaft",
+  "w": [
+   "Olrox",
+   "Barlowe",
+   "Zead"
+  ],
+  "d": "medium",
+  "src": "https://castlevania.fandom.com/wiki/Alucard"
+ },
+ {
+  "q": "In Aria of Sorrow, what is Soma Cruz's soul-absorbing ability called?",
+  "a": "Power of Dominance",
+  "w": [
+   "Power of Domination",
+   "Tactical Soul",
+   "Soul Steal"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/CastlevaniaAriaOfSorrow"
+ },
+ {
+  "q": "In Order of Ecclesia, which glyph forged from Dracula's remains is meant to destroy him?",
+  "a": "Dominus",
+  "w": [
+   "Refectio",
+   "Rapidus",
+   "Magnes"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/CastlevaniaOrderOfEcclesia"
+ },
+ {
+  "q": "In Castlevania lore, which witch who fought alongside Trevor Belmont later became his wife?",
+  "a": "Sypha Belnades",
+  "w": [
+   "Maria Renard",
+   "Carmilla",
+   "Yoko Belnades"
+  ],
+  "d": "medium",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/Castlevania"
+ },
+ {
+  "q": "In Lament of Innocence, whose soul is bound to Leon Belmont's whip, turning it into the Vampire Killer?",
+  "a": "Sara Trantoul",
+  "w": [
+   "Justine Gandolfi",
+   "Elisabetha",
+   "Annette Renard"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/CastlevaniaLamentOfInnocence"
+ },
+ {
+  "q": "In Lament of Innocence, which alchemist created the Whip of Alchemy for Leon Belmont?",
+  "a": "Rinaldo Gandolfi",
+  "w": [
+   "Walter Bernhard",
+   "Hector",
+   "Joachim Armster"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/CastlevaniaLamentOfInnocence"
+ },
+ {
+  "q": "In Lament of Innocence, Leon Belmont's former best friend who becomes Dracula is named:",
+  "a": "Mathias Cronqvist",
+  "w": [
+   "Walter Bernhard",
+   "Isaac Laforeze",
+   "Joachim Armster"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/CastlevaniaLamentOfInnocence"
+ },
+ {
+  "q": "In Castlevania: Curse of Darkness, Death travels in disguise under which alias?",
+  "a": "Zead",
+  "w": [
+   "Saint Germain",
+   "Isaac",
+   "Shaft"
+  ],
+  "d": "hard",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/Castlevania"
+ },
+ {
+  "q": "Who is the cult founder and main villain of Castlevania: Aria of Sorrow, claiming to be Dracula reborn?",
+  "a": "Graham Jones",
+  "w": [
+   "Dmitrii Blinov",
+   "Brauner",
+   "Dario Bossi"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/CastlevaniaAriaOfSorrow"
+ },
+ {
+  "q": "In Street Fighter lore, Gouken is what relation to Akuma?",
+  "a": "Elder brother",
+  "w": [
+   "Twin brother",
+   "Younger brother",
+   "Father"
+  ],
+  "d": "medium",
+  "src": "https://gamicus.fandom.com/wiki/Gouken"
+ },
+ {
+  "q": "In Street Fighter IV it's revealed Gouken survived which Akuma attack by emptying his soul of emotion?",
+  "a": "Shun Goku Satsu (Raging Demon)",
+  "w": [
+   "Kongou Kokuretsuzan",
+   "Tenma Gou Zankuu",
+   "Messatsu Gou Hadou"
+  ],
+  "d": "medium",
+  "src": "https://gamicus.fandom.com/wiki/Gouken"
+ },
+ {
+  "q": "In Street Fighter, which master taught both Gouken and Akuma, and was later killed by Akuma?",
+  "a": "Goutetsu",
+  "w": [
+   "Go Hibiki",
+   "Oro",
+   "Gen"
+  ],
+  "d": "hard",
+  "src": "https://gamicus.fandom.com/wiki/Gouken"
+ },
+ {
+  "q": "In Street Fighter IV, what higher state of mastery has Gouken attained, opposed to the Satsui no Hado?",
+  "a": "Power of Nothingness",
+  "w": [
+   "Power of the Void Fist",
+   "Soul Power",
+   "Power of Absolute Calm"
+  ],
+  "d": "hard",
+  "src": "https://gamicus.fandom.com/wiki/Gouken"
+ },
+ {
+  "q": "In Street Fighter lore, the long scar across Sagat's chest was left by which move?",
+  "a": "Ryu's Shoryuken",
+  "w": [
+   "Ken's Shoryuken",
+   "Akuma's Goshoryuken",
+   "Ryu's Tatsumaki"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/StreetFighterTheFourKings"
+ },
+ {
+  "q": "In Street Fighter lore, Sagat lost his eye fighting which martial artist, whom he later killed?",
+  "a": "Go Hibiki",
+  "w": [
+   "Gen",
+   "Goutetsu",
+   "Gouken"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/StreetFighterTheFourKings"
+ },
+ {
+  "q": "In Street Fighter III, Gill is the leader of which secret society?",
+  "a": "The Illuminati",
+  "w": [
+   "Mad Gear",
+   "Shadaloo",
+   "S.I.N."
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/StreetFighterIII"
+ },
+ {
+  "q": "In Street Fighter, what is the name of Chun-Li's father, whom M. Bison is said to have killed?",
+  "a": "Dorai",
+  "w": [
+   "Sodom",
+   "Go",
+   "Gen"
+  ],
+  "d": "hard",
+  "src": "https://streetfighter.fandom.com/wiki/Shadowlaw"
+ },
+ {
+  "q": "In Street Fighter IV, Seth heads which organization that took over Shadaloo's science division?",
+  "a": "S.I.N.",
+  "w": [
+   "Nayshall",
+   "F.A.N.G Industries",
+   "Delta Red"
+  ],
+  "d": "medium",
+  "src": "https://streetfighter.fandom.com/wiki/Shadowlaw"
+ },
+ {
+  "q": "In Street Fighter V's story, what are M. Bison's Psycho Power EMP devices called?",
+  "a": "Black Moons",
+  "w": [
+   "Dark Suns",
+   "Red Eclipses",
+   "Psycho Drives"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/StreetFighterTheFourKings"
+ },
+ {
+  "q": "In Mega Man 2, which Robot Master gives Mega Man the Leaf Shield?",
+  "a": "Wood Man",
+  "w": [
+   "Air Man",
+   "Crash Man",
+   "Bubble Man"
+  ],
+  "d": "medium",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/MegaManClassicRobotMastersNES"
+ },
+ {
+  "q": "In Mega Man 2, Quick Man's programming flaw makes him weak to which weapon?",
+  "a": "Time Stopper",
+  "w": [
+   "Atomic Fire",
+   "Crash Bomber",
+   "Metal Blade"
+  ],
+  "d": "hard",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/MegaManClassicRobotMastersNES"
+ },
+ {
+  "q": "What is the name of Bass's robotic wolf companion, built by Dr. Wily as an imitation of Rush?",
+  "a": "Treble",
+  "w": [
+   "Gospel",
+   "Beat",
+   "Tango"
+  ],
+  "d": "medium",
+  "src": "https://megaman.fandom.com/wiki/Bass"
+ },
+ {
+  "q": "In Mega Man 7, what does Bass become when he fuses with his wolf partner?",
+  "a": "Super Bass",
+  "w": [
+   "Forte Armor",
+   "Treble Bass",
+   "Bass Adapter"
+  ],
+  "d": "hard",
+  "src": "https://megaman.fandom.com/wiki/Bass"
+ },
+ {
+  "q": "In Mega Man 4, Dr. Wily forces Dr. Cossack to work for him by kidnapping which person?",
+  "a": "Kalinka",
+  "w": [
+   "Splash Woman",
+   "Auto",
+   "Roll"
+  ],
+  "d": "hard",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/MegaManClassicDrAlbertWWily"
+ },
+ {
+  "q": "In Mega Man 6, Dr. Wily disguises himself with a fake beard under which alias?",
+  "a": "Mr. X",
+  "w": [
+   "Dr. Cossack",
+   "King",
+   "Mr. Ravens"
+  ],
+  "d": "medium",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/MegaManClassicDrAlbertWWily"
+ },
+ {
+  "q": "In Mega Man X, which human scientist found X's sealed capsule and built Reploids from his design?",
+  "a": "Dr. Cain",
+  "w": [
+   "Dr. Weil",
+   "Dr. Doppler",
+   "Dr. Light"
+  ],
+  "d": "hard",
+  "src": "https://megaman.fandom.com/wiki/Mega_Man_X_(video_game)"
+ },
+ {
+  "q": "In the first Mega Man X, Zero sacrifices himself destroying the Ride Armor of which villain?",
+  "a": "Vile",
+  "w": [
+   "Sigma",
+   "Serges",
+   "Agile"
+  ],
+  "d": "medium",
+  "src": "https://megaman.fandom.com/wiki/Mega_Man_X_(video_game)"
+ },
+ {
+  "q": "In the first Mega Man X, the secret Hadouken capsule is hidden in which Maverick's stage?",
+  "a": "Armored Armadillo",
+  "w": [
+   "Storm Eagle",
+   "Chill Penguin",
+   "Flame Mammoth"
+  ],
+  "d": "hard",
+  "src": "https://megaman.fandom.com/wiki/Mega_Man_X_(video_game)"
+ },
+ {
+  "q": "In the first Mega Man X, what is the name of Sigma's robotic guard dog that X fights before Sigma?",
+  "a": "Velguarder",
+  "w": [
+   "Vile Goliath",
+   "Rangda Bangda",
+   "Bospider"
+  ],
+  "d": "hard",
+  "src": "https://megaman.fandom.com/wiki/Mega_Man_X_(video_game)"
+ }
+]

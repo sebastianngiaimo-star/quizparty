@@ -1,0 +1,618 @@
+[
+ {
+  "q": "What is the new playable race in World of Warcraft: Forever?",
+  "a": "Skyborne",
+  "w": [
+   "Ogres",
+   "Naga",
+   "Goblins"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Forever"
+ },
+ {
+  "q": "On which floating island do all Skyborne characters start in WoW Forever?",
+  "a": "Zephras Isle",
+  "w": [
+   "Alcaz Island",
+   "Echo Isles",
+   "Teldrassil"
+  ],
+  "d": "easy",
+  "src": "https://forever-hub.com/en/guides/skyborne"
+ },
+ {
+  "q": "Which factions can a Skyborne character join in WoW Forever?",
+  "a": "Either the Alliance or the Horde",
+  "w": [
+   "Only the Horde",
+   "Neither: they stay neutral",
+   "Only the Alliance"
+  ],
+  "d": "easy",
+  "src": "https://forever-hub.com/en/guides/skyborne"
+ },
+ {
+  "q": "In WoW Forever, Skyborne come in two variants. Which one belongs to the Horde?",
+  "a": "Windshapers",
+  "w": [
+   "Highborne",
+   "Shen'dralar",
+   "High Order"
+  ],
+  "d": "medium",
+  "src": "https://forever-hub.com/en/guides/skyborne"
+ },
+ {
+  "q": "Which class is exclusive to Horde (Windshaper) Skyborne in WoW Forever?",
+  "a": "Shaman",
+  "w": [
+   "Warlock",
+   "Paladin",
+   "Priest"
+  ],
+  "d": "medium",
+  "src": "https://raidbuilds.com/wow-forever/guides/races-and-racials/"
+ },
+ {
+  "q": "Which Skyborne racial ability lets them glide down through the air?",
+  "a": "Walk on Air",
+  "w": [
+   "Skysight",
+   "Elemental Insight",
+   "Wind Blessed"
+  ],
+  "d": "medium",
+  "src": "https://forever-hub.com/en/guides/skyborne"
+ },
+ {
+  "q": "The Skyborne passive Elemental Insight increases damage against what?",
+  "a": "Elementals",
+  "w": [
+   "Demons",
+   "Dragonkin",
+   "Undead"
+  ],
+  "d": "medium",
+  "src": "https://raidbuilds.com/wow-forever/guides/races-and-racials/"
+ },
+ {
+  "q": "In WoW Forever, Zephras Isle floats in which elemental plane?",
+  "a": "Skywall",
+  "w": [
+   "The Abyssal Maw",
+   "Deepholm",
+   "The Firelands"
+  ],
+  "d": "medium",
+  "src": "https://forever-hub.com/en/guides/skyborne"
+ },
+ {
+  "q": "What is the main settlement on Zephras Isle?",
+  "a": "Valanaar",
+  "w": [
+   "Shen'dralas",
+   "Dalaran",
+   "Powderfuse Port"
+  ],
+  "d": "medium",
+  "src": "https://forever-hub.com/en/guides/skyborne"
+ },
+ {
+  "q": "Which spirits abandoned the Skyborne long ago, leaving their islands to fall?",
+  "a": "Wind spirits",
+  "w": [
+   "Ancestor spirits",
+   "Water spirits",
+   "Fire spirits"
+  ],
+  "d": "medium",
+  "src": "https://forever-hub.com/en/guides/skyborne"
+ },
+ {
+  "q": "Skyborne airships from Valanaar carry Alliance characters to which city?",
+  "a": "Dalaran",
+  "w": [
+   "Ironforge",
+   "Darnassus",
+   "Stormwind"
+  ],
+  "d": "medium",
+  "src": "https://forever-hub.com/en/guides/skyborne"
+ },
+ {
+  "q": "Which racial mount do the Skyborne ride in WoW Forever?",
+  "a": "Galestrider",
+  "w": [
+   "Hippogryph",
+   "Hawkstrider",
+   "Nightsaber"
+  ],
+  "d": "medium",
+  "src": "https://forever-hub.com/en/guides/skyborne"
+ },
+ {
+  "q": "Which class can the Undead play for the first time in WoW Forever?",
+  "a": "Paladin",
+  "w": [
+   "Hunter",
+   "Druid",
+   "Shaman"
+  ],
+  "d": "easy",
+  "src": "https://raidbuilds.com/wow-forever/guides/races-and-racials/"
+ },
+ {
+  "q": "Which class can Orcs play for the first time in WoW Forever?",
+  "a": "Mage",
+  "w": [
+   "Paladin",
+   "Priest",
+   "Druid"
+  ],
+  "d": "medium",
+  "src": "https://raidbuilds.com/wow-forever/guides/races-and-racials/"
+ },
+ {
+  "q": "Which class can Dwarves play for the first time in WoW Forever?",
+  "a": "Shaman",
+  "w": [
+   "Mage",
+   "Warlock",
+   "Druid"
+  ],
+  "d": "medium",
+  "src": "https://raidbuilds.com/wow-forever/guides/races-and-racials/"
+ },
+ {
+  "q": "Which new Tauren racial in WoW Forever creates bonus herbs that anyone can gather?",
+  "a": "Cultivation",
+  "w": [
+   "Plainsrunning",
+   "Nature's Bounty",
+   "Earthmother's Gift"
+  ],
+  "d": "medium",
+  "src": "https://raidbuilds.com/wow-forever/guides/races-and-racials/"
+ },
+ {
+  "q": "In WoW Forever, which Undead racial ability lets them eat corpses to recover?",
+  "a": "Cannibalize",
+  "w": [
+   "Touch of the Grave",
+   "Berserking",
+   "Will of the Forsaken"
+  ],
+  "d": "easy",
+  "src": "https://raidbuilds.com/wow-forever/guides/races-and-racials/"
+ },
+ {
+  "q": "In WoW Forever, which Tauren racial ability stuns nearby enemies?",
+  "a": "War Stomp",
+  "w": [
+   "Blood Fury",
+   "Stoneform",
+   "Shadowmeld"
+  ],
+  "d": "easy",
+  "src": "https://raidbuilds.com/wow-forever/guides/races-and-racials/"
+ },
+ {
+  "q": "In WoW Forever, which Orc racial boosts attack power and spell power for 15 seconds?",
+  "a": "Blood Fury",
+  "w": [
+   "War Stomp",
+   "Hardiness",
+   "Berserking"
+  ],
+  "d": "easy",
+  "src": "https://raidbuilds.com/wow-forever/guides/races-and-racials/"
+ },
+ {
+  "q": "In WoW Forever, which Dwarf racial ability tracks nearby treasure chests?",
+  "a": "Find Treasure",
+  "w": [
+   "Perception",
+   "Stoneform",
+   "Escape Artist"
+  ],
+  "d": "medium",
+  "src": "https://raidbuilds.com/wow-forever/guides/races-and-racials/"
+ },
+ {
+  "q": "What is the level cap in WoW Forever?",
+  "a": "60",
+  "w": [
+   "70",
+   "50",
+   "80"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Forever"
+ },
+ {
+  "q": "WoW Forever is set just before the events of which classic raid?",
+  "a": "Molten Core",
+  "w": [
+   "Naxxramas",
+   "Blackwing Lair",
+   "Karazhan"
+  ],
+  "d": "medium",
+  "src": "https://news.blizzard.com/en-us/article/24302093/carve-a-new-path-with-world-of-warcraft-forever"
+ },
+ {
+  "q": "WoW Forever picks up after which new Warcraft III: Reforged campaign?",
+  "a": "Forsaken Kingdom",
+  "w": [
+   "Legacy of the Damned",
+   "The Founding of Durotar",
+   "Curse of the Blood Elves"
+  ],
+  "d": "medium",
+  "src": "https://news.blizzard.com/en-us/article/24302093/carve-a-new-path-with-world-of-warcraft-forever"
+ },
+ {
+  "q": "WoW Forever's design rules out which kind of mount?",
+  "a": "Flying mounts",
+  "w": [
+   "Racial mounts",
+   "Paladin chargers",
+   "Epic ground mounts"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Forever"
+ },
+ {
+  "q": "In WoW Forever, how many primary tradeskills can one character learn?",
+  "a": "Two",
+  "w": [
+   "All of them",
+   "Three",
+   "One"
+  ],
+  "d": "easy",
+  "src": "https://warcraft.wiki.gg/wiki/Forever"
+ },
+ {
+  "q": "In WoW Forever, the Minor Healing Potion recipe moved from Alchemy to which skill?",
+  "a": "First Aid",
+  "w": [
+   "Enchanting",
+   "Herbalism",
+   "Cooking"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Forever"
+ },
+ {
+  "q": "Which system replaces achievements in WoW Forever?",
+  "a": "The Legacy System",
+  "w": [
+   "The Codex",
+   "The Paragon System",
+   "The Renown System"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Forever"
+ },
+ {
+  "q": "At WoW Forever's launch, at which level does dual specialization unlock?",
+  "a": "40",
+  "w": [
+   "30",
+   "10",
+   "60"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Forever"
+ },
+ {
+  "q": "Which new WoW Forever system unlocks at about level 5 through quests like 'The Great Outdoors'?",
+  "a": "Camping",
+  "w": [
+   "Archaeology",
+   "Housing",
+   "Pet battles"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Forever"
+ },
+ {
+  "q": "Which returning item in WoW Forever is a portable rest area that stacks an experience buff?",
+  "a": "Cozy Sleeping Bag",
+  "w": [
+   "Hearthstone",
+   "Sturdy Lunchbox",
+   "Chronoboon Displacer"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Forever"
+ },
+ {
+  "q": "What is the new battleground in WoW Forever called?",
+  "a": "Darkspear Islands",
+  "w": [
+   "Twin Peaks",
+   "Arathi Basin",
+   "Azshara Crater"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Forever"
+ },
+ {
+  "q": "Which new WoW Forever zone on the eastern coast borders the Badlands and Redridge?",
+  "a": "The Riverglades",
+  "w": [
+   "Mount Hyjal",
+   "Shen'dralas",
+   "Zephras Isle"
+  ],
+  "d": "easy",
+  "src": "https://www.gameleap.com/articles/wow-forever-new-zones"
+ },
+ {
+  "q": "Which new endgame zone in WoW Forever deals with the aftermath of Archimonde's defeat?",
+  "a": "Mount Hyjal",
+  "w": [
+   "The Riverglades",
+   "Zephras Isle",
+   "Shen'dralas"
+  ],
+  "d": "easy",
+  "src": "https://www.gameleap.com/articles/wow-forever-new-zones"
+ },
+ {
+  "q": "The new zone Shen'dralas lies between Desolace and which other zone?",
+  "a": "Mulgore",
+  "w": [
+   "Durotar",
+   "Ashenvale",
+   "Tanaris"
+  ],
+  "d": "medium",
+  "src": "https://www.gameleap.com/articles/wow-forever-new-zones"
+ },
+ {
+  "q": "Through which gorge in southern Winterspring do players enter Mount Hyjal?",
+  "a": "Darkwhisper Gorge",
+  "w": [
+   "Deadwind Pass",
+   "Frostwhisper Gorge",
+   "Dustwind Gulch"
+  ],
+  "d": "medium",
+  "src": "https://www.gameleap.com/articles/wow-forever-new-zones"
+ },
+ {
+  "q": "Which neutral goblin port receives ships in the Riverglades?",
+  "a": "Powderfuse Port",
+  "w": [
+   "Ratchet",
+   "Steamwheedle Port",
+   "Booty Bay"
+  ],
+  "d": "medium",
+  "src": "https://www.gameleap.com/articles/wow-forever-new-zones"
+ },
+ {
+  "q": "From which Kalimdor zone does the new ship to the Riverglades sail?",
+  "a": "Tanaris",
+  "w": [
+   "Feralas",
+   "Dustwallow Marsh",
+   "The Barrens"
+  ],
+  "d": "medium",
+  "src": "https://www.gameleap.com/articles/wow-forever-new-zones"
+ },
+ {
+  "q": "Farholde Keep, the Alliance hub of the Riverglades, is home to which group?",
+  "a": "The Brotherhood of the Horse",
+  "w": [
+   "The Syndicate",
+   "The Scarlet Crusade",
+   "The Defias Brotherhood"
+  ],
+  "d": "medium",
+  "src": "https://www.gameleap.com/articles/wow-forever-new-zones"
+ },
+ {
+  "q": "Which cult do both factions fight in the Riverglades?",
+  "a": "The Twilight's Hammer",
+  "w": [
+   "The Shadow Council",
+   "The Cult of the Damned",
+   "The Defias Brotherhood"
+  ],
+  "d": "medium",
+  "src": "https://www.gameleap.com/articles/wow-forever-new-zones"
+ },
+ {
+  "q": "How many new five-player dungeons did WoW Forever launch with?",
+  "a": "Nine",
+  "w": [
+   "Five",
+   "Twelve",
+   "Three"
+  ],
+  "d": "medium",
+  "src": "https://forevermastery.com/en/guides/wow-forever-dungeons"
+ },
+ {
+  "q": "The new WoW Forever dungeon Hall of Thanes lies beneath which city?",
+  "a": "Ironforge",
+  "w": [
+   "Thunder Bluff",
+   "Undercity",
+   "Stormwind"
+  ],
+  "d": "easy",
+  "src": "https://forevermastery.com/en/guides/wow-forever-dungeons"
+ },
+ {
+  "q": "The WoW Forever dungeon Ruins of Lordaeron sits above which Horde city?",
+  "a": "Undercity",
+  "w": [
+   "Brill",
+   "Thunder Bluff",
+   "Orgrimmar"
+  ],
+  "d": "easy",
+  "src": "https://forevermastery.com/en/guides/wow-forever-dungeons"
+ },
+ {
+  "q": "Which new WoW Forever dungeon is entered underwater off the coast of Stranglethorn Vale?",
+  "a": "The Drowned City",
+  "w": [
+   "The Sunken Temple",
+   "Blackfathom Deeps",
+   "Alcaz Prison"
+  ],
+  "d": "medium",
+  "src": "https://forevermastery.com/en/guides/wow-forever-dungeons"
+ },
+ {
+  "q": "In which zone is WoW Forever's new City of Dalaran dungeon?",
+  "a": "Alterac Mountains",
+  "w": [
+   "Hillsbrad Foothills",
+   "Silverpine Forest",
+   "Arathi Highlands"
+  ],
+  "d": "medium",
+  "src": "https://forevermastery.com/en/guides/wow-forever-dungeons"
+ },
+ {
+  "q": "In WoW Forever, Alcaz Prison stands on an island off the coast of which zone?",
+  "a": "Dustwallow Marsh",
+  "w": [
+   "Azshara",
+   "Tanaris",
+   "Feralas"
+  ],
+  "d": "medium",
+  "src": "https://forevermastery.com/en/guides/wow-forever-dungeons"
+ },
+ {
+  "q": "Which king is among the prisoners held in WoW Forever's Alcaz Prison?",
+  "a": "Varian Wrynn",
+  "w": [
+   "Terenas Menethil",
+   "Magni Bronzebeard",
+   "Anduin Wrynn"
+  ],
+  "d": "medium",
+  "src": "https://forevermastery.com/en/guides/wow-forever-dungeons"
+ },
+ {
+  "q": "Blackmaw Hold, a corrupted furbolg city in WoW Forever, is found in which zone?",
+  "a": "Azshara",
+  "w": [
+   "Winterspring",
+   "Ashenvale",
+   "Felwood"
+  ],
+  "d": "medium",
+  "src": "https://forevermastery.com/en/guides/wow-forever-dungeons"
+ },
+ {
+  "q": "Shaper's Terrace, an ancient titan facility in WoW Forever, lies in which zone?",
+  "a": "Un'Goro Crater",
+  "w": [
+   "Tanaris",
+   "Badlands",
+   "Silithus"
+  ],
+  "d": "medium",
+  "src": "https://forevermastery.com/en/guides/wow-forever-dungeons"
+ },
+ {
+  "q": "Which ogre dungeon is found in the Riverglades?",
+  "a": "Krol'dok Stronghold",
+  "w": [
+   "Blackmaw Hold",
+   "Dire Maul",
+   "Alcaz Prison"
+  ],
+  "d": "easy",
+  "src": "https://forevermastery.com/en/guides/wow-forever-dungeons"
+ },
+ {
+  "q": "Who is the final boss of Hall of Thanes?",
+  "a": "Durgen Dirgehammer",
+  "w": [
+   "Emperor Thaurissan",
+   "Faldrim Anvilmar",
+   "Magni Bronzebeard"
+  ],
+  "d": "medium",
+  "src": "https://wowarmory.gg/guide/wow-forever-dungeons"
+ },
+ {
+  "q": "Which boss do you fight first in Krol'dok Stronghold?",
+  "a": "Slavecrusher Grox",
+  "w": [
+   "Captain Dreadrise",
+   "Twilight Commander Zarmok",
+   "Nar'gurk"
+  ],
+  "d": "medium",
+  "src": "https://www.method.gg/wow-forever/dungeons/kroldok-stronghold"
+ },
+ {
+  "q": "Which secret boss can be summoned in the City of Dalaran dungeon?",
+  "a": "Lyn the Ignored",
+  "w": [
+   "Atrexis the Grave Knight",
+   "Shade of the Archmage",
+   "Archmage Arugal"
+  ],
+  "d": "medium",
+  "src": "https://forevermastery.com/en/guides/wow-forever-dungeons"
+ },
+ {
+  "q": "Rath'mael is a boss of which new WoW Forever dungeon?",
+  "a": "Ruins of Lordaeron",
+  "w": [
+   "Blackmaw Hold",
+   "Hall of Thanes",
+   "City of Dalaran"
+  ],
+  "d": "medium",
+  "src": "https://space4games.com/en/games-en/wow-forever-dungeons/"
+ },
+ {
+  "q": "Which new 10-player raid in WoW Forever is located in Mount Hyjal?",
+  "a": "Barrow Deeps",
+  "w": [
+   "Onyxia's Lair",
+   "Blackmaw Hold",
+   "Hyjal Summit"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Forever"
+ },
+ {
+  "q": "How many players is WoW Forever's new Hyjal Summit raid built for?",
+  "a": "20",
+  "w": [
+   "25",
+   "10",
+   "40"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Forever"
+ },
+ {
+  "q": "Which classic 40-player raid is part of WoW Forever's first raid lineup?",
+  "a": "Onyxia's Lair",
+  "w": [
+   "Zul'Gurub",
+   "Blackwing Lair",
+   "Molten Core"
+  ],
+  "d": "medium",
+  "src": "https://warcraft.wiki.gg/wiki/Forever"
+ }
+]

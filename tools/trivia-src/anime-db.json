@@ -1,0 +1,662 @@
+[
+ {
+  "q": "Which master trained Master Roshi centuries before the series began?",
+  "a": "Mutaito",
+  "w": [
+   "Korin",
+   "Kami",
+   "Grandpa Gohan"
+  ],
+  "d": "hard",
+  "src": "https://dragonballzbj.fandom.com/wiki/Master_Roshi"
+ },
+ {
+  "q": "At the 21st World Martial Arts Tournament, who destroyed the moon to stop Great Ape Goku?",
+  "a": "Jackie Chun",
+  "w": [
+   "Nam",
+   "Yamcha",
+   "Krillin"
+  ],
+  "d": "hard",
+  "src": "https://www.kanzenshuu.com/wiki/21st_Tenka'ichi_Bud%C5%8Dkai"
+ },
+ {
+  "q": "Who was the runner-up of the 23rd World Martial Arts Tournament?",
+  "a": "Piccolo Jr. (Ma Junior)",
+  "w": [
+   "Tien Shinhan",
+   "Shen (Kami)",
+   "Krillin"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "Whose resurrection did Goku wish for after the Red Ribbon Army arc?",
+  "a": "Bora, Upa's father",
+  "w": [
+   "Android 8",
+   "Grandpa Gohan",
+   "Colonel Silver"
+  ],
+  "d": "hard",
+  "src": "https://dragonballuniverse.fandom.com/wiki/List_of_Wishes"
+ },
+ {
+  "q": "What did King Piccolo wish for with Earth's Dragon Balls?",
+  "a": "To restore his youth",
+  "w": [
+   "To rule the world",
+   "To revive Kami",
+   "Immortality"
+  ],
+  "d": "medium",
+  "src": "https://dragonballuniverse.fandom.com/wiki/List_of_Wishes"
+ },
+ {
+  "q": "Commander Red's secret wish for the Dragon Balls was to become what?",
+  "a": "Taller",
+  "w": [
+   "Invisible",
+   "Younger",
+   "Immortal"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Red_Ribbon_Army"
+ },
+ {
+  "q": "Who is the only known female operative of the original Red Ribbon Army?",
+  "a": "Colonel Violet",
+  "w": [
+   "General Copper",
+   "Sergeant Major Purple",
+   "Colonel Silver"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Red_Ribbon_Army"
+ },
+ {
+  "q": "Who killed General Blue?",
+  "a": "Mercenary Tao",
+  "w": [
+   "Commander Red",
+   "Staff Officer Black",
+   "Goku"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Red_Ribbon_Army"
+ },
+ {
+  "q": "How did Mercenary Tao travel to reach Goku at Korin's Tower?",
+  "a": "Riding a pillar he threw",
+  "w": [
+   "Running on water",
+   "In a Red Ribbon jet",
+   "On a flying cloud"
+  ],
+  "d": "hard",
+  "src": "https://dragonball.fandom.com/wiki/Mercenary_Tao"
+ },
+ {
+  "q": "Which Red Ribbon officer was the first one Goku fought?",
+  "a": "Colonel Silver",
+  "w": [
+   "General White",
+   "General Blue",
+   "Colonel Yellow"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Red_Ribbon_Army"
+ },
+ {
+  "q": "Which of King Piccolo's offspring kills Krillin?",
+  "a": "Tambourine",
+  "w": [
+   "Cymbal",
+   "Piano",
+   "Drum"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Who grows the Senzu Beans atop his tower?",
+  "a": "Korin",
+  "w": [
+   "Kami",
+   "Mr. Popo",
+   "Master Roshi"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "What weapon did Goku inherit from his grandfather Gohan?",
+  "a": "Power Pole (Nyoibō)",
+  "w": [
+   "Z Sword",
+   "Brave Sword",
+   "Flying Nimbus"
+  ],
+  "d": "medium",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Goku.html"
+ },
+ {
+  "q": "Which Dragon Ball did Grandpa Gohan leave to Goku?",
+  "a": "Four-Star Ball",
+  "w": [
+   "Three-Star Ball",
+   "One-Star Ball",
+   "Seven-Star Ball"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "Which Dragon Ball did Master Roshi hand Bulma in exchange for a peek?",
+  "a": "Three-Star Ball",
+  "w": [
+   "Six-Star Ball",
+   "Five-Star Ball",
+   "Two-Star Ball"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "Roshi gave Goku the Flying Nimbus as thanks for rescuing whom?",
+  "a": "His sea turtle",
+  "w": [
+   "His sister Baba",
+   "Bulma",
+   "Launch"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "Why was Oolong expelled from shapeshifting school?",
+  "a": "Stole his teacher's underwear",
+  "w": [
+   "Cheated on an exam",
+   "Bit his teacher",
+   "Set the school on fire"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "What is Yamcha's signature martial arts attack as a desert bandit?",
+  "a": "Wolf Fang Fist",
+  "w": [
+   "Crane Strike",
+   "Dragon Rush",
+   "Tiger Claw Kick"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "What weakness did Yamcha hope the Dragon Balls would cure?",
+  "a": "Nervousness around women",
+  "w": [
+   "Fear of the dark",
+   "His bad temper",
+   "Fear of heights"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Who becomes giant scissors to cut off Great Ape Goku's tail at Pilaf's castle?",
+  "a": "Puar",
+  "w": [
+   "Yamcha",
+   "Mai",
+   "Oolong"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "To put out the fire on the Ox-King's mountain, Goku first seeks which item?",
+  "a": "The Bansho Fan",
+  "w": [
+   "The Holy Water",
+   "The Mystic Jar",
+   "The Basho Leaf"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "How does Master Roshi end up extinguishing the fire on Fire Mountain?",
+  "a": "Kamehameha, destroying the castle",
+  "w": [
+   "Summoning rain",
+   "Burying it with the Power Pole",
+   "Blowing with the Bansho Fan"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "Where does Goku send Monster Carrot and his henchmen using the Power Pole?",
+  "a": "To the moon",
+  "w": [
+   "To Korin's Tower",
+   "Into the ocean",
+   "Into the desert"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "What did Oolong wish for to stop Pilaf's wish of world domination?",
+  "a": "A pair of panties",
+  "w": [
+   "A castle",
+   "To be human",
+   "Endless food"
+  ],
+  "d": "medium",
+  "src": "https://dragonballuniverse.fandom.com/wiki/List_of_Wishes"
+ },
+ {
+  "q": "Pilaf's henchman Shu is what kind of anthropomorphic animal?",
+  "a": "Dog",
+  "w": [
+   "Wolf",
+   "Cat",
+   "Fox"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "What does Roshi first demand Goku bring him before training him?",
+  "a": "A pretty girl",
+  "w": [
+   "A Dragon Ball",
+   "Ten bags of rice",
+   "A turtle shell"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "What makes Launch switch between her sweet and criminal personalities?",
+  "a": "Sneezing",
+  "w": [
+   "Full moons",
+   "Drinking water",
+   "Getting angry"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "How does Krillin beat Bacterian at the 21st World Martial Arts Tournament?",
+  "a": "He has no nose to smell him",
+  "w": [
+   "He held his breath",
+   "Ring-out with a throw",
+   "Ki blast to the face"
+  ],
+  "d": "medium",
+  "src": "https://www.kanzenshuu.com/wiki/21st_Tenka'ichi_Bud%C5%8Dkai"
+ },
+ {
+  "q": "Why does Nam need the prize money of the 21st tournament?",
+  "a": "To buy water for his village",
+  "w": [
+   "To build a temple",
+   "To pay a ransom",
+   "To feed his family"
+  ],
+  "d": "hard",
+  "src": "https://www.kanzenshuu.com/wiki/21st_Tenka'ichi_Bud%C5%8Dkai"
+ },
+ {
+  "q": "Which 21st tournament fighter traps Goku with sticky gum?",
+  "a": "Giran",
+  "w": [
+   "Bacterian",
+   "Ranfan",
+   "Nam"
+  ],
+  "d": "hard",
+  "src": "https://www.kanzenshuu.com/wiki/21st_Tenka'ichi_Bud%C5%8Dkai"
+ },
+ {
+  "q": "Why does Roshi compete in disguise as Jackie Chun?",
+  "a": "So his pupils won't get complacent",
+  "w": [
+   "He was banned",
+   "To hide from Shen",
+   "To win prize money"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "Which Red Ribbon general commanded Muscle Tower?",
+  "a": "General White",
+  "w": [
+   "General Copper",
+   "General Blue",
+   "Colonel Yellow"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Red_Ribbon_Army"
+ },
+ {
+  "q": "What nickname does Goku give the gentle Android 8?",
+  "a": "Eighter (8-Man)",
+  "w": [
+   "Octo",
+   "Hachi-chan",
+   "Eightball"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Red_Ribbon_Army"
+ },
+ {
+  "q": "Who turns on Commander Red after learning the true purpose of his wish?",
+  "a": "Staff Officer Black",
+  "w": [
+   "Dr. Gero",
+   "Colonel Violet",
+   "General Blue"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Red_Ribbon_Army"
+ },
+ {
+  "q": "General Blue's special ability lets him do what?",
+  "a": "Telekinetic paralysis",
+  "w": [
+   "Reading minds",
+   "Turning invisible",
+   "Stretching his limbs"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Red_Ribbon_Army"
+ },
+ {
+  "q": "Mercenary Tao is the younger brother of which martial arts master?",
+  "a": "Master Shen (Crane Hermit)",
+  "w": [
+   "Mutaito",
+   "Korin",
+   "Master Roshi"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Red_Ribbon_Army"
+ },
+ {
+  "q": "With what weapon does Mercenary Tao kill Bora?",
+  "a": "Bora's own spear",
+  "w": [
+   "A grenade",
+   "A Dodon Ray",
+   "His tongue"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/Red_Ribbon_Army"
+ },
+ {
+  "q": "Mercenary Tao returns for the 23rd tournament rebuilt as what?",
+  "a": "A cyborg",
+  "w": [
+   "A giant",
+   "A demon",
+   "A Namekian"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/Red_Ribbon_Army"
+ },
+ {
+  "q": "Who is Fortuneteller Baba's younger brother?",
+  "a": "Master Roshi",
+  "w": [
+   "Mutaito",
+   "Korin",
+   "Grandpa Gohan"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Who is the masked fifth fighter Goku faces at Baba's palace?",
+  "a": "Grandpa Gohan",
+  "w": [
+   "Bora",
+   "Master Roshi",
+   "Mutaito"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "How does Krillin beat Chiaotzu at the 22nd tournament?",
+  "a": "Gives him a math problem",
+  "w": [
+   "Kamehameha to the face",
+   "Ring-out with a throw",
+   "Blinds him with his head"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "Which Crane School move does Tien use to blind Jackie Chun?",
+  "a": "Solar Flare (Taiyoken)",
+  "w": [
+   "Tri-Beam",
+   "Dodon Ray",
+   "Afterimage"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "Who blasts Master Shen out of the arena when he orders Chiaotzu to kill?",
+  "a": "Master Roshi",
+  "w": [
+   "Krillin",
+   "Goku",
+   "Tien"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "How does Goku lose the 22nd final to Tien?",
+  "a": "Hit a car and touched ground first",
+  "w": [
+   "Disqualified for his tail",
+   "Gave up",
+   "Knocked out by a Tri-Beam"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "Who freed King Piccolo from his seal?",
+  "a": "Emperor Pilaf",
+  "w": [
+   "Mercenary Tao",
+   "Master Shen",
+   "Tambourine"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "What technique did Mutaito use to seal King Piccolo, at the cost of his life?",
+  "a": "Evil Containment Wave (Mafuba)",
+  "w": [
+   "Spirit Bomb",
+   "Kamehameha",
+   "Solar Flare"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "What does King Piccolo do to Shenron right after his wish is granted?",
+  "a": "Kills him",
+  "w": [
+   "Seals him in a jar",
+   "Absorbs him",
+   "Banishes him to space"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "Who is killed trying to stop King Piccolo from making his wish?",
+  "a": "Chiaotzu",
+  "w": [
+   "Upa",
+   "Tien",
+   "Yamcha"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "Which son of King Piccolo is sliced in half by Yajirobe?",
+  "a": "Cymbal",
+  "w": [
+   "Tambourine",
+   "Drum",
+   "Piano"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Who dies when Goku knocks King Piccolo into him?",
+  "a": "Piano",
+  "w": [
+   "Tambourine",
+   "Cymbal",
+   "Drum"
+  ],
+  "d": "hard",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "What dangerous drink, guarded by Korin, does Goku take to fight King Piccolo?",
+  "a": "Ultra Divine Water",
+  "w": [
+   "Sacred Water",
+   "Senzu Tea",
+   "Holy Dragon Milk"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "Before dying, King Piccolo spits out an egg containing whom?",
+  "a": "Piccolo Jr.",
+  "w": [
+   "Tambourine",
+   "Garlic Jr.",
+   "Drum"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "Why does killing King Piccolo endanger Kami?",
+  "a": "They are two halves of one being",
+  "w": [
+   "Piccolo holds his soul",
+   "Kami cursed himself",
+   "They share the Dragon Balls"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "What wish does Kami make after Shenron's revival?",
+  "a": "Revive King Piccolo's victims",
+  "w": [
+   "Restore Goku's tail",
+   "Revive Grandpa Gohan",
+   "Seal Piccolo Jr."
+  ],
+  "d": "hard",
+  "src": "https://dragonballuniverse.fandom.com/wiki/List_of_Wishes"
+ },
+ {
+  "q": "At the 23rd tournament, who defeats the cyborg Tao?",
+  "a": "Tien Shinhan",
+  "w": [
+   "Goku",
+   "Krillin",
+   "Yamcha"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "At the 23rd tournament, why does Goku agree to marry Chi-Chi?",
+  "a": "He had promised it as a kid",
+  "w": [
+   "Roshi set it up",
+   "Ox-King ordered it",
+   "She won their match"
+  ],
+  "d": "medium",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/List_of_Dragon_Ball_characters"
+ },
+ {
+  "q": "What happens when Kami tries to seal Piccolo Jr. at the 23rd tournament?",
+  "a": "Kami is sealed and swallowed",
+  "w": [
+   "Goku gets sealed",
+   "Piccolo Jr. is sealed",
+   "The jar shatters"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "At the 23rd tournament, Tien splits himself into how many fighters?",
+  "a": "Four",
+  "w": [
+   "Two",
+   "Three",
+   "Eight"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "How does Goku win the 23rd tournament final?",
+  "a": "Headbutt causing a ring-out",
+  "w": [
+   "Kamehameha knockout",
+   "Ten-count knockout",
+   "Piccolo Jr. surrenders"
+  ],
+  "d": "hard",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ },
+ {
+  "q": "What does Goku give Piccolo Jr. after beating him?",
+  "a": "A Senzu Bean",
+  "w": [
+   "The Four-Star Ball",
+   "A handshake",
+   "His Power Pole"
+  ],
+  "d": "medium",
+  "src": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_episodes"
+ }
+]
